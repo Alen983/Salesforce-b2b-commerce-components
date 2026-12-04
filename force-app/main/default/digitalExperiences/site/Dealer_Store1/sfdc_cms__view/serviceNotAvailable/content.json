@@ -9,41 +9,43 @@
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
             "componentSpacerSize" : "",
+            "dxpStyle" : { },
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"53163c58-90d7-42b0-a66a-329ac000412e\",\"columns\":[{\"UUID\":\"5e159fe2-ae27-4783-90ef-c20e56668a38\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"04d7867a-b845-4e8b-816d-59f648a9405e\",\"columns\":[{\"UUID\":\"39008b0f-af31-4cdf-ba0e-287e7d917b1d\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
           "children" : [ {
             "children" : [ {
               "attributes" : {
+                "dxpStyle" : { },
                 "imageInfos" : "",
                 "richTextValue" : "<div style=\"display: flex; align-items: center; flex-direction: column; margin: 60px 25px 40px 25px;\">\n\t<div style=\"background: url(assets/images/serviceNotAvailable.svg) center no-repeat; background-size: contain; height: 331px; width: 100%; max-width: 538px;\"></div>\n</div>\n<div style=\"margin: 0 25px; text-align: center;\">\n\t<h1><b style=\"font-size: 2em\">Looks like the site is temporarily unavailable</b></h1>\n\t<br/>\n\t<p><span style=\"font-size: 1.5em;\">Please try again in a bit.</span></p>\n</div>"
               },
               "definition" : "community_builder:htmlEditor",
-              "id" : "32ebc9d6-e922-4bf7-b46c-27c8843e71ec",
+              "id" : "47f975dc-dcd4-4691-b5a4-a424b1809187",
               "type" : "component"
             } ],
-            "id" : "5e159fe2-ae27-4783-90ef-c20e56668a38",
+            "id" : "39008b0f-af31-4cdf-ba0e-287e7d917b1d",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "53163c58-90d7-42b0-a66a-329ac000412e",
+          "id" : "04d7867a-b845-4e8b-816d-59f648a9405e",
           "type" : "component"
         } ],
-        "id" : "db9fb5c0-0707-4cf3-9e07-d4a05b6a4601",
+        "id" : "2d32be56-b93e-4a9d-b82b-5305c3e89120",
         "name" : "content",
         "title" : "Content",
         "type" : "region"
       } ],
       "definition" : "community_layout:sldsFlexibleLayout",
-      "id" : "86eb9b2f-96cf-4548-8692-f5f239c346e0",
+      "id" : "b206c8f0-eda7-44d0-947b-1cd6e247063d",
       "type" : "component"
     },
     "dataProviders" : [ ],

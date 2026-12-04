@@ -1,0 +1,1113 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Cart List",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "1200px",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"540cd415-e583-4eae-a047-27eae91ea1dc\",\"columns\":[{\"UUID\":\"af368319-7e93-4faf-b417-ea30bda5fb30\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { }
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "dxpStyle" : { },
+                    "isLinkable" : false,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "xx-small",
+                    "text" : "Carts",
+                    "textAlign" : "left",
+                    "textDecoration" : "{}",
+                    "textDisplayInfo" : "{\"textStyle\": \"heading-large\", \"headingTag\": \"h2\"}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "16167539-b38b-49ac-a26c-1aaec5e4e74b",
+                  "type" : "component"
+                } ],
+                "id" : "2db35253-3b0e-4924-a4b6-1dd4690e676b",
+                "name" : "heading",
+                "title" : "heading",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "cartDescriptionLabel" : "Description",
+                    "cartNameLabel" : "Cart Name",
+                    "dxpStyle" : { },
+                    "importCreateWithoutImportLabel" : "Create Without Import",
+                    "importDropFileLabel" : "or drop file",
+                    "importFinishAndCreateLabel" : "Create and Import",
+                    "importMappingTitleLabel" : "Cart Item Identifiers",
+                    "importModalSubtitleLabel" : "Import using CSV (Optional)",
+                    "importUploadFileLabel" : "Upload File to Import",
+                    "newCartButtonLabel" : "New Cart",
+                    "showImportSection" : true,
+                    "size" : "standard",
+                    "variant" : "primary",
+                    "width" : "stretch"
+                  },
+                  "definition" : "commerce_builder:createCartButton",
+                  "id" : "c3959e00-fec2-4688-b430-e45dde50a418",
+                  "type" : "component"
+                } ],
+                "id" : "bd792d84-3b68-495c-a30d-e5c0c5900be2",
+                "name" : "newCartButton",
+                "title" : "newCartButton",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "activeTabBorderHighlightWeight" : "2px",
+                    "activeTabTextEmphasis" : "{\"bold\":true}",
+                    "activeTabTextStyle" : "{\"textStyle\":\"heading-small\",\"headingTag\":\"p\"}",
+                    "borderColor" : "",
+                    "borderRadius" : "0px",
+                    "borderWeight" : "0px",
+                    "dxpStyle" : { },
+                    "enableOverflowMenu" : false,
+                    "imageFit" : "cover",
+                    "imagePosition" : "center center",
+                    "overflowIconColor" : "rgb(116,116,116)",
+                    "overflowIconStyle" : "down-arrow",
+                    "overflowMenuLabel" : "More",
+                    "tabAlignment" : "left",
+                    "tabBorderColor" : "",
+                    "tabBorderRadius" : "0px",
+                    "tabBorderWeight" : "0px",
+                    "tabHoverBorderHighlightWeight" : "1px",
+                    "tabLayout" : "horizontal",
+                    "tabPadding" : "12px",
+                    "tabTextStyle" : "{\"textStyle\":\"heading-small\",\"headingTag\":\"p\"}",
+                    "tabsetConfig" : "{\"UUID\":\"62e1ab17-3305-4bd7-aa0a-1bc7188f9af9\",\"activeTab\":null,\"useOverflowMenu\":null,\"tabs\":[{\"UUID\":\"6aa6c49c-7752-4d54-87db-d55b6466fe9a\",\"tabName\":\"My Carts\",\"tabKey\":\"myCarts\",\"locked\":false,\"allowGuestUser\":false},{\"UUID\":\"9dafd429-8bf7-4ecb-9e06-7766e4a0f366\",\"tabName\":\"Shared with me\",\"tabKey\":\"sharedWithMe\",\"locked\":false,\"allowGuestUser\":false}]}",
+                    "width" : "100%"
+                  },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : {
+                        "dxpStyle" : { }
+                      },
+                      "children" : [ {
+                        "children" : [ {
+                          "attributes" : {
+                            "dateCreatedNewestLabel" : "Created Date (Newest First)",
+                            "dateCreatedOldestLabel" : "Created Date (Oldest First)",
+                            "dateModifiedNewestLabel" : "Modified Date (Newest First)",
+                            "dateModifiedOldestLabel" : "Modified Date (Oldest First)",
+                            "defaultSortLabel" : "Default",
+                            "defaultSortOrder" : "Default",
+                            "dxpStyle" : { },
+                            "label" : "Sort By"
+                          },
+                          "definition" : "commerce_builder:cartListSortDropdown",
+                          "id" : "2a7df1ba-6e53-4308-b4ec-33825b959dba",
+                          "type" : "component"
+                        } ],
+                        "id" : "ab30cc9e-e707-40ec-8460-a51c97114a05",
+                        "name" : "sortDropdown",
+                        "title" : "sortDropdown",
+                        "type" : "region"
+                      }, {
+                        "children" : [ {
+                          "attributes" : {
+                            "backgroundColor" : "",
+                            "dxpStyle" : { },
+                            "isLinkable" : false,
+                            "linkAssistiveText" : "",
+                            "paddingHorizontal" : "none",
+                            "paddingVertical" : "none",
+                            "text" : "When you create carts, you'll see them here.",
+                            "textAlign" : "center",
+                            "textDecoration" : "{\"bold\": true}",
+                            "textDisplayInfo" : "{\"headingTag\": \"h3\", \"textStyle\": \"heading-medium\"}"
+                          },
+                          "definition" : "dxp_base:textBlock",
+                          "id" : "3b14aa05-a627-40cc-b26b-de7974f927fb",
+                          "type" : "component"
+                        } ],
+                        "id" : "776505f5-ff2d-4c64-8dc7-be4f093e842c",
+                        "name" : "emptyListView",
+                        "title" : "emptyListView",
+                        "type" : "region"
+                      }, {
+                        "children" : [ {
+                          "attributes" : {
+                            "autoScrollToMostRecent" : true,
+                            "backgroundColor" : "",
+                            "borderColor" : "",
+                            "borderRadius" : 0,
+                            "borderWidth" : 0,
+                            "dxpStyle" : { },
+                            "isOrderReversed" : false,
+                            "itemSpacing" : "large",
+                            "listType" : "unformatted",
+                            "orderedMarkerAlignment" : "middle",
+                            "orderedMarkerColor" : "",
+                            "orderedMarkerSize" : "body-regular",
+                            "orderedMarkerStartValue" : 1,
+                            "orderedMarkerStyle" : "numbers",
+                            "showPagination" : true,
+                            "unorderedMarkerAlignment" : "middle",
+                            "unorderedMarkerColor" : "",
+                            "unorderedMarkerSize" : "body-regular",
+                            "unorderedMarkerStyle" : "filled-dots",
+                            "width" : 100
+                          },
+                          "children" : [ {
+                            "children" : [ {
+                              "attributes" : {
+                                "cartSummaryData" : "{!CartSummary}",
+                                "dxpStyle" : { },
+                                "itemsLabel" : "Items",
+                                "personalLabel" : "Private",
+                                "secondaryCartCountType" : "TotalProductCount",
+                                "sharedByLabel" : "Shared by {0}",
+                                "sharedWithOneOtherLabel" : "Shared with 1 other",
+                                "sharedWithOthersLabel" : "Shared with {0} others",
+                                "showImageGrid" : true,
+                                "showSecondaryCartItemCount" : true
+                              },
+                              "children" : [ {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "alignItems" : "center",
+                                    "backgroundColor" : "#FFF2E5",
+                                    "borderRadius" : 8,
+                                    "cartSummary" : "{!CartSummary}",
+                                    "dxpStyle" : { },
+                                    "iconColor" : "#EAB24B"
+                                  },
+                                  "children" : [ {
+                                    "children" : [ {
+                                      "attributes" : {
+                                        "backgroundColor" : "",
+                                        "dxpStyle" : { },
+                                        "isLinkable" : false,
+                                        "linkAssistiveText" : "",
+                                        "paddingHorizontal" : "none",
+                                        "paddingVertical" : "none",
+                                        "text" : "Checkout in progress.",
+                                        "textAlign" : "left",
+                                        "textDecoration" : "{}",
+                                        "textDisplayInfo" : "{\"textStyle\": \"body-regular\", \"headingTag\": \"p\"}"
+                                      },
+                                      "definition" : "dxp_base:textBlock",
+                                      "id" : "9abd3b9c-ee82-49b5-8d13-7226a5d3ce17",
+                                      "type" : "component"
+                                    } ],
+                                    "id" : "63c101d5-59a8-408e-8f05-a75adbfc2f5b",
+                                    "name" : "message",
+                                    "title" : "message",
+                                    "type" : "region"
+                                  } ],
+                                  "definition" : "commerce_builder:cartLockBanner",
+                                  "id" : "2740e6a5-d4ff-4caf-8c25-dd8160e2840d",
+                                  "type" : "component"
+                                } ],
+                                "id" : "b90d79d4-9c82-43ba-a1b7-eaa4e3310309",
+                                "name" : "cartLock",
+                                "title" : "cartLock",
+                                "type" : "region"
+                              }, {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "buttonText" : "Request Quote",
+                                    "cancelButtonLabel" : "Cancel",
+                                    "cancelButtonSize" : "standard",
+                                    "cartSummaryData" : "{!CartSummary}",
+                                    "descriptionLabel" : "Describe the reason for a new quote, include important information for us to consider your request.",
+                                    "dxpStyle" : { },
+                                    "infoText" : "Sending this request converts your cart to a quote and removes any applied promotions. You can view your quote in My Quotes page.",
+                                    "isRequiredDescription" : false,
+                                    "isRequiredQuoteRequiredByDate" : false,
+                                    "quoteRequiredByDateLabel" : "Quote Needed By",
+                                    "sendRequestButtonLabel" : "Send Request",
+                                    "sendRequestButtonSize" : "standard",
+                                    "showDescription" : true,
+                                    "showInfotext" : true,
+                                    "showQuoteRequiredByDate" : true,
+                                    "showTitle" : true,
+                                    "size" : "standard",
+                                    "titleText" : "New Quote Request",
+                                    "variant" : "secondary",
+                                    "width" : "standard"
+                                  },
+                                  "definition" : "commerce_builder:requestQuoteButton",
+                                  "id" : "4378ac10-f236-4e05-9d34-eda957d2eba2",
+                                  "type" : "component"
+                                } ],
+                                "id" : "1be32061-9ba4-4754-8135-5c41163cf387",
+                                "name" : "requestQuote",
+                                "title" : "requestQuote",
+                                "type" : "region"
+                              }, {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "buyerSearchCriteria" : "All",
+                                    "cartData" : "{!CartSummary}",
+                                    "cartDescriptionLabel" : "Description",
+                                    "cartNameLabel" : "Cart Name",
+                                    "checkoutAccessLabel" : "Can Checkout",
+                                    "deleteCartLabel" : "Delete Cart",
+                                    "dxpStyle" : { },
+                                    "editAccessLabel" : "Can Edit",
+                                    "editCartLabel" : "Edit Cart Details",
+                                    "exportAsLabel" : "Export As",
+                                    "exportButtonLabel" : "Confirm and Export",
+                                    "exportCancelLabel" : "Cancel",
+                                    "exportModalTitleLabel" : "Export Cart",
+                                    "exportNameLabel" : "Export Name",
+                                    "exportOptionLabel" : "Export",
+                                    "importCancelLabel" : "Cancel",
+                                    "importDropFileLabel" : "or drop file",
+                                    "importMappingTitleLabel" : "Cart Item Identifiers",
+                                    "importModalSubtitleLabel" : "Import using CSV",
+                                    "importModalTitleLabel" : "Import Cart",
+                                    "importOptionLabel" : "Import",
+                                    "importStartImportLabel" : "Start Import",
+                                    "importUploadFileLabel" : "Upload File",
+                                    "mandatoryFieldsLabel" : "Mandatory Export Fields",
+                                    "markAsDefaultLabel" : "Set As Default",
+                                    "newTemplateButtonLabel" : "Confirm & Save",
+                                    "optionalFieldsLabel" : "Optional Export Fields (Select up to 10)",
+                                    "optionsDropdownLabel" : "View Options",
+                                    "removeAccessLabel" : "Remove",
+                                    "removeAsDefaultLabel" : "Remove Default Status",
+                                    "saveAsTemplateCancelLabel" : "Cancel",
+                                    "saveChangesLabel" : "Save Changes",
+                                    "shareCartButtonLabel" : "Share Cart",
+                                    "shareCartLabel" : "Share",
+                                    "shareModalCancelButtonLabel" : "Cancel",
+                                    "shareModalConfirmButtonLabel" : "Share Cart",
+                                    "shareModalOwnerLabel" : "Owner",
+                                    "shareModalRemoveLabel" : "Remove",
+                                    "shareModalSearchFieldLabel" : "Enter emails or names...",
+                                    "shareModalTitleLabel" : "Share cart",
+                                    "shareWithLabel" : "Share {cartName} with",
+                                    "showDeleteCartOption" : true,
+                                    "showEditCartOption" : true,
+                                    "showExportOption" : true,
+                                    "showGoBackButton" : true,
+                                    "showImportOption" : true,
+                                    "showMarkAsDefaultOption" : true,
+                                    "showRemoveAsDefaultOption" : true,
+                                    "showSaveAsTemplateOption" : true,
+                                    "showShareOptionLabel" : true,
+                                    "templateDescriptionLabel" : "Description (Optional)",
+                                    "templateNameLabel" : "Template Name",
+                                    "variant" : "bare",
+                                    "viewAccessLabel" : "Can View"
+                                  },
+                                  "definition" : "commerce_builder:cartOptions",
+                                  "id" : "888f07ca-0fb9-409c-8bbd-b5acbc7e7c1c",
+                                  "type" : "component"
+                                } ],
+                                "id" : "3680997b-44fd-4516-9bb0-aeb39fe406a3",
+                                "name" : "cartOptions",
+                                "title" : "cartOptions",
+                                "type" : "region"
+                              }, {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "backgroundColor" : "#d9dfe7",
+                                    "borderColor" : "#d9dfe7",
+                                    "borderRadius" : 8,
+                                    "dxpStyle" : { },
+                                    "labelText" : "Default"
+                                  },
+                                  "definition" : "commerce_builder:pill",
+                                  "id" : "2d1e95b5-7fcc-4f69-89b9-83070329c03c",
+                                  "type" : "component"
+                                } ],
+                                "id" : "44a1ae43-c237-4568-991b-45cae3b009e7",
+                                "name" : "defaultPill",
+                                "title" : "defaultPill",
+                                "type" : "region"
+                              }, {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "cancelButtonLabel" : "Cancel",
+                                    "cartData" : "{!CartSummary}",
+                                    "dxpStyle" : { },
+                                    "importAgainButtonLabel" : "Import Again",
+                                    "importCancelButtonLabel" : "Cancel",
+                                    "importDropFileLabel" : "or drop file",
+                                    "importMappingTitleLabel" : "Cart Item Identifiers",
+                                    "importModalSubtitleLabel" : "Import using CSV",
+                                    "importModalTitleLabel" : "Import Cart",
+                                    "importStartImportLabel" : "Start Import",
+                                    "importUploadFileLabel" : "Upload File",
+                                    "mappingErrorCloseButtonLabel" : "Close",
+                                    "mappingErrorMessageLabel" : "{0} Field Mapping Errors Found...",
+                                    "mappingErrorPopupLabel" : "Error Report",
+                                    "showImportAgainOption" : true,
+                                    "viewErrorsButtonLabel" : "View Errors"
+                                  },
+                                  "definition" : "commerce_builder:cartAsyncStateView",
+                                  "id" : "24e1c6fa-91f2-4359-8f2e-626df3d11076",
+                                  "type" : "component"
+                                } ],
+                                "id" : "ad44e158-9c75-4948-adbd-24d44cb925a0",
+                                "name" : "cartAsyncStateView",
+                                "title" : "cartAsyncStateView",
+                                "type" : "region"
+                              } ],
+                              "definition" : "commerce_builder:cartDetailsCardV2",
+                              "id" : "f8de6776-ee47-485f-9193-713a48048d5f",
+                              "type" : "component"
+                            } ],
+                            "id" : "d59a0d73-6129-4326-991f-a7dd3fa065ed",
+                            "name" : "sfdcRepeaterItem",
+                            "title" : "sfdcRepeaterItem",
+                            "type" : "region"
+                          }, {
+                            "children" : [ {
+                              "attributes" : {
+                                "dxpStyle" : { },
+                                "paginatorAttributes" : "{\"nested\":{\"componentName\":\"dxp_content_layout:paginatorShowMore\",\"attributes\":{\"label\":\"Show More\",\"textDecoration\":\"{}\",\"buttonStyle\":\"secondary\",\"size\":\"standard\",\"width\":\"standard\",\"verticalPadding\":\"none\",\"horizontalAlignment\":\"center\"}}}",
+                                "variant" : "showmore"
+                              },
+                              "children" : [ {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "dxpStyle" : { }
+                                  },
+                                  "definition" : "dxp_page_layout:placeHolder",
+                                  "id" : "7a2e0423-a623-4c81-aae0-332a5589c184",
+                                  "type" : "component"
+                                } ],
+                                "id" : "b0a6833e-d46d-4b29-b8b1-ee3399ef33fd",
+                                "name" : "placeholder",
+                                "title" : "placeholder",
+                                "type" : "region"
+                              } ],
+                              "definition" : "dxp_content_layout:paginator2",
+                              "id" : "bdf94440-5335-4ee3-a0d7-2e6dfeaa73fb",
+                              "type" : "component"
+                            } ],
+                            "id" : "a008dc3d-14c5-4452-8ffe-d6d13ac652f5",
+                            "name" : "pagination",
+                            "title" : "pagination",
+                            "type" : "region"
+                          } ],
+                          "definition" : "dxp_content_layout:list",
+                          "id" : "41af215e-24e2-498f-924e-ed1bc902782c",
+                          "type" : "component",
+                          "dataProviders" : [ {
+                            "definition" : "sfdc_cms__commerceCartListDataProvider",
+                            "sfdcExpressionKey" : "CartSummary",
+                            "attributes" : {
+                              "collaborationFilter" : "MyCarts",
+                              "pageSize" : 10
+                            }
+                          } ]
+                        } ],
+                        "id" : "3999c531-f377-4abf-8367-632e8ac13ca8",
+                        "name" : "cartsRepeater",
+                        "title" : "cartsRepeater",
+                        "type" : "region"
+                      } ],
+                      "definition" : "commerce_builder:cartListViewV2",
+                      "id" : "06a881eb-3ce3-411c-b106-358af161078b",
+                      "type" : "component"
+                    } ],
+                    "id" : "6aa6c49c-7752-4d54-87db-d55b6466fe9a",
+                    "name" : "myCarts",
+                    "title" : "myCarts",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "dxpStyle" : { }
+                      },
+                      "children" : [ {
+                        "children" : [ {
+                          "attributes" : {
+                            "dateCreatedNewestLabel" : "Created Date (Newest First)",
+                            "dateCreatedOldestLabel" : "Created Date (Oldest First)",
+                            "dateModifiedNewestLabel" : "Modified Date (Newest First)",
+                            "dateModifiedOldestLabel" : "Modified Date (Oldest First)",
+                            "defaultSortLabel" : "Default",
+                            "defaultSortOrder" : "LastModifiedDateDesc",
+                            "dxpStyle" : { },
+                            "label" : "Sort By"
+                          },
+                          "definition" : "commerce_builder:cartListSortDropdown",
+                          "id" : "fdc57484-2274-46c1-8573-0ae547851dbf",
+                          "type" : "component"
+                        } ],
+                        "id" : "306aa390-b990-4c05-b7b9-3f4a9ff2f79f",
+                        "name" : "sortDropdown",
+                        "title" : "sortDropdown",
+                        "type" : "region"
+                      }, {
+                        "children" : [ {
+                          "attributes" : {
+                            "backgroundColor" : "",
+                            "dxpStyle" : { },
+                            "isLinkable" : false,
+                            "linkAssistiveText" : "",
+                            "paddingHorizontal" : "none",
+                            "paddingVertical" : "none",
+                            "text" : "No carts have been shared with you.",
+                            "textAlign" : "center",
+                            "textDecoration" : "{\"bold\": true}",
+                            "textDisplayInfo" : "{\"headingTag\": \"h3\", \"textStyle\": \"heading-medium\"}"
+                          },
+                          "definition" : "dxp_base:textBlock",
+                          "id" : "a291b69c-1e75-4837-be2f-de757ba62f86",
+                          "type" : "component"
+                        } ],
+                        "id" : "043de80a-9635-4ab2-a04e-6b59f77addaa",
+                        "name" : "emptyListView",
+                        "title" : "emptyListView",
+                        "type" : "region"
+                      }, {
+                        "children" : [ {
+                          "attributes" : {
+                            "autoScrollToMostRecent" : true,
+                            "backgroundColor" : "",
+                            "borderColor" : "",
+                            "borderRadius" : 0,
+                            "borderWidth" : 0,
+                            "dxpStyle" : { },
+                            "isOrderReversed" : false,
+                            "itemSpacing" : "large",
+                            "listType" : "unformatted",
+                            "orderedMarkerAlignment" : "middle",
+                            "orderedMarkerColor" : "",
+                            "orderedMarkerSize" : "body-regular",
+                            "orderedMarkerStartValue" : 1,
+                            "orderedMarkerStyle" : "numbers",
+                            "showPagination" : true,
+                            "unorderedMarkerAlignment" : "middle",
+                            "unorderedMarkerColor" : "",
+                            "unorderedMarkerSize" : "body-regular",
+                            "unorderedMarkerStyle" : "filled-dots",
+                            "width" : 100
+                          },
+                          "children" : [ {
+                            "children" : [ {
+                              "attributes" : {
+                                "cartSummaryData" : "{!CartSummary}",
+                                "dxpStyle" : { },
+                                "itemsLabel" : "Items",
+                                "personalLabel" : "Private",
+                                "secondaryCartCountType" : "TotalProductCount",
+                                "sharedByLabel" : "Shared by {0}",
+                                "sharedWithOneOtherLabel" : "Shared with 1 other",
+                                "sharedWithOthersLabel" : "Shared with {0} others",
+                                "showImageGrid" : true,
+                                "showSecondaryCartItemCount" : true
+                              },
+                              "children" : [ {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "alignItems" : "center",
+                                    "backgroundColor" : "#FFF2E5",
+                                    "borderRadius" : 8,
+                                    "cartSummary" : "{!CartSummary}",
+                                    "dxpStyle" : { },
+                                    "iconColor" : "#EAB24B"
+                                  },
+                                  "children" : [ {
+                                    "children" : [ {
+                                      "attributes" : {
+                                        "backgroundColor" : "",
+                                        "dxpStyle" : { },
+                                        "isLinkable" : false,
+                                        "linkAssistiveText" : "",
+                                        "paddingHorizontal" : "none",
+                                        "paddingVertical" : "none",
+                                        "text" : "{!CartSummary.collaborationLockDetail.lockedByName} ({!CartSummary.collaborationLockDetail.lockedByEmail}) is checking out this cart.",
+                                        "textAlign" : "left",
+                                        "textDecoration" : "{}",
+                                        "textDisplayInfo" : "{\"textStyle\": \"body-regular\", \"headingTag\": \"p\"}"
+                                      },
+                                      "definition" : "dxp_base:textBlock",
+                                      "id" : "a4113f03-9f15-4244-a620-4edd404d7343",
+                                      "type" : "component"
+                                    } ],
+                                    "id" : "5b077127-32f9-4ca3-bd67-54f475b8f46f",
+                                    "name" : "message",
+                                    "title" : "message",
+                                    "type" : "region"
+                                  } ],
+                                  "definition" : "commerce_builder:cartLockBanner",
+                                  "id" : "b4a9a47c-ffc8-4051-a2ce-bb6aee3ab67e",
+                                  "type" : "component"
+                                } ],
+                                "id" : "f2cf91ad-8cb7-469a-b7b9-2438971e6032",
+                                "name" : "cartLock",
+                                "title" : "cartLock",
+                                "type" : "region"
+                              }, {
+                                "id" : "6966dec2-f4ab-4823-ab42-bb137128b197",
+                                "name" : "requestQuote",
+                                "title" : "requestQuote",
+                                "type" : "region"
+                              }, {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "buyerSearchCriteria" : "All",
+                                    "cartData" : "{!CartSummary}",
+                                    "cartDescriptionLabel" : "Description",
+                                    "cartNameLabel" : "Cart Name",
+                                    "checkoutAccessLabel" : "Can Checkout",
+                                    "deleteCartLabel" : "Delete Cart",
+                                    "dxpStyle" : { },
+                                    "editAccessLabel" : "Can Edit",
+                                    "editCartLabel" : "Edit Cart Details",
+                                    "exportAsLabel" : "Export As",
+                                    "exportButtonLabel" : "Confirm and Export",
+                                    "exportCancelLabel" : "Cancel",
+                                    "exportModalTitleLabel" : "Export Cart",
+                                    "exportNameLabel" : "Export Name",
+                                    "exportOptionLabel" : "Export",
+                                    "importCancelLabel" : "Cancel",
+                                    "importDropFileLabel" : "or drop file",
+                                    "importMappingTitleLabel" : "Cart Item Identifiers",
+                                    "importModalSubtitleLabel" : "Import using CSV",
+                                    "importModalTitleLabel" : "Import Cart",
+                                    "importOptionLabel" : "Import",
+                                    "importStartImportLabel" : "Start Import",
+                                    "importUploadFileLabel" : "Upload File",
+                                    "mandatoryFieldsLabel" : "Mandatory Export Fields",
+                                    "markAsDefaultLabel" : "Set As Default",
+                                    "newTemplateButtonLabel" : "Confirm & Save",
+                                    "optionalFieldsLabel" : "Optional Export Fields (Select up to 10)",
+                                    "optionsDropdownLabel" : "View Options",
+                                    "removeAccessLabel" : "Remove",
+                                    "removeAsDefaultLabel" : "Remove Default Status",
+                                    "saveAsTemplateCancelLabel" : "Cancel",
+                                    "saveChangesLabel" : "Save Changes",
+                                    "shareCartButtonLabel" : "Share Cart",
+                                    "shareCartLabel" : "Share",
+                                    "shareModalCancelButtonLabel" : "Cancel",
+                                    "shareModalConfirmButtonLabel" : "Share Cart",
+                                    "shareModalOwnerLabel" : "Owner",
+                                    "shareModalRemoveLabel" : "Remove",
+                                    "shareModalSearchFieldLabel" : "Enter emails or names...",
+                                    "shareModalTitleLabel" : "Share cart",
+                                    "shareWithLabel" : "Share {cartName} with",
+                                    "showDeleteCartOption" : true,
+                                    "showEditCartOption" : true,
+                                    "showExportOption" : true,
+                                    "showGoBackButton" : true,
+                                    "showImportOption" : true,
+                                    "showMarkAsDefaultOption" : true,
+                                    "showRemoveAsDefaultOption" : true,
+                                    "showSaveAsTemplateOption" : true,
+                                    "showShareOptionLabel" : true,
+                                    "templateDescriptionLabel" : "Description (Optional)",
+                                    "templateNameLabel" : "Template Name",
+                                    "variant" : "bare",
+                                    "viewAccessLabel" : "Can View"
+                                  },
+                                  "definition" : "commerce_builder:cartOptions",
+                                  "id" : "3239ed87-a4e2-4e6f-9070-c3e9cfee1542",
+                                  "type" : "component"
+                                } ],
+                                "id" : "3983becb-0452-4059-816b-a697dcc5f357",
+                                "name" : "cartOptions",
+                                "title" : "cartOptions",
+                                "type" : "region"
+                              }, {
+                                "id" : "857ba6f1-a579-4dfa-b058-d317815bde52",
+                                "name" : "defaultPill",
+                                "title" : "defaultPill",
+                                "type" : "region"
+                              }, {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "cancelButtonLabel" : "Cancel",
+                                    "cartData" : "{!CartSummary}",
+                                    "dxpStyle" : { },
+                                    "importAgainButtonLabel" : "Import Again",
+                                    "importCancelButtonLabel" : "Cancel",
+                                    "importDropFileLabel" : "or drop file",
+                                    "importMappingTitleLabel" : "Cart Item Identifiers",
+                                    "importModalSubtitleLabel" : "Import using CSV",
+                                    "importModalTitleLabel" : "Import Cart",
+                                    "importStartImportLabel" : "Start Import",
+                                    "importUploadFileLabel" : "Upload File",
+                                    "mappingErrorCloseButtonLabel" : "Close",
+                                    "mappingErrorMessageLabel" : "{0} Field Mapping Errors Found...",
+                                    "mappingErrorPopupLabel" : "Error Report",
+                                    "showImportAgainOption" : true,
+                                    "viewErrorsButtonLabel" : "View Errors"
+                                  },
+                                  "definition" : "commerce_builder:cartAsyncStateView",
+                                  "id" : "f155a8fc-174c-439a-a6fe-0b13c62ddd6b",
+                                  "type" : "component"
+                                } ],
+                                "id" : "7eb23148-2530-4cd3-bd60-674f0f8464ba",
+                                "name" : "cartAsyncStateView",
+                                "title" : "cartAsyncStateView",
+                                "type" : "region"
+                              } ],
+                              "definition" : "commerce_builder:cartDetailsCardV2",
+                              "id" : "5085c8b4-ccb7-44bc-b804-e691a8478e74",
+                              "type" : "component"
+                            } ],
+                            "id" : "bef1414e-2ae9-4264-a492-c76af68cd328",
+                            "name" : "sfdcRepeaterItem",
+                            "title" : "sfdcRepeaterItem",
+                            "type" : "region"
+                          }, {
+                            "children" : [ {
+                              "attributes" : {
+                                "dxpStyle" : { },
+                                "paginatorAttributes" : "{\"nested\":{\"componentName\":\"dxp_content_layout:paginatorShowMore\",\"attributes\":{\"label\":\"Show More\",\"textDecoration\":\"{}\",\"buttonStyle\":\"secondary\",\"size\":\"standard\",\"width\":\"standard\",\"verticalPadding\":\"none\",\"horizontalAlignment\":\"center\"}}}",
+                                "variant" : "showmore"
+                              },
+                              "children" : [ {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "dxpStyle" : { }
+                                  },
+                                  "definition" : "dxp_page_layout:placeHolder",
+                                  "id" : "21ef2a6a-dc34-4a50-9188-9f6b6c61220b",
+                                  "type" : "component"
+                                } ],
+                                "id" : "5817e0dd-600a-4352-b71e-0e8eea259f5e",
+                                "name" : "placeholder",
+                                "title" : "placeholder",
+                                "type" : "region"
+                              } ],
+                              "definition" : "dxp_content_layout:paginator2",
+                              "id" : "d700905e-a4c2-4860-b940-28dbac685559",
+                              "type" : "component"
+                            } ],
+                            "id" : "41438283-40d4-4253-9962-0e1c07a5c4b3",
+                            "name" : "pagination",
+                            "title" : "pagination",
+                            "type" : "region"
+                          } ],
+                          "definition" : "dxp_content_layout:list",
+                          "id" : "010069c4-7812-42ee-90f1-f91b9ef9459a",
+                          "type" : "component",
+                          "dataProviders" : [ {
+                            "definition" : "sfdc_cms__commerceCartListDataProvider",
+                            "sfdcExpressionKey" : "CartSummary",
+                            "attributes" : {
+                              "collaborationFilter" : "SharedWithMe",
+                              "pageSize" : 10
+                            }
+                          } ]
+                        } ],
+                        "id" : "f0a5b95e-f528-4ab1-87a6-68d8eae59917",
+                        "name" : "cartsRepeater",
+                        "title" : "cartsRepeater",
+                        "type" : "region"
+                      } ],
+                      "definition" : "commerce_builder:cartListViewV2",
+                      "id" : "0456b72f-38c2-4ab8-a89e-abea879769ac",
+                      "type" : "component"
+                    } ],
+                    "id" : "9dafd429-8bf7-4ecb-9e06-7766e4a0f366",
+                    "name" : "sharedWithMe",
+                    "title" : "sharedWithMe",
+                    "type" : "region"
+                  } ],
+                  "definition" : "dxp_layout:tabs",
+                  "id" : "62e1ab17-3305-4bd7-aa0a-1bc7188f9af9",
+                  "type" : "component"
+                } ],
+                "id" : "70ec3fff-6e51-4e03-92bc-f94e40b08958",
+                "name" : "cartListTabs",
+                "title" : "cartListTabs",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "dxpStyle" : { }
+                  },
+                  "children" : [ {
+                    "children" : [ {
+                      "attributes" : {
+                        "dateCreatedNewestLabel" : "Created Date (Newest First)",
+                        "dateCreatedOldestLabel" : "Created Date (Oldest First)",
+                        "dateModifiedNewestLabel" : "Modified Date (Newest First)",
+                        "dateModifiedOldestLabel" : "Modified Date (Oldest First)",
+                        "defaultSortLabel" : "Default",
+                        "defaultSortOrder" : "Default",
+                        "dxpStyle" : { },
+                        "label" : "Sort By"
+                      },
+                      "definition" : "commerce_builder:cartListSortDropdown",
+                      "id" : "84955aa2-6d18-4747-ab2e-93e92b4d963a",
+                      "type" : "component"
+                    } ],
+                    "id" : "3d53a7de-7c4d-43b1-8e5d-02e6b428c1f8",
+                    "name" : "sortDropdown",
+                    "title" : "sortDropdown",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "backgroundColor" : "",
+                        "dxpStyle" : { },
+                        "isLinkable" : false,
+                        "linkAssistiveText" : "",
+                        "paddingHorizontal" : "none",
+                        "paddingVertical" : "none",
+                        "text" : "When you create carts, you'll see them here.",
+                        "textAlign" : "center",
+                        "textDecoration" : "{\"bold\": true}",
+                        "textDisplayInfo" : "{\"headingTag\": \"h3\", \"textStyle\": \"heading-medium\"}"
+                      },
+                      "definition" : "dxp_base:textBlock",
+                      "id" : "42b704bd-c394-4227-9c5d-815c9e5b14a0",
+                      "type" : "component"
+                    } ],
+                    "id" : "f8e77dc5-a6a9-45d0-a709-6764db36ea77",
+                    "name" : "emptyListView",
+                    "title" : "emptyListView",
+                    "type" : "region"
+                  }, {
+                    "children" : [ {
+                      "attributes" : {
+                        "autoScrollToMostRecent" : true,
+                        "backgroundColor" : "",
+                        "borderColor" : "",
+                        "borderRadius" : 0,
+                        "borderWidth" : 0,
+                        "dxpStyle" : { },
+                        "isOrderReversed" : false,
+                        "itemSpacing" : "large",
+                        "listType" : "unformatted",
+                        "orderedMarkerAlignment" : "middle",
+                        "orderedMarkerColor" : "",
+                        "orderedMarkerSize" : "body-regular",
+                        "orderedMarkerStartValue" : 1,
+                        "orderedMarkerStyle" : "numbers",
+                        "showPagination" : true,
+                        "unorderedMarkerAlignment" : "middle",
+                        "unorderedMarkerColor" : "",
+                        "unorderedMarkerSize" : "body-regular",
+                        "unorderedMarkerStyle" : "filled-dots",
+                        "width" : 100
+                      },
+                      "children" : [ {
+                        "children" : [ {
+                          "attributes" : {
+                            "cartSummaryData" : "{!CartSummary}",
+                            "dxpStyle" : { },
+                            "itemsLabel" : "Items",
+                            "personalLabel" : "Private",
+                            "secondaryCartCountType" : "TotalProductCount",
+                            "sharedByLabel" : "Shared by {0}",
+                            "sharedWithOneOtherLabel" : "Shared with 1 other",
+                            "sharedWithOthersLabel" : "Shared with {0} others",
+                            "showImageGrid" : true,
+                            "showSecondaryCartItemCount" : true
+                          },
+                          "children" : [ {
+                            "children" : [ {
+                              "attributes" : {
+                                "alignItems" : "center",
+                                "backgroundColor" : "#FFF2E5",
+                                "borderRadius" : 8,
+                                "cartSummary" : "{!CartSummary}",
+                                "dxpStyle" : { },
+                                "iconColor" : "#EAB24B"
+                              },
+                              "children" : [ {
+                                "children" : [ {
+                                  "attributes" : {
+                                    "backgroundColor" : "",
+                                    "dxpStyle" : { },
+                                    "isLinkable" : false,
+                                    "linkAssistiveText" : "",
+                                    "paddingHorizontal" : "none",
+                                    "paddingVertical" : "none",
+                                    "text" : "Checkout in progress.",
+                                    "textAlign" : "left",
+                                    "textDecoration" : "{}",
+                                    "textDisplayInfo" : "{\"textStyle\": \"body-regular\", \"headingTag\": \"p\"}"
+                                  },
+                                  "definition" : "dxp_base:textBlock",
+                                  "id" : "71999ccd-514d-4491-b966-071385045c3d",
+                                  "type" : "component"
+                                } ],
+                                "id" : "3442dab3-6434-4d11-ae34-4a4d2d8f798e",
+                                "name" : "message",
+                                "title" : "message",
+                                "type" : "region"
+                              } ],
+                              "definition" : "commerce_builder:cartLockBanner",
+                              "id" : "fc5911c5-e9d7-4072-9ac9-402b6fffbab8",
+                              "type" : "component"
+                            } ],
+                            "id" : "86b2a412-9a27-431e-8a59-3a52282dd7a2",
+                            "name" : "cartLock",
+                            "title" : "cartLock",
+                            "type" : "region"
+                          }, {
+                            "children" : [ {
+                              "attributes" : {
+                                "buttonText" : "Request Quote",
+                                "cancelButtonLabel" : "Cancel",
+                                "cancelButtonSize" : "standard",
+                                "cartSummaryData" : "{!CartSummary}",
+                                "descriptionLabel" : "Describe the reason for a new quote, include important information for us to consider your request.",
+                                "dxpStyle" : { },
+                                "infoText" : "Sending this request converts your cart to a quote and removes any applied promotions. You can view your quote in My Quotes page.",
+                                "isRequiredDescription" : false,
+                                "isRequiredQuoteRequiredByDate" : false,
+                                "quoteRequiredByDateLabel" : "Quote Needed By",
+                                "sendRequestButtonLabel" : "Send Request",
+                                "sendRequestButtonSize" : "standard",
+                                "showDescription" : true,
+                                "showInfotext" : true,
+                                "showQuoteRequiredByDate" : true,
+                                "showTitle" : true,
+                                "size" : "standard",
+                                "titleText" : "New Quote Request",
+                                "variant" : "secondary",
+                                "width" : "standard"
+                              },
+                              "definition" : "commerce_builder:requestQuoteButton",
+                              "id" : "10129b45-916b-4a2c-b248-6e70d01aa181",
+                              "type" : "component"
+                            } ],
+                            "id" : "da62f458-91ae-451b-877c-4f926da10ae6",
+                            "name" : "requestQuote",
+                            "title" : "requestQuote",
+                            "type" : "region"
+                          }, {
+                            "children" : [ {
+                              "attributes" : {
+                                "buyerSearchCriteria" : "All",
+                                "cartData" : "{!CartSummary}",
+                                "cartDescriptionLabel" : "Description",
+                                "cartNameLabel" : "Cart Name",
+                                "checkoutAccessLabel" : "Can Checkout",
+                                "deleteCartLabel" : "Delete Cart",
+                                "dxpStyle" : { },
+                                "editAccessLabel" : "Can Edit",
+                                "editCartLabel" : "Edit Cart Details",
+                                "exportAsLabel" : "Export As",
+                                "exportButtonLabel" : "Confirm and Export",
+                                "exportCancelLabel" : "Cancel",
+                                "exportModalTitleLabel" : "Export Cart",
+                                "exportNameLabel" : "Export Name",
+                                "exportOptionLabel" : "Export",
+                                "importCancelLabel" : "Cancel",
+                                "importDropFileLabel" : "or drop file",
+                                "importMappingTitleLabel" : "Cart Item Identifiers",
+                                "importModalSubtitleLabel" : "Import using CSV",
+                                "importModalTitleLabel" : "Import Cart",
+                                "importOptionLabel" : "Import",
+                                "importStartImportLabel" : "Start Import",
+                                "importUploadFileLabel" : "Upload File",
+                                "mandatoryFieldsLabel" : "Mandatory Export Fields",
+                                "markAsDefaultLabel" : "Set As Default",
+                                "newTemplateButtonLabel" : "Confirm & Save",
+                                "optionalFieldsLabel" : "Optional Export Fields (Select up to 10)",
+                                "optionsDropdownLabel" : "View Options",
+                                "removeAccessLabel" : "Remove",
+                                "removeAsDefaultLabel" : "Remove Default Status",
+                                "saveAsTemplateCancelLabel" : "Cancel",
+                                "saveChangesLabel" : "Save Changes",
+                                "shareCartButtonLabel" : "Share Cart",
+                                "shareCartLabel" : "Share",
+                                "shareModalCancelButtonLabel" : "Cancel",
+                                "shareModalConfirmButtonLabel" : "Share Cart",
+                                "shareModalOwnerLabel" : "Owner",
+                                "shareModalRemoveLabel" : "Remove",
+                                "shareModalSearchFieldLabel" : "Enter emails or names...",
+                                "shareModalTitleLabel" : "Share cart",
+                                "shareWithLabel" : "Share {cartName} with",
+                                "showDeleteCartOption" : true,
+                                "showEditCartOption" : true,
+                                "showExportOption" : true,
+                                "showGoBackButton" : true,
+                                "showImportOption" : true,
+                                "showMarkAsDefaultOption" : true,
+                                "showRemoveAsDefaultOption" : true,
+                                "showSaveAsTemplateOption" : true,
+                                "showShareOptionLabel" : true,
+                                "templateDescriptionLabel" : "Description (Optional)",
+                                "templateNameLabel" : "Template Name",
+                                "variant" : "bare",
+                                "viewAccessLabel" : "Can View"
+                              },
+                              "definition" : "commerce_builder:cartOptions",
+                              "id" : "638cd659-bf69-4b41-8117-49f546620930",
+                              "type" : "component"
+                            } ],
+                            "id" : "dd8cb7f0-40b5-4fee-a773-8a57b7fbb983",
+                            "name" : "cartOptions",
+                            "title" : "cartOptions",
+                            "type" : "region"
+                          }, {
+                            "children" : [ {
+                              "attributes" : {
+                                "backgroundColor" : "#d9dfe7",
+                                "borderColor" : "#d9dfe7",
+                                "borderRadius" : 8,
+                                "dxpStyle" : { },
+                                "labelText" : "Default"
+                              },
+                              "definition" : "commerce_builder:pill",
+                              "id" : "ea5b4e98-0420-4c79-8972-69f32cfd1b40",
+                              "type" : "component"
+                            } ],
+                            "id" : "e9ae88b5-cd1d-437a-9fde-3b28cf1a79bc",
+                            "name" : "defaultPill",
+                            "title" : "defaultPill",
+                            "type" : "region"
+                          }, {
+                            "children" : [ {
+                              "attributes" : {
+                                "cancelButtonLabel" : "Cancel",
+                                "cartData" : "{!CartSummary}",
+                                "dxpStyle" : { },
+                                "importAgainButtonLabel" : "Import Again",
+                                "importCancelButtonLabel" : "Cancel",
+                                "importDropFileLabel" : "or drop file",
+                                "importMappingTitleLabel" : "Cart Item Identifiers",
+                                "importModalSubtitleLabel" : "Import using CSV",
+                                "importModalTitleLabel" : "Import Cart",
+                                "importStartImportLabel" : "Start Import",
+                                "importUploadFileLabel" : "Upload File",
+                                "mappingErrorCloseButtonLabel" : "Close",
+                                "mappingErrorMessageLabel" : "{0} Field Mapping Errors Found...",
+                                "mappingErrorPopupLabel" : "Error Report",
+                                "showImportAgainOption" : true,
+                                "viewErrorsButtonLabel" : "View Errors"
+                              },
+                              "definition" : "commerce_builder:cartAsyncStateView",
+                              "id" : "0b26c8db-406e-4a25-8e3e-2bb112f2b045",
+                              "type" : "component"
+                            } ],
+                            "id" : "918d1ba2-93e7-46d7-8d5f-a595bf7bb242",
+                            "name" : "cartAsyncStateView",
+                            "title" : "cartAsyncStateView",
+                            "type" : "region"
+                          } ],
+                          "definition" : "commerce_builder:cartDetailsCardV2",
+                          "id" : "a62c8e98-62f3-4df6-9135-1782b777d71f",
+                          "type" : "component"
+                        } ],
+                        "id" : "e7e0ef2d-d4f3-46af-a99b-596dc585d337",
+                        "name" : "sfdcRepeaterItem",
+                        "title" : "sfdcRepeaterItem",
+                        "type" : "region"
+                      }, {
+                        "children" : [ {
+                          "attributes" : {
+                            "dxpStyle" : { },
+                            "paginatorAttributes" : "{\"nested\":{\"componentName\":\"dxp_content_layout:paginatorShowMore\",\"attributes\":{\"label\":\"Show More\",\"textDecoration\":\"{}\",\"buttonStyle\":\"secondary\",\"size\":\"standard\",\"width\":\"standard\",\"verticalPadding\":\"none\",\"horizontalAlignment\":\"center\"}}}",
+                            "variant" : "showmore"
+                          },
+                          "children" : [ {
+                            "children" : [ {
+                              "attributes" : {
+                                "dxpStyle" : { }
+                              },
+                              "definition" : "dxp_page_layout:placeHolder",
+                              "id" : "7e98d921-2271-4f31-86c9-fcead642f810",
+                              "type" : "component"
+                            } ],
+                            "id" : "8b7f822c-850b-4d07-9b5c-ce99de8ffc75",
+                            "name" : "placeholder",
+                            "title" : "placeholder",
+                            "type" : "region"
+                          } ],
+                          "definition" : "dxp_content_layout:paginator2",
+                          "id" : "13552b29-c6d2-4180-ad44-faef03162d74",
+                          "type" : "component"
+                        } ],
+                        "id" : "4e5182b4-d375-47d5-8197-e24b5f90b6dc",
+                        "name" : "pagination",
+                        "title" : "pagination",
+                        "type" : "region"
+                      } ],
+                      "definition" : "dxp_content_layout:list",
+                      "id" : "837104a3-e9c8-4181-948a-c6bf48cc41b7",
+                      "type" : "component",
+                      "dataProviders" : [ {
+                        "definition" : "sfdc_cms__commerceCartListDataProvider",
+                        "sfdcExpressionKey" : "CartSummary",
+                        "attributes" : {
+                          "collaborationFilter" : "MyCarts",
+                          "pageSize" : 10
+                        }
+                      } ]
+                    } ],
+                    "id" : "c0d1a100-9fa8-4a4d-973b-a352f38abdaa",
+                    "name" : "cartsRepeater",
+                    "title" : "cartsRepeater",
+                    "type" : "region"
+                  } ],
+                  "definition" : "commerce_builder:cartListViewV2",
+                  "id" : "4fcb8ef6-1e1c-4dba-96ee-63a4f28f35b4",
+                  "type" : "component"
+                } ],
+                "id" : "3f01538f-c9f9-44d3-aaa9-8282ccc800af",
+                "name" : "cartList",
+                "title" : "cartList",
+                "type" : "region"
+              } ],
+              "definition" : "commerce_builder:cartListContainerV2",
+              "id" : "e1fee1da-3f06-496a-b392-08c833279a9f",
+              "type" : "component"
+            } ],
+            "id" : "af368319-7e93-4faf-b417-ea30bda5fb30",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "540cd415-e583-4eae-a047-27eae91ea1dc",
+          "type" : "component"
+        } ],
+        "id" : "ca679db8-2906-46af-8cdf-b04baa1eff8e",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "dxpStyle" : { },
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "8d0c2cef-7906-4b5c-85f8-d1c94aa5e43e",
+          "type" : "component"
+        } ],
+        "id" : "b9beb5a4-750e-448c-baa5-f3560191ce0d",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "a340ce02-a114-4683-832f-9da0053ea84a",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "cart-list"
+  },
+  "urlName" : "cart-list"
+}

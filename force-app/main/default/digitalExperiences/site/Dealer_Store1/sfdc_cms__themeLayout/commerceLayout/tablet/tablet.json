@@ -8,30 +8,23 @@
           "alignment" : "left",
           "logoWidth" : "150"
         },
-        "id" : "1b2ba58d-68aa-4323-9d96-b84e252ed87b"
-      }, {
-        "attributes" : {
-          "dxpStyle" : {
-            "padding" : {
-              "bottom" : "0%",
-              "left" : "8%",
-              "right" : "8%",
-              "top" : "8%"
-            }
-          },
-          "maxContentWidth" : "440px"
-        },
-        "id" : "e0ba1ce9-23c5-408f-9bb4-cc98fe732f29"
+        "id" : "dec4ac16-6117-40be-992b-a6608fe3e830"
       }, {
         "attributes" : {
           "flexAlignment" : "flex-end"
         },
-        "id" : "0ee406e8-df5a-4371-bcaf-65e8ba66e87e"
+        "id" : "c330c562-8b0f-4ec0-bc77-e8e6b1aee038"
       }, {
         "attributes" : {
           "pickerButtonAlignment" : "right"
         },
-        "id" : "c04d2a3b-c844-4832-a7b5-cc45be87d952"
+        "id" : "b1088b01-4401-4163-bc98-35e427687398"
+      }, {
+        "id" : "4c777757-d447-4def-ae20-3c645b3c0cd9",
+        "attributes" : {
+          "logoWidth" : "150",
+          "alignment" : "left"
+        }
       } ]
     }
   },

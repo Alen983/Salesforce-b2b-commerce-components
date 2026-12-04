@@ -7,6 +7,7 @@
       "children" : [ {
         "children" : [ {
           "attributes" : {
+            "dxpStyle" : { },
             "hidePromoBanner" : false,
             "hideWishlistShortcut" : true
           },
@@ -16,31 +17,33 @@
                 "columnGutterWidth" : "",
                 "columnMinHeight" : "",
                 "columnVerticalAlign" : "flex-start",
+                "dxpStyle" : { },
                 "layoutDirectionDesktop" : "row",
                 "layoutDirectionMobile" : "column",
                 "layoutDirectionTablet" : "column",
-                "sectionConfig" : "{\"UUID\":\"be47eb33-1786-4674-8784-3cb35df60b43\",\"columns\":[{\"UUID\":\"d7cafb23-61a6-470d-a2fe-a3f673ab2a8c\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}"
+                "sectionConfig" : "{\"UUID\":\"9888798a-d92c-4d5e-a128-79620af1437f\",\"columns\":[{\"UUID\":\"383580e0-2b79-4d7a-a88f-d89c5fe2e71a\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}"
               },
               "children" : [ {
                 "children" : [ {
                   "attributes" : {
+                    "dxpStyle" : { },
                     "imageInfos" : "",
                     "richTextValue" : "<div style=\"background-color:#1C1C1C; padding:0.625rem;\"><p style=\"text-align: center; color: #fff; font-family: Poppins;\">Exclusive winter sale ends this Friday. <a style=\"color: #fff; text-decoration: underline;\" href=\"/category/products\" target=\"_blank\">View Sale</a></p></div>"
                   },
                   "definition" : "community_builder:htmlEditor",
-                  "id" : "4b3394af-32a2-427d-b41e-8ac7a14e5dc4",
+                  "id" : "0d5da970-4eb9-424f-b6e3-520e6945dbab",
                   "type" : "component"
                 } ],
-                "id" : "d7cafb23-61a6-470d-a2fe-a3f673ab2a8c",
+                "id" : "383580e0-2b79-4d7a-a88f-d89c5fe2e71a",
                 "name" : "col1",
                 "title" : "Column 1",
                 "type" : "region"
               } ],
               "definition" : "dxp_layout:columns",
-              "id" : "be47eb33-1786-4674-8784-3cb35df60b43",
+              "id" : "9888798a-d92c-4d5e-a128-79620af1437f",
               "type" : "component"
             } ],
-            "id" : "9b417620-cda7-4a51-a99a-f1641c34fc3d",
+            "id" : "41d92613-b3f8-425a-9104-6d1eddced836",
             "name" : "promoBanner",
             "title" : "Rich Text Editor (Promo Banner)",
             "type" : "region"
@@ -48,15 +51,27 @@
             "children" : [ {
               "attributes" : {
                 "alignment" : "left",
-                "imageInfo" : "",
+                "dxpStyle" : { },
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MC3SVVZHQN2ZAZBARZXJFLYV3WCI?lastModifiedDate=Wed Dec 02 10:07:39 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MC3SVVZHQN2ZAZBARZXJFLYV3WCI\",\"contentType\":null}}",
                 "imageInfoMobile" : "",
                 "logoWidth" : 250
               },
               "definition" : "dxp_content_layout:siteLogo",
-              "id" : "4a5e9ffd-982b-47c3-ab75-0bbe3dc43bc1",
+              "id" : "a777c909-bb66-4a3e-9bb8-002250b1c43a",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "left",
+                "dxpStyle" : { },
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MC3SVVZHQN2ZAZBARZXJFLYV3WCI?lastModifiedDate=Wed Dec 02 10:07:39 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MC3SVVZHQN2ZAZBARZXJFLYV3WCI\",\"contentType\":null}}",
+                "imageInfoMobile" : "",
+                "logoWidth" : 250
+              },
+              "definition" : "dxp_content_layout:siteLogo",
+              "id" : "1e272326-efb1-47ae-b627-06e6d6492c17",
               "type" : "component"
             } ],
-            "id" : "1a86580b-20b1-4d05-94e3-04e55495ba23",
+            "id" : "4e241584-4731-49dc-aa77-21e8226abd0e",
             "name" : "storeLogo",
             "title" : "Site Logo",
             "type" : "region"
@@ -64,14 +79,15 @@
             "children" : [ {
               "attributes" : {
                 "alignment" : "left",
+                "dxpStyle" : { },
                 "showBackLabel" : true,
                 "showHomeLink" : true
               },
               "definition" : "commerce_builder:drilldownNavigation",
-              "id" : "c12f9363-d9d7-4889-b56a-f91bc263b307",
+              "id" : "81a0e51d-e23e-4ee1-99bd-9fc89746c577",
               "type" : "component"
             } ],
-            "id" : "336762a9-8512-45fa-b0fc-0a2d180f5742",
+            "id" : "de075a31-e882-4520-949b-39cdd743bdeb",
             "name" : "navigation",
             "title" : "Multilevel Navigation Menu",
             "type" : "region"
@@ -79,26 +95,28 @@
             "children" : [ {
               "attributes" : {
                 "borderRadius" : 0,
+                "dxpStyle" : { },
                 "placeholderText" : "Enter keyword",
                 "showSearchButton" : true,
                 "showSearchSuggestionsSetup" : true
               },
               "definition" : "commerce_builder:searchInput",
-              "id" : "c7a0fad9-83c0-4557-a92e-060cf898853e",
+              "id" : "078cab6c-eb71-4660-8410-15561a2c77bd",
               "type" : "component"
             } ],
-            "id" : "a0ce6c84-44b3-4f2b-b309-d11350f29086",
+            "id" : "f676c190-34ec-4a59-b40c-f0b005c94e9b",
             "name" : "searchInput",
             "title" : "Search Bar",
             "type" : "region"
           }, {
-            "id" : "c0a7eb7a-3875-4055-939e-c7432da9895b",
+            "id" : "40d2cba2-7403-4f05-8fb6-e9b81d1c17d6",
             "name" : "shopperCopilot",
             "title" : "Storefront Chat",
             "type" : "region"
           }, {
             "children" : [ {
               "attributes" : {
+                "dxpStyle" : { },
                 "iconStyle" : "userIcon",
                 "includeCompanyName" : false,
                 "logOutLabel" : "Log Out",
@@ -107,27 +125,28 @@
                 "loginLinkTextOrientation" : "leftOfIcon",
                 "menuStyle" : "iconAndName",
                 "userNameTextOrientation" : "leftOfIcon",
-                "userProfileMenuNavigationMenuEditor" : "Default_User_Profile_Menu1"
+                "userProfileMenuNavigationMenuEditor" : "Default_User_Profile_Menu"
               },
               "definition" : "commerce_builder:userProfileMenu",
-              "id" : "7793de3f-bd37-4715-82e5-89aa4403c66f",
+              "id" : "f30c55c0-639f-4d65-9b6c-46bce4a142de",
               "type" : "component"
             } ],
-            "id" : "21e57c27-32dc-4066-900c-071ac7072788",
+            "id" : "cf47f802-defc-4c8c-a52f-042fa8939511",
             "name" : "myAccount",
             "title" : "Profile Menu",
             "type" : "region"
           }, {
             "children" : [ {
               "attributes" : {
+                "dxpStyle" : { },
                 "iconType" : "heart",
                 "isOutlined" : true
               },
               "definition" : "commerce_builder:wishlistShortcut",
-              "id" : "0703988d-c864-4842-b21b-0e260ab56097",
+              "id" : "9b6baa61-bcea-4255-a981-a30aa1b79a06",
               "type" : "component"
             } ],
-            "id" : "b18dbaf6-f099-48f4-9692-1c16f0679de4",
+            "id" : "16f5a0a5-75bb-4abc-8da0-9e084191e0d9",
             "name" : "wishlist",
             "title" : "List Badge",
             "type" : "region"
@@ -139,12 +158,11 @@
                 "continueShoppingButtonSize" : "standard",
                 "continueShoppingButtonText" : "Continue Shopping",
                 "countType" : "TotalProductCount",
-                "defaultPillLabel" : "Default",
+                "dxpStyle" : { },
                 "headerText" : "My Cart",
                 "paymentMethodSetId" : "",
                 "recommendationHeaderText" : "You May Also Like",
                 "recommendationPriceDisplayType" : "displayAllPrices",
-                "showCartDropdown" : false,
                 "showContinueShoppingButton" : true,
                 "showCount" : true,
                 "showExpressCheckoutButton" : false,
@@ -156,20 +174,20 @@
                 "viewCartButtonSize" : "standard",
                 "viewCartButtonText" : "View Cart"
               },
-              "definition" : "commerce_builder:multiCartBadge",
-              "id" : "fec7b71e-d7ea-4504-9a0d-3988e9f44394",
+              "definition" : "commerce_builder:cartBadge",
+              "id" : "c6f92d70-b551-445e-9791-43ae581b579c",
               "type" : "component"
             } ],
-            "id" : "9e799dca-aa1b-4452-8039-c65343fcf571",
+            "id" : "cf094f82-0dae-4e0e-b673-1016cc577f5b",
             "name" : "cart",
             "title" : "Cart Badge",
             "type" : "region"
           } ],
           "definition" : "commerce_builder:layoutHeader",
-          "id" : "1e5336b3-958d-4337-be2f-b4d05eb8d0e3",
+          "id" : "5871f4b1-776e-4240-b38e-00748382e536",
           "type" : "component"
         } ],
-        "id" : "d24c1758-5c65-46c1-ad0d-5a30fd069281",
+        "id" : "0c77ce88-6db1-414b-b297-d6d7abae7f2c",
         "name" : "header",
         "title" : "Header",
         "type" : "region"
@@ -177,26 +195,28 @@
         "children" : [ {
           "attributes" : {
             "acceptButtonText" : "Accept",
+            "dxpStyle" : { },
             "excludedPages" : "Privacy_Policy\nTerms_And_Conditions",
             "rejectButtonText" : "Reject"
           },
           "children" : [ {
             "children" : [ {
               "attributes" : {
+                "dxpStyle" : { },
                 "imageInfos" : "",
                 "richTextValue" : "<p style=\"text-align: center;\"><strong style=\"font-size: 18px;\">Cookie Consent</strong></p><p style=\"text-align: center;\"><br></p><p style=\"text-align: center;\">Your cookie consent policy lives <a href=\"{!Site.basePath}/privacy-policy\" rel=\"noopener noreferrer\" target=\"_blank\"><strong>here</strong></a>. Replace the place holder property with your own.</p>"
               },
               "definition" : "community_builder:richTextEditor",
-              "id" : "82d69945-7944-4064-8e59-1eb091d7e700",
+              "id" : "3ec84102-9f1a-4805-a727-86de20bd0405",
               "type" : "component"
             } ],
-            "id" : "d5c3117d-ec7e-496d-891f-f420153a8b99",
+            "id" : "370f1aeb-c5e1-4eb4-ad98-e8618378f47c",
             "name" : "content",
             "title" : "Content",
             "type" : "region"
           } ],
           "definition" : "commerce_builder:consentBlanket",
-          "id" : "565b0180-d5a7-4529-99ec-7c10ea2858b8",
+          "id" : "c8e534eb-592f-4d2a-829a-97837da54833",
           "type" : "component"
         }, {
           "attributes" : {
@@ -216,16 +236,17 @@
             "layoutDirectionTablet" : "row",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"d2742f8f-14d1-4e7c-827b-cb4f004d2811\",\"columns\":[{\"UUID\":\"735385b2-2b12-4685-9fbc-1cfadf64cbdc\",\"columnName\":\"Column 1\",\"columnKey\":\"commerce_linklist_ourcompany\",\"columnWidth\":\"3\",\"seedComponents\":null},{\"UUID\":\"c0edaddc-e346-48d5-95f0-28378aa5f800\",\"columnName\":\"Column 2\",\"columnKey\":\"commerce_linklist_gethelp\",\"columnWidth\":\"3\",\"seedComponents\":null},{\"UUID\":\"31ec053a-f4c1-4510-9c0e-e6e4af21ebcc\",\"columnName\":\"Column 3\",\"columnKey\":\"commerce_linklist_account\",\"columnWidth\":\"3\",\"seedComponents\":null},{\"UUID\":\"02bf4e7b-0b11-4eff-84db-fd72c870bc3e\",\"columnName\":\"Column 4\",\"columnKey\":\"col4\",\"columnWidth\":\"3\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"01830877-9075-4857-a420-c52e4e633b60\",\"columns\":[{\"UUID\":\"d46e44e3-e2f0-4b3e-ac8c-239c8fcf3204\",\"columnName\":\"Column 1\",\"columnKey\":\"commerce_linklist_ourcompany\",\"columnWidth\":\"3\",\"seedComponents\":null},{\"UUID\":\"4f85179f-6a53-4d60-85b7-9b6ae043310b\",\"columnName\":\"Column 2\",\"columnKey\":\"commerce_linklist_gethelp\",\"columnWidth\":\"3\",\"seedComponents\":null},{\"UUID\":\"3e668403-7678-4c62-909a-632c3a69296e\",\"columnName\":\"Column 3\",\"columnKey\":\"commerce_linklist_account\",\"columnWidth\":\"3\",\"seedComponents\":null},{\"UUID\":\"c213f622-4b7d-4f36-bba5-853d5762ce40\",\"columnName\":\"Column 4\",\"columnKey\":\"col4\",\"columnWidth\":\"3\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
           "children" : [ {
             "children" : [ {
               "attributes" : {
+                "dxpStyle" : { },
                 "linkSpacing" : "small",
                 "maxDepth" : "1",
-                "menuEditor" : "Default_Our_Company_Menu1",
+                "menuEditor" : "Default_Our_Company_Menu",
                 "textAlign" : "left",
                 "textDecoration" : "{}",
                 "textDisplayInfo" : "{\"textStyle\": \"body-regular\"}"
@@ -234,6 +255,7 @@
                 "children" : [ {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -244,28 +266,29 @@
                     "textDisplayInfo" : "{\"textStyle\": \"heading-small\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "e8cb1931-a0e3-4b66-8953-6d0701af7ef1",
+                  "id" : "7d4fbc53-0c24-4589-b589-9641b3f327c8",
                   "type" : "component"
                 } ],
-                "id" : "57a97c90-785e-4060-9e54-88afb5657a84",
+                "id" : "ff15540e-b61d-439e-b628-61e1a5582e7e",
                 "name" : "header",
                 "title" : "Header",
                 "type" : "region"
               } ],
               "definition" : "commerce_builder:linkList",
-              "id" : "c0cc7707-272f-45f7-9b4a-e09d83c3373e",
+              "id" : "37370189-0b21-402e-a6c1-5e99e97de63e",
               "type" : "component"
             } ],
-            "id" : "735385b2-2b12-4685-9fbc-1cfadf64cbdc",
+            "id" : "d46e44e3-e2f0-4b3e-ac8c-239c8fcf3204",
             "name" : "commerce_linklist_ourcompany",
             "title" : "commerce_linklist_ourcompany",
             "type" : "region"
           }, {
             "children" : [ {
               "attributes" : {
+                "dxpStyle" : { },
                 "linkSpacing" : "small",
                 "maxDepth" : "1",
-                "menuEditor" : "Default_Get_Help_Menu1",
+                "menuEditor" : "Default_Get_Help_Menu",
                 "textAlign" : "left",
                 "textDecoration" : "{}",
                 "textDisplayInfo" : "{\"textStyle\": \"body-regular\"}"
@@ -274,6 +297,7 @@
                 "children" : [ {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -284,28 +308,29 @@
                     "textDisplayInfo" : "{\"textStyle\": \"heading-small\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "23511441-ad98-49a6-b7b3-9b51ab4a9619",
+                  "id" : "7d94441c-99ad-4114-9425-082d695292cf",
                   "type" : "component"
                 } ],
-                "id" : "292369eb-741d-455c-b02d-757a7efb8429",
+                "id" : "2e48f56d-8488-4217-85ec-30761996cd86",
                 "name" : "header",
                 "title" : "Header",
                 "type" : "region"
               } ],
               "definition" : "commerce_builder:linkList",
-              "id" : "151bc4f0-3a22-4982-85fd-bcdfc73aee80",
+              "id" : "83cf71e1-c85e-471f-bcaa-ee152585606a",
               "type" : "component"
             } ],
-            "id" : "c0edaddc-e346-48d5-95f0-28378aa5f800",
+            "id" : "4f85179f-6a53-4d60-85b7-9b6ae043310b",
             "name" : "commerce_linklist_gethelp",
             "title" : "commerce_linklist_gethelp",
             "type" : "region"
           }, {
             "children" : [ {
               "attributes" : {
+                "dxpStyle" : { },
                 "linkSpacing" : "small",
                 "maxDepth" : "1",
-                "menuEditor" : "Default_My_Account_Menu1",
+                "menuEditor" : "Default_My_Account_Menu",
                 "textAlign" : "left",
                 "textDecoration" : "{}",
                 "textDisplayInfo" : "{\"textStyle\": \"body-regular\"}"
@@ -314,6 +339,7 @@
                 "children" : [ {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -324,31 +350,32 @@
                     "textDisplayInfo" : "{\"textStyle\": \"heading-small\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "1ce77f9c-5c1a-4496-8fd8-fbb7ae3b7aab",
+                  "id" : "3575d053-1ad8-4660-ab11-e3d3579c792a",
                   "type" : "component"
                 } ],
-                "id" : "9fcd6161-2523-427e-9478-3ee389715832",
+                "id" : "3f7400a6-eba3-4496-b925-26bcdadb1dd8",
                 "name" : "header",
                 "title" : "Header",
                 "type" : "region"
               } ],
               "definition" : "commerce_builder:linkList",
-              "id" : "7de4521b-7195-43f7-a08a-403aa6ca4026",
+              "id" : "ab82fe4f-5883-4917-89a8-a73e0cbfff2d",
               "type" : "component"
             } ],
-            "id" : "31ec053a-f4c1-4510-9c0e-e6e4af21ebcc",
+            "id" : "3e668403-7678-4c62-909a-632c3a69296e",
             "name" : "commerce_linklist_account",
             "title" : "commerce_linklist_account",
             "type" : "region"
           }, {
             "children" : [ {
               "attributes" : {
+                "dxpStyle" : { },
                 "flexAlignment" : "flex-end",
-                "menuName" : "Default_Social_Media_Menu1",
+                "menuName" : "Default_Social_Media_Menu",
                 "orientation" : "horizontal"
               },
               "definition" : "commerce_builder:socialLinks",
-              "id" : "1edde127-a4fe-47d7-bc4b-14218f03076b",
+              "id" : "22272208-2b5f-4ad9-b087-5b89ca35a3d8",
               "type" : "component"
             }, {
               "attributes" : {
@@ -384,16 +411,16 @@
                 "sort" : "country"
               },
               "definition" : "commerce_builder:countryPickerV2",
-              "id" : "f80a047d-b6b0-4068-96d0-714a8bdbb8d1",
+              "id" : "a54041f6-b569-4fae-a84b-75e77e7267de",
               "type" : "component"
             } ],
-            "id" : "02bf4e7b-0b11-4eff-84db-fd72c870bc3e",
+            "id" : "c213f622-4b7d-4f36-bba5-853d5762ce40",
             "name" : "col4",
             "title" : "Column 4",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "d2742f8f-14d1-4e7c-827b-cb4f004d2811",
+          "id" : "01830877-9075-4857-a420-c52e4e633b60",
           "scopedBrandingSetId" : "B2B_Footer",
           "type" : "component"
         }, {
@@ -414,7 +441,7 @@
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"df16b98e-891c-48e4-9168-cdca1012a380\",\"columns\":[{\"UUID\":\"051181b3-7337-4f36-9854-012f60c8f4d0\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"7e9b3bae-79d3-4bcf-9297-f772d138c8f2\",\"columns\":[{\"UUID\":\"7248bec0-0c40-4089-85ef-e821aa35d20a\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -422,21 +449,22 @@
             "children" : [ {
               "attributes" : {
                 "alignment" : "center",
+                "dxpStyle" : { },
                 "lineStyle" : "solid",
                 "size" : 1,
                 "width" : 100
               },
               "definition" : "dxp_base:horizontalLine",
-              "id" : "0a80f81c-f96e-42a5-a40f-7e0bf9ea552e",
+              "id" : "b81a8de5-050c-49d0-a96a-1f2bc7ccd4c9",
               "type" : "component"
             } ],
-            "id" : "051181b3-7337-4f36-9854-012f60c8f4d0",
+            "id" : "7248bec0-0c40-4089-85ef-e821aa35d20a",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "df16b98e-891c-48e4-9168-cdca1012a380",
+          "id" : "7e9b3bae-79d3-4bcf-9297-f772d138c8f2",
           "scopedBrandingSetId" : "B2B_Footer",
           "type" : "component"
         }, {
@@ -457,7 +485,7 @@
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"b157549d-cabc-4584-aa7f-ff3c97b95d2e\",\"columns\":[{\"UUID\":\"b3ebe8fa-6454-4401-8980-3e7f23d8f05e\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"d6c71a0e-401f-4c7b-ac33-588a0482434b\",\"columns\":[{\"UUID\":\"b7201526-b65b-4bc5-8592-3e843c6cb51c\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -465,35 +493,50 @@
             "children" : [ {
               "attributes" : {
                 "alignment" : "left",
-                "imageInfo" : "",
+                "dxpStyle" : { },
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MC3SVVZHQN2ZAZBARZXJFLYV3WCI?lastModifiedDate=Wed Dec 02 10:07:39 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MC3SVVZHQN2ZAZBARZXJFLYV3WCI\",\"contentType\":null}}",
                 "imageInfoMobile" : "",
                 "logoWidth" : 250
               },
               "definition" : "dxp_content_layout:siteLogo",
-              "id" : "5e46915f-570f-4132-a440-71691ee125bf",
+              "id" : "9be30f74-143f-438e-a56b-30c146426cba",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "alignment" : "left",
+                "dxpStyle" : { },
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MC3SVVZHQN2ZAZBARZXJFLYV3WCI?lastModifiedDate=Wed Dec 02 10:07:39 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MC3SVVZHQN2ZAZBARZXJFLYV3WCI\",\"contentType\":null}}",
+                "imageInfoMobile" : "",
+                "logoWidth" : 250
+              },
+              "definition" : "dxp_content_layout:siteLogo",
+              "id" : "d353dbc4-5d4d-4e14-ae53-9693099caecd",
               "type" : "component"
             } ],
-            "id" : "b3ebe8fa-6454-4401-8980-3e7f23d8f05e",
+            "id" : "b7201526-b65b-4bc5-8592-3e843c6cb51c",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "b157549d-cabc-4584-aa7f-ff3c97b95d2e",
+          "id" : "d6c71a0e-401f-4c7b-ac33-588a0482434b",
           "scopedBrandingSetId" : "B2B_Footer",
           "type" : "component"
         } ],
-        "id" : "b79ffc21-97b0-450e-9aa2-6db0ab4a6f68",
+        "id" : "02f62dc2-744a-49ad-8aef-140aa0efac9d",
         "name" : "footer",
         "title" : "Footer",
         "type" : "region"
       }, {
         "children" : [ {
-          "attributes" : { },
+          "attributes" : {
+            "dxpStyle" : { }
+          },
           "children" : [ {
             "children" : [ {
               "attributes" : {
                 "backgroundColor" : "",
+                "dxpStyle" : { },
                 "isLinkable" : false,
                 "linkAssistiveText" : "",
                 "paddingHorizontal" : "none",
@@ -504,40 +547,128 @@
                 "textDisplayInfo" : "{\"textStyle\": \"heading-large\", \"headingTag\": \"h1\"}"
               },
               "definition" : "dxp_base:textBlock",
-              "id" : "cbae0d28-6fb2-48ce-b884-9dcba5c4adde",
+              "id" : "5edf631a-3a46-429f-bcb8-ab8922ebd75a",
               "type" : "component"
             } ],
-            "id" : "0776830a-00d3-425d-8a78-4aae7201f691",
+            "id" : "09767c2f-1629-4ef2-8a47-ec574f0bdcb8",
             "name" : "welcomeMessage",
             "title" : "welcomeMessage",
             "type" : "region"
           }, {
             "children" : [ {
               "attributes" : {
+                "dxpStyle" : { },
                 "navItemSpacing" : "medium",
-                "navigationLinkSetDevName" : "Default_My_Account_Menu1"
+                "navigationLinkSetDevName" : "Default_My_Account_Menu"
               },
               "definition" : "commerce_builder:navigationMenuItemList",
-              "id" : "7a5cec2d-178c-4418-8a18-2a9c90f84d9e",
+              "id" : "77b0aff3-7192-4476-bbed-bf9a89d6d440",
               "type" : "component"
             } ],
-            "id" : "ab0e9435-4d81-4caf-b6c1-fc348d9ce0a7",
+            "id" : "c0112bd2-6b99-47f3-9ef6-726ae75f7c63",
             "name" : "navigationMenuItemList",
             "title" : "navigationMenuItemList",
             "type" : "region"
           } ],
           "definition" : "commerce_my_account:navigationMenuContainer",
-          "id" : "616b2aae-da86-46e0-a59c-9a00eb0ff39e",
+          "id" : "fcc47d97-da78-4371-901a-513b63079950",
           "type" : "component"
         } ],
-        "id" : "bb45ede7-c237-423c-a663-779459063f2b",
+        "id" : "c1d78308-a61a-47d5-9c93-d417aa5b8a54",
         "name" : "navigation",
         "title" : "Navigation",
         "type" : "region"
       } ],
       "definition" : "commerce_my_account:myAccountLayout",
-      "id" : "1a6b9a5f-47f8-408b-9310-f7d8bef3efa2",
+      "id" : "90f8faac-1b69-4cfd-96f6-128c4aad755f",
       "type" : "component"
+    },
+    "contentOperations" : {
+      "operations" : [ {
+        "targetId" : "a777c909-bb66-4a3e-9bb8-002250b1c43a",
+        "isHiddenOnOperationSuccess" : false,
+        "isActive" : true,
+        "rule" : {
+          "name" : "830dc3ec-06bb-42bf-b137-59afe68a1dcf",
+          "description" : "",
+          "criteriaType" : "CustomLogicMatches",
+          "customFormula" : "1 OR 2",
+          "expressionCriteria" : [ {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Electronics Gold Dealers",
+            "criterionNumber" : 1
+          }, {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Sports Gold Dealers",
+            "criterionNumber" : 2
+          } ]
+        }
+      }, {
+        "targetId" : "1e272326-efb1-47ae-b627-06e6d6492c17",
+        "isHiddenOnOperationSuccess" : false,
+        "isActive" : true,
+        "rule" : {
+          "name" : "f48afbd2-8321-4ec2-9b7a-c6471ffccc8a",
+          "description" : "",
+          "criteriaType" : "CustomLogicMatches",
+          "customFormula" : "1 OR 2",
+          "expressionCriteria" : [ {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Electronics Silver Dealers",
+            "criterionNumber" : 1
+          }, {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Sports Silver Dealers",
+            "criterionNumber" : 2
+          } ]
+        }
+      }, {
+        "targetId" : "9be30f74-143f-438e-a56b-30c146426cba",
+        "isHiddenOnOperationSuccess" : false,
+        "isActive" : true,
+        "rule" : {
+          "name" : "c7eaa8ee-248f-4494-933b-7a852d878093",
+          "description" : "",
+          "criteriaType" : "CustomLogicMatches",
+          "customFormula" : "1 OR 2",
+          "expressionCriteria" : [ {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Electronics Gold Dealers",
+            "criterionNumber" : 1
+          }, {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Sports Gold Dealers",
+            "criterionNumber" : 2
+          } ]
+        }
+      }, {
+        "targetId" : "d353dbc4-5d4d-4e14-ae53-9693099caecd",
+        "isHiddenOnOperationSuccess" : false,
+        "isActive" : true,
+        "rule" : {
+          "name" : "d3ac9c0e-89ef-49a4-91e4-a067b0751bfb",
+          "description" : "",
+          "criteriaType" : "CustomLogicMatches",
+          "customFormula" : "1 OR 2",
+          "expressionCriteria" : [ {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Sports Silver Dealers",
+            "criterionNumber" : 1
+          }, {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Electronics Silver Dealers",
+            "criterionNumber" : 2
+          } ]
+        }
+      } ]
     }
   },
   "urlName" : "my-account-layout"

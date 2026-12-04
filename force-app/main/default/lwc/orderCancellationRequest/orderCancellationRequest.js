@@ -1,4 +1,5 @@
 import { LightningElement, api, wire } from 'lwc';
+import basePath from '@salesforce/community/basePath';
 import getEligibility from '@salesforce/apex/OrderCancellationController.getEligibility';
 import submitRequest from '@salesforce/apex/OrderCancellationController.submitRequest';
 
@@ -14,6 +15,11 @@ export default class OrderCancellationRequest extends LightningElement {
     @api orderSummaryId;
 
     reasonOptions = REASON_OPTIONS;
+
+    // Link to the Order Cancellation Policy page (basePath keeps it correct if the site path changes).
+    get policyUrl() {
+        return `${basePath}/order-cancellation-policy`;
+    }
 
     isLoading = true;
     isSubmitting = false;

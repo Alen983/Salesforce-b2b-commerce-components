@@ -28,7 +28,7 @@
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "3000px",
             "sectionColumnGutterWidth" : "0",
-            "sectionConfig" : "{\"UUID\":\"75f88f3b-77ac-4259-a346-9e4d546b9232\",\"columns\":[{\"UUID\":\"2f31561c-48e4-4b81-9708-d031ec142394\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionConfig" : "{\"UUID\":\"daef4cba-eb62-4e18-8dbf-20224df011c5\",\"columns\":[{\"UUID\":\"af9c28c5-e58d-4dbe-bffb-fb302b7e094e\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -38,15 +38,19 @@
                 "cartDetails" : "{!Checkout.CartDetails}",
                 "cartTotals" : "{!Checkout.CartTotals}",
                 "checkoutDetails" : "{!Checkout.Details}",
+                "dxpStyle" : { },
                 "showSummaryColumn" : true
               },
               "children" : [ {
                 "children" : [ {
-                  "attributes" : { },
+                  "attributes" : {
+                    "dxpStyle" : { }
+                  },
                   "children" : [ {
                     "children" : [ {
                       "attributes" : {
                         "backgroundColor" : "",
+                        "dxpStyle" : { },
                         "isLinkable" : false,
                         "linkAssistiveText" : "",
                         "paddingHorizontal" : "none",
@@ -57,54 +61,57 @@
                         "textDisplayInfo" : "{\"headingTag\": \"h1\", \"textStyle\": \"heading-medium\"}"
                       },
                       "definition" : "dxp_base:textBlock",
-                      "id" : "a4744bd9-34c1-4647-a864-351fe9f32a5b",
+                      "id" : "ed3210a1-0ac9-4530-8752-73d6b8d0f5d0",
                       "type" : "component"
                     } ],
-                    "id" : "744879e3-d187-471f-a9b3-c0cf8eae0ec9",
+                    "id" : "cfcc352a-d703-462a-8d61-79f7ba5d859e",
                     "name" : "splitShipmentTitle",
                     "title" : "splitShipmentTitle",
                     "type" : "region"
                   }, {
                     "children" : [ {
                       "attributes" : {
+                        "dxpStyle" : { },
                         "size" : "standard",
                         "text" : "Continue to Shipping Method",
                         "variant" : "primary",
                         "width" : "stretch"
                       },
                       "definition" : "commerce_builder:actionButton",
-                      "id" : "382b739d-ec9a-4dd1-9c8d-f131360afd9a",
+                      "id" : "f8519e0b-8d2d-4400-b650-9c76422c0662",
                       "type" : "component"
                     } ],
-                    "id" : "d1ea0d82-ca98-465c-9e12-136cc9e909b9",
+                    "id" : "edc25c69-3836-4f5d-98bd-6a2acd6b5c93",
                     "name" : "saveAndCheckoutButton",
                     "title" : "saveAndCheckoutButton",
                     "type" : "region"
                   }, {
                     "children" : [ {
                       "attributes" : {
+                        "dxpStyle" : { },
                         "size" : "standard",
                         "text" : "< Ship to Single Address",
                         "variant" : "tertiary",
                         "width" : "stretch"
                       },
                       "definition" : "commerce_builder:actionButton",
-                      "id" : "a01b5cb8-d6df-484a-abd4-8695dee1e8d3",
+                      "id" : "8068bfdd-4609-455e-a997-5580a1c1bf5f",
                       "type" : "component"
                     } ],
-                    "id" : "9343595b-ac19-4f02-bc7b-a8265253c87c",
+                    "id" : "c60ca87c-a84c-44ee-8afc-853c47e4f8a0",
                     "name" : "shipToOneAddressButton",
                     "title" : "shipToOneAddressButton",
                     "type" : "region"
                   } ],
                   "definition" : "commerce_builder:splitShipmentHeader",
-                  "id" : "0688c294-8f07-4186-9f45-83c84366874d",
+                  "id" : "98d95765-03ba-480b-9a5a-dfb88944e5be",
                   "type" : "component"
                 }, {
                   "attributes" : {
                     "addresses" : "{!SplitShipment.Addresses.items}",
                     "deliveryGroupCartProps" : "{!SplitShipment.DeliveryGroupCartProps}",
                     "deliveryGroups" : "{!SplitShipment.DeliveryGroups.items}",
+                    "dxpStyle" : { },
                     "imageAspectRatio" : "1",
                     "imageSize" : "contain",
                     "incrementValueGuideText" : "Sold in increments of {0}",
@@ -121,10 +128,10 @@
                     "splitShipPagination" : "{!SplitShipment.Cart.pagination}"
                   },
                   "definition" : "commerce_builder:splitShipmentCartContents",
-                  "id" : "6949dec0-f225-45c3-b81c-81dd393dab67",
+                  "id" : "ffac99e2-e2e5-4c0a-ac2d-725aa01f8386",
                   "type" : "component"
                 } ],
-                "id" : "43963162-b044-44b4-be77-c8e15b41665e",
+                "id" : "894d2fb6-f660-4591-88e0-9fea8561db57",
                 "name" : "content",
                 "title" : "Content",
                 "type" : "region"
@@ -132,6 +139,7 @@
                 "children" : [ {
                   "attributes" : {
                     "discountAmountTextSize" : "small",
+                    "dxpStyle" : { },
                     "originalTextSize" : "small",
                     "shippingTextSize" : "small",
                     "showDiscountAmount" : true,
@@ -148,6 +156,7 @@
                     "children" : [ {
                       "attributes" : {
                         "backgroundColor" : "",
+                        "dxpStyle" : { },
                         "isLinkable" : false,
                         "linkAssistiveText" : "",
                         "paddingHorizontal" : "none",
@@ -158,10 +167,10 @@
                         "textDisplayInfo" : "{\"headingTag\": \"h2\", \"textStyle\": \"heading-medium\"}"
                       },
                       "definition" : "dxp_base:textBlock",
-                      "id" : "424528c1-5eca-4aaa-bfc7-aaa244891223",
+                      "id" : "a635829f-925d-423f-b072-02442abc1887",
                       "type" : "component"
                     } ],
-                    "id" : "046c2d8b-124a-4d60-930d-a138dd9c8ff1",
+                    "id" : "68b5f2ff-fb60-4b23-9d74-85d510690e2c",
                     "name" : "headerText",
                     "title" : "Heading",
                     "type" : "region"
@@ -169,6 +178,7 @@
                     "children" : [ {
                       "attributes" : {
                         "backgroundColor" : "",
+                        "dxpStyle" : { },
                         "isLinkable" : false,
                         "linkAssistiveText" : "",
                         "paddingHorizontal" : "none",
@@ -179,10 +189,10 @@
                         "textDisplayInfo" : "{\"headingTag\": \"p\", \"textStyle\": \"body-regular\"}"
                       },
                       "definition" : "dxp_base:textBlock",
-                      "id" : "fe292427-45ee-4fd6-9147-6a9a96be6848",
+                      "id" : "9973b153-c376-4809-b218-528a05ad1d72",
                       "type" : "component"
                     } ],
-                    "id" : "fadffd8b-4a92-4dd9-8f96-9f9970657ba1",
+                    "id" : "b8c9e6cb-7d9d-4ea9-8255-6a49976b6268",
                     "name" : "originalPriceLabel",
                     "title" : "originalPriceLabel",
                     "type" : "region"
@@ -190,6 +200,7 @@
                     "children" : [ {
                       "attributes" : {
                         "backgroundColor" : "",
+                        "dxpStyle" : { },
                         "isLinkable" : false,
                         "linkAssistiveText" : "",
                         "paddingHorizontal" : "none",
@@ -200,10 +211,10 @@
                         "textDisplayInfo" : "{\"headingTag\": \"p\", \"textStyle\": \"body-regular\"}"
                       },
                       "definition" : "dxp_base:textBlock",
-                      "id" : "1288f981-2231-451d-8b72-c018f7134692",
+                      "id" : "f6d842ac-4267-473c-8cfc-6885392912ee",
                       "type" : "component"
                     } ],
-                    "id" : "80ff6da3-2024-428b-aeea-791dca166d58",
+                    "id" : "e35a99ca-db15-4a98-b25e-5d022c38caf0",
                     "name" : "promotionsLabel",
                     "title" : "Promotions Label",
                     "type" : "region"
@@ -211,6 +222,7 @@
                     "children" : [ {
                       "attributes" : {
                         "backgroundColor" : "",
+                        "dxpStyle" : { },
                         "isLinkable" : false,
                         "linkAssistiveText" : "",
                         "paddingHorizontal" : "none",
@@ -221,10 +233,10 @@
                         "textDisplayInfo" : "{\"headingTag\": \"p\", \"textStyle\": \"body-regular\"}"
                       },
                       "definition" : "dxp_base:textBlock",
-                      "id" : "e0eb8be7-831a-4518-931e-c7accdc23e17",
+                      "id" : "0b2054ef-7f0a-4dd8-9051-b95e4aeee5c5",
                       "type" : "component"
                     } ],
-                    "id" : "11411ba2-7e24-4cef-99ff-096d4effd240",
+                    "id" : "8e42f768-0844-4c82-aa64-6cae6669bc34",
                     "name" : "shippingLabel",
                     "title" : "Shipping Label",
                     "type" : "region"
@@ -232,6 +244,7 @@
                     "children" : [ {
                       "attributes" : {
                         "backgroundColor" : "",
+                        "dxpStyle" : { },
                         "isLinkable" : false,
                         "linkAssistiveText" : "",
                         "paddingHorizontal" : "none",
@@ -242,10 +255,10 @@
                         "textDisplayInfo" : "{\"headingTag\": \"p\", \"textStyle\": \"body-regular\"}"
                       },
                       "definition" : "dxp_base:textBlock",
-                      "id" : "e8e67a5f-a29d-4d5d-92e2-542d519c414e",
+                      "id" : "4627e289-6c53-461d-abe9-4521a0cb9e13",
                       "type" : "component"
                     } ],
-                    "id" : "e30d6fbb-b1f7-4916-a1ab-6cb5edfad860",
+                    "id" : "e17a3ee5-e35b-4481-b82f-89d3bec03edc",
                     "name" : "subtotalLabel",
                     "title" : "Subtotal Label",
                     "type" : "region"
@@ -253,6 +266,7 @@
                     "children" : [ {
                       "attributes" : {
                         "backgroundColor" : "",
+                        "dxpStyle" : { },
                         "isLinkable" : false,
                         "linkAssistiveText" : "",
                         "paddingHorizontal" : "none",
@@ -263,10 +277,10 @@
                         "textDisplayInfo" : "{\"headingTag\": \"p\", \"textStyle\": \"body-regular\"}"
                       },
                       "definition" : "dxp_base:textBlock",
-                      "id" : "6faf91af-954d-442d-9d45-6b436792b4c6",
+                      "id" : "4ce3f1d7-39e9-4633-b88e-ee7ef7f53a5d",
                       "type" : "component"
                     } ],
-                    "id" : "8bf9366c-39e9-4a24-bb4a-1ba8dd4ac47f",
+                    "id" : "69040bc3-016f-485e-83f8-4175eff5844c",
                     "name" : "taxIncludedLabel",
                     "title" : "Tax Included Label",
                     "type" : "region"
@@ -274,6 +288,7 @@
                     "children" : [ {
                       "attributes" : {
                         "backgroundColor" : "",
+                        "dxpStyle" : { },
                         "isLinkable" : false,
                         "linkAssistiveText" : "",
                         "paddingHorizontal" : "none",
@@ -284,10 +299,10 @@
                         "textDisplayInfo" : "{\"headingTag\": \"p\", \"textStyle\": \"body-regular\"}"
                       },
                       "definition" : "dxp_base:textBlock",
-                      "id" : "a8ca600e-e1cc-4457-8331-8c9480e4239e",
+                      "id" : "244d393a-7a99-4f02-afa8-9bd8b0607e97",
                       "type" : "component"
                     } ],
-                    "id" : "0a48289b-5287-4dd0-b45b-7d8c29a588ce",
+                    "id" : "78d813e1-ef48-4240-8fab-479f8a0e785b",
                     "name" : "taxLabel",
                     "title" : "Tax Label",
                     "type" : "region"
@@ -295,6 +310,7 @@
                     "children" : [ {
                       "attributes" : {
                         "backgroundColor" : "",
+                        "dxpStyle" : { },
                         "isLinkable" : false,
                         "linkAssistiveText" : "",
                         "paddingHorizontal" : "none",
@@ -305,56 +321,57 @@
                         "textDisplayInfo" : "{\"headingTag\": \"p\", \"textStyle\": \"body-regular\"}"
                       },
                       "definition" : "dxp_base:textBlock",
-                      "id" : "223890db-a557-49a2-9a38-8c0f1d329f1b",
+                      "id" : "55942aee-f47c-4842-ad98-e99d1fb5dd58",
                       "type" : "component"
                     } ],
-                    "id" : "fb33ea78-22c8-415a-9617-0b1be844a24a",
+                    "id" : "cf4c4e82-9a86-4194-9c77-9583b9615e6e",
                     "name" : "totalLabel",
                     "title" : "Total Label",
                     "type" : "region"
                   } ],
                   "definition" : "commerce_builder:cartSummary",
-                  "id" : "20656e4e-dc37-4a00-9d4c-b2d611e9fa17",
+                  "id" : "8c8e6bf5-1ed5-46bf-88fa-5f6546aaf2a0",
                   "type" : "component"
                 } ],
-                "id" : "ca57438f-1e72-4456-ba61-4ddd0e6d6f5e",
+                "id" : "56526079-6bbf-4607-9c43-f46e895e5c2a",
                 "name" : "summary",
                 "title" : "summary",
                 "type" : "region"
               } ],
               "definition" : "commerce_builder:splitShipmentLayout",
-              "id" : "93bf2d55-48be-40b3-9772-23b77bc700e5",
+              "id" : "8f8c46c8-9a94-4076-860f-2dfdc251758f",
               "type" : "component"
             } ],
-            "id" : "2f31561c-48e4-4b81-9708-d031ec142394",
+            "id" : "af9c28c5-e58d-4dbe-bffb-fb302b7e094e",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "75f88f3b-77ac-4259-a346-9e4d546b9232",
+          "id" : "daef4cba-eb62-4e18-8dbf-20224df011c5",
           "type" : "component"
         } ],
-        "id" : "0ded1563-49ea-4c55-933c-3fc7a5b86192",
+        "id" : "d48f2214-2c54-49be-84b4-457043a35694",
         "name" : "content",
         "title" : "Content",
         "type" : "region"
       }, {
         "children" : [ {
           "attributes" : {
+            "dxpStyle" : { },
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
-          "id" : "a5cd9e4e-834f-47a5-916a-8410691e3595",
+          "id" : "bdccb163-30f4-4de0-8a71-a71646009d98",
           "type" : "component"
         } ],
-        "id" : "38d0d7f4-c286-4a63-81fe-0c51c5e2ced0",
+        "id" : "baef9c55-727b-4970-a8cc-578a7ea98e2c",
         "name" : "sfdcHiddenRegion",
         "title" : "sfdcHiddenRegion",
         "type" : "region"
       } ],
       "definition" : "community_layout:sldsFlexibleLayout",
-      "id" : "1069c811-03cd-4c7c-a2c0-f3e5e5d40b68",
+      "id" : "1fadd113-dd9a-4e97-a44f-8f329046e91d",
       "type" : "component"
     },
     "dataProviders" : [ {

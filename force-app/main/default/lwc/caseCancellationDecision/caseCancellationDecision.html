@@ -1,0 +1,58 @@
+<template>
+    <lightning-card title="Cancellation Decision" icon-name="standard:case">
+        <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+            <template lwc:if={statusMessage}>
+                <p class="status-message">{statusMessage}</p>
+            </template>
+
+            <template lwc:if={showActions}>
+                <p class="help-text">
+                    Approve or reject this buyer cancellation request. Approving closes the case and can restore PO credit when applicable.
+                </p>
+
+                <template lwc:if={showRejectForm}>
+                    <lightning-textarea
+                        label="Rejection Reason"
+                        value={rejectionReason}
+                        onchange={handleReasonChange}
+                        required
+                        disabled={isSaving}
+                        max-length="32000"
+                    ></lightning-textarea>
+                    <div class="button-row">
+                        <lightning-button
+                            label="Cancel"
+                            onclick={handleCancelReject}
+                            disabled={isSaving}
+                            class="slds-m-right_small"
+                        ></lightning-button>
+                        <lightning-button
+                            variant="destructive"
+                            label="Confirm Reject"
+                            onclick={handleConfirmReject}
+                            disabled={isSaving}
+                        ></lightning-button>
+                    </div>
+                </template>
+
+                <template lwc:else>
+                    <div class="button-row">
+                        <lightning-button
+                            variant="success"
+                            label="Approve"
+                            onclick={handleApprove}
+                            disabled={isSaving}
+                            class="slds-m-right_small"
+                        ></lightning-button>
+                        <lightning-button
+                            variant="destructive"
+                            label="Reject"
+                            onclick={handleShowReject}
+                            disabled={isSaving}
+                        ></lightning-button>
+                    </div>
+                </template>
+            </template>
+        </div>
+    </lightning-card>
+</template>

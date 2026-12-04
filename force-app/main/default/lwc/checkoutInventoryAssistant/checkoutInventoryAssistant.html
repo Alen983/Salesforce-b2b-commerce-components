@@ -1,0 +1,494 @@
+<template>
+
+    <div class="checkout-assistant">
+
+
+        <!-- ========================================== -->
+        <!-- CHECKOUT BUTTON -->
+        <!-- ========================================== -->
+
+        <template if:false={showInventoryResolution}>
+
+            <template if:true={hasCartItems}>
+
+                <div class="checkout-button-container">
+
+                    <button
+                        class="main-checkout-button"
+                        onclick={handleCheckout}
+                        disabled={loading}>
+
+                        <template if:true={loading}>
+                            Checking Inventory...
+                        </template>
+
+                        <template if:false={loading}>
+                            Checkout
+                        </template>
+
+                    </button>
+
+                </div>
+
+            </template>
+
+        </template>
+
+
+        <!-- ========================================== -->
+        <!-- LOADING -->
+        <!-- ========================================== -->
+
+        <template if:true={loading}>
+
+            <div class="loading-container">
+
+                <lightning-spinner alternative-text="Checking inventory" size="medium">
+                </lightning-spinner>
+
+            </div>
+
+        </template>
+
+
+        <!-- ========================================== -->
+        <!-- ERROR -->
+        <!-- ========================================== -->
+
+        <template if:true={error}>
+
+            <div class="error-message">
+
+                {error}
+
+            </div>
+
+        </template>
+
+
+        <!-- ========================================== -->
+        <!-- INVENTORY RESOLUTION -->
+        <!-- ========================================== -->
+
+        <template if:true={showInventoryResolution}>
+
+            <template if:true={hasCartItems}>
+
+                <section class="inventory-panel">
+
+
+                    <!-- ====================================== -->
+                    <!-- HEADER -->
+                    <!-- ====================================== -->
+
+                    <div class="panel-header">
+
+                        <h2>
+                            Inventory Update Required
+                        </h2>
+
+                        <p>
+                            Requested quantity is not fully available.
+                            Please choose how you want to continue.
+                        </p>
+
+                    </div>
+
+
+                    <!-- ====================================== -->
+                    <!-- REQUESTED PRODUCT -->
+                    <!-- ====================================== -->
+
+                    <template if:true={originalProduct}>
+
+                        <div class="product-summary">
+
+                            <h3>
+                                {originalProduct.productName}
+                            </h3>
+
+                            <p>
+                                Product Code:
+                                {originalProduct.productCode}
+                            </p>
+
+                            <p>
+                                Requested Quantity:
+                                {originalProduct.requestedQuantity}
+                            </p>
+
+                            <p>
+                                Available Quantity:
+                                {originalProduct.availableQuantity}
+                            </p>
+
+                        </div>
+
+                    </template>
+
+
+                    <!-- ====================================== -->
+                    <!-- NO ALTERNATIVE MESSAGE -->
+                    <!-- ====================================== -->
+
+                    <template if:true={showNoAlternativeMessage}>
+
+                        <div class="no-alternative-message">
+
+                            <h3>
+                                Product Unavailable
+                            </h3>
+
+                            <p>
+                                The selected product is out of stock.
+                                Please choose an option below to continue.
+                            </p>
+
+                        </div>
+
+                    </template>
+
+
+                    <!-- ====================================== -->
+                    <!-- CHOICES -->
+                    <!-- ====================================== -->
+
+                    <div class="choice-section">
+
+                        <h3>
+                            How would you like to continue?
+                        </h3>
+
+
+                        <!-- ================================== -->
+                        <!-- CONTINUE WITH AVAILABLE -->
+                        <!-- Only shown when available > 0 -->
+                        <!-- ================================== -->
+
+                        <template if:true={hasAvailableQuantity}>
+
+                            <button
+                                class="choice-button"
+                                data-option="available"
+                                onclick={handleContinueAvailable}>
+
+                                <div class="choice-title">
+                                    {availableOptionLabel}
+                                </div>
+
+                                <div class="choice-description">
+                                    Continue with only the quantity
+                                    currently available.
+                                </div>
+
+                            </button>
+
+                        </template>
+
+
+                        <!-- ================================== -->
+                        <!-- USE ALTERNATIVE -->
+                        <!-- ================================== -->
+
+                        <template if:true={hasAlternative}>
+
+                            <button
+                                class="choice-button"
+                                data-option="alternative"
+                                onclick={handleUseAlternative}>
+
+                                <div class="choice-title">
+
+                                    {alternativeOptionLabel}
+
+                                    <span class="expand-icon">
+                                        {recommendationToggleLabel}
+                                    </span>
+
+                                </div>
+
+                                <div class="choice-description">
+                                    Use the recommended alternative to
+                                    fulfill the remaining quantity.
+                                </div>
+
+                            </button>
+
+                        </template>
+
+                    </div>
+
+
+                    <!-- ====================================== -->
+                    <!-- AVAILABLE OPTION SELECTED -->
+                    <!-- ====================================== -->
+
+                    <template if:true={isAvailableSelected}>
+
+                        <div class="selected-message">
+
+                            You selected:
+
+                            <strong>
+                                Continue with
+                                {originalProduct.availableQuantity}
+                            </strong>
+
+                        </div>
+
+
+                        <div class="continue-section">
+
+                            <button
+                                class="continue-button"
+                                onclick={handleContinue}
+                                disabled={loading}>
+
+                                <template if:true={loading}>
+                                    Updating Cart...
+                                </template>
+
+                                <template if:false={loading}>
+                                    Continue
+                                </template>
+
+                            </button>
+
+                        </div>
+
+                    </template>
+
+
+                    <!-- ====================================== -->
+                    <!-- ALTERNATIVE EXPANDED CONTENT -->
+                    <!-- ====================================== -->
+
+                    <template if:true={showRecommendations}>
+
+                        <div class="alternative-expanded-panel">
+
+
+                            <!-- ================================== -->
+                            <!-- ALTERNATIVE PRODUCT -->
+                            <!-- ================================== -->
+
+                            <div class="alternative-card">
+
+                                <div class="alternative-header">
+
+
+                                    <div>
+
+                                        <div class="product-name">
+
+                                            {alternativeProduct.productName}
+
+                                        </div>
+
+
+                                        <div class="product-code">
+
+                                            Product Code:
+                                            {alternativeProduct.productCode}
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="similarity">
+
+                                        {alternativeProduct.similarity}%
+
+                                        <br />
+
+                                        Match
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- ================================== -->
+                                <!-- QUANTITY -->
+                                <!-- ================================== -->
+
+                                <div class="alternative-details">
+
+                                    <div>
+
+                                        <span>
+                                            Quantity to Add
+                                        </span>
+
+                                        <strong>
+                                            {alternativeProduct.quantityToAdd}
+                                        </strong>
+
+                                    </div>
+
+                                </div>
+
+
+                                <!-- ================================== -->
+                                <!-- REASON -->
+                                <!-- ================================== -->
+
+                                <div class="recommendation-reason">
+
+                                    <strong>
+                                        Why this alternative?
+                                    </strong>
+
+                                    <p>
+                                        {alternativeProduct.reason}
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- ================================== -->
+                            <!-- PRODUCT COMPARISON -->
+                            <!-- ================================== -->
+
+                            <template if:true={specificationComparison.length}>
+
+                                <div class="specification-section">
+
+                                    <h3>
+                                        Product Comparison
+                                    </h3>
+
+
+                                    <div class="comparison-table">
+
+
+                                        <!-- ============================== -->
+                                        <!-- TABLE HEADER -->
+                                        <!-- ============================== -->
+
+                                        <div class="comparison-row comparison-header">
+
+                                            <div>
+                                                Specification
+                                            </div>
+
+                                            <div>
+                                                {originalProduct.productName}
+                                            </div>
+
+                                            <div>
+                                                {alternativeProduct.productName}
+                                            </div>
+
+                                        </div>
+
+
+                                        <!-- ============================== -->
+                                        <!-- TABLE ROWS -->
+                                        <!-- ============================== -->
+
+                                        <template for:each={specificationComparison} for:item="spec">
+
+                                            <div class="comparison-row" key={spec.specificationName}>
+
+
+                                                <div class="spec-name">
+
+                                                    {spec.specificationName}
+
+                                                </div>
+
+
+                                                <div>
+
+                                                    {spec.originalValue}
+
+                                                </div>
+
+
+                                                <div>
+
+                                                    {spec.alternativeValue}
+
+                                                </div>
+
+
+                                            </div>
+
+                                        </template>
+
+
+                                    </div>
+
+                                </div>
+
+                            </template>
+
+
+                            <!-- ================================== -->
+                            <!-- SELECTED MESSAGE -->
+                            <!-- ================================== -->
+
+                            <div class="selected-message">
+
+                                You selected:
+
+                                <strong>
+
+                                    <template if:true={hasAvailableQuantity}>
+
+                                        {originalProduct.availableQuantity}
+                                        original +
+
+                                    </template>
+
+                                    {alternativeProduct.quantityToAdd}
+                                    alternative
+
+                                </strong>
+
+                            </div>
+
+
+                            <!-- ================================== -->
+                            <!-- CONTINUE -->
+                            <!-- ================================== -->
+
+                            <div class="continue-section">
+
+                                <button
+                                    class="continue-button"
+                                    onclick={handleContinue}
+                                    disabled={loading}>
+
+                                    <template if:true={loading}>
+                                        Updating Cart...
+                                    </template>
+
+                                    <template if:false={loading}>
+                                        Continue
+                                    </template>
+
+                                </button>
+
+                            </div>
+
+
+                        </div>
+
+                    </template>
+
+
+                </section>
+
+            </template>
+
+        </template>
+
+
+    </div>
+
+</template>

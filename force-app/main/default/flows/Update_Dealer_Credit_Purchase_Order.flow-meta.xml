@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <actionCalls>
+        <name>Send_Credit_Approval_Email</name>
+        <label>Send Credit Approval Email</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <actionName>emailSimple</actionName>
+        <actionType>emailSimple</actionType>
+        <flowTransactionModel>CurrentTransaction</flowTransactionModel>
+        <inputParameters>
+            <name>recipientAddresses</name>
+            <value>
+                <collectionElements>
+                    <stringValue>nairvarsha060@gmail.com</stringValue>
+                </collectionElements>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderType</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>OrgWideEmailAddress</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>senderAddress</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>nairvarsha060@gmail.com</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>composeEmailContent</name>
+            <value>
+                <stringValue>True</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailSubject</name>
+            <value>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+                <stringValue>Action Required: Purchase Order Exceeded Credit Limit</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>emailBody</name>
+            <value>
+                <inputConfiguratorMode>Custom</inputConfiguratorMode>
+                <stringValue>{!tt_CreditApprovalEmailBody}</stringValue>
+            </value>
+        </inputParameters>
+        <inputParameters>
+            <name>sendRichBody</name>
+            <value>
+                <booleanValue>true</booleanValue>
+                <inputConfiguratorMode>Resource</inputConfiguratorMode>
+            </value>
+        </inputParameters>
+        <nameSegment>emailSimple</nameSegment>
+        <offset>0</offset>
+        <versionString>3.0.1</versionString>
+    </actionCalls>
+    <apiVersion>67.0</apiVersion>
+    <areMetricsLoggedToDataCloud>false</areMetricsLoggedToDataCloud>
+    <decisions>
+        <name>Check_If_Credit_Is_Exceeded</name>
+        <label>Check If Credit Is Exceeded</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnector>
+            <targetReference>Update_Dealer_Credit</targetReference>
+        </defaultConnector>
+        <defaultConnectorLabel>Default Outcome</defaultConnectorLabel>
+        <rules>
+            <name>Credit_Exceeded</name>
+            <conditionLogic>or</conditionLogic>
+            <conditions>
+                <leftValueReference>Get_Dealer_Account.Purchase_Order_Available_Credit__c</leftValueReference>
+                <operator>LessThan</operator>
+                <rightValue>
+                    <elementReference>$Record.TotalAmount</elementReference>
+                </rightValue>
+            </conditions>
+            <conditions>
+                <leftValueReference>Get_Dealer_Account.Purchase_Order_Available_Credit__c</leftValueReference>
+                <operator>LessThan</operator>
+                <rightValue>
+                    <numberValue>0.0</numberValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Update_Used_Credit_Exceeded</targetReference>
+            </connector>
+            <label>Credit Exceeded</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <formulas>
+        <name>fx_Projected_Available_Credit</name>
+        <dataType>Currency</dataType>
+        <expression>{!Get_Dealer_Account.Purchase_Order_Available_Credit__c} - BLANKVALUE({!$Record.GrandTotalAmount}, {!$Record.TotalAmount})</expression>
+        <scale>2</scale>
+    </formulas>
+    <formulas>
+        <name>NewAvailableCredit</name>
+        <dataType>Currency</dataType>
+        <expression>{!Get_Dealer_Account.Purchase_Order_Credit_Limit__c} - {!NewUsedCredit}</expression>
+        <scale>2</scale>
+    </formulas>
+    <formulas>
+        <name>NewUsedCredit</name>
+        <dataType>Currency</dataType>
+        <expression>{!Get_Dealer_Account.Purchase_Order_Used_Credit__c} + {!$Record.TotalAmount}</expression>
+        <scale>2</scale>
+    </formulas>
+    <interviewLabel>Update Dealer Credit - Purchase Order {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Order Credit Approval - Order Triggered</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Dealer_Account</name>
+        <label>Get Dealer Account</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Check_If_Credit_Is_Exceeded</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>$Record.AccountId</elementReference>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Account</object>
+        <storeOutputAutomatically>true</storeOutputAutomatically>
+    </recordLookups>
+    <recordUpdates>
+        <name>Flag_Order_for_Credit_Approval</name>
+        <label>Flag Order for Credit Approval</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Send_Credit_Approval_Email</targetReference>
+        </connector>
+        <inputAssignments>
+            <field>Requires_Credit_Approval__c</field>
+            <value>
+                <booleanValue>true</booleanValue>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Dealer_Credit</name>
+        <label>Update Dealer Credit</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Get_Dealer_Account.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Purchase_Order_Used_Credit__c</field>
+            <value>
+                <elementReference>NewUsedCredit</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Account</object>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Update_Used_Credit_Exceeded</name>
+        <label>Update Used Credit Exceeded</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Flag_Order_for_Credit_Approval</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Id</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>Get_Dealer_Account.Id</elementReference>
+            </value>
+        </filters>
+        <inputAssignments>
+            <field>Purchase_Order_Used_Credit__c</field>
+            <value>
+                <elementReference>NewUsedCredit</elementReference>
+            </value>
+        </inputAssignments>
+        <object>Account</object>
+    </recordUpdates>
+    <start>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Get_Dealer_Account</targetReference>
+        </connector>
+        <doesRequireRecordChangedToMeetCriteria>true</doesRequireRecordChangedToMeetCriteria>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>Status</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Activated</stringValue>
+            </value>
+        </filters>
+        <object>Order</object>
+        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>tt_CreditApprovalEmailBody</name>
+        <isViewedAsPlainText>false</isViewedAsPlainText>
+        <text>&lt;p&gt;Hello Finance Team,&lt;/p&gt;
+
+&lt;p&gt;An order exceeding the available credit limit has been placed and requires review.&lt;/p&gt;
+
+&lt;h3&gt;&lt;b&gt;Order &amp; Account Details:&lt;/b&gt;&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;b&gt;Order Number:&lt;/b&gt; {!$Record.OrderNumber}&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;Account Name:&lt;/b&gt; {!Get_Dealer_Account.Name}&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;Order Total:&lt;/b&gt; ${!$Record.TotalAmount}&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;PO Number:&lt;/b&gt; {!$Record.PoNumber}&lt;/li&gt;
+  &lt;li&gt;&lt;b&gt;Available Credit Before Order:&lt;/b&gt; ${!Get_Dealer_Account.Purchase_Order_Available_Credit__c}&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;
+  👉 &lt;b&gt;&lt;a href=&quot;https://orgfarm-6ce9a6eb7f-dev-ed.develop.lightning.force.com/lightning/r/Order/{!$Record.Id}/view&quot;&gt;Click Here to View Order Record in Salesforce&lt;/a&gt;&lt;/b&gt;
+&lt;/p&gt;
+
+&lt;p&gt;Best regards,&lt;br/&gt;B2B Storefront Automation&lt;/p&gt;</text>
+    </textTemplates>
+</Flow>

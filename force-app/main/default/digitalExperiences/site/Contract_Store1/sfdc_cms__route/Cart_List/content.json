@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "Cart List",
+  "contentBody" : {
+    "activeViewId" : "cart_list",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "cart-list",
+    "urlPrefix" : "carts"
+  },
+  "urlName" : "cart-list"
+}

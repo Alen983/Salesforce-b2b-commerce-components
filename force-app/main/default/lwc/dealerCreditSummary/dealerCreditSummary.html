@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="PO Credit Summary" icon-name="standard:account">
+        <div class="credit-container">
+
+            <template lwc:if={showMessage}>
+                <p class="credit-message" role="alert">{message}</p>
+            </template>
+
+            <template lwc:else>
+                <div class="credit-item">
+                    <span class="label">Purchase Order Credit Limit : </span>
+                    <span class="value">{formattedCreditLimit}</span>
+                </div>
+
+                <div class="credit-item">
+                    <span class="label">Purchase Order Used Credit : </span>
+                    <span class="value">{formattedUsedCredit}</span>
+                </div>
+
+                <div class="credit-item">
+                    <span class="label">Purchase Order Available Credit : </span>
+                    <span class="value">{formattedAvailableCredit}</span>
+                </div>
+            </template>
+
+        </div>
+    </lightning-card>
+</template>

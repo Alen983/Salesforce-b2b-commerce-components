@@ -9,12 +9,13 @@
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
             "componentSpacerSize" : "",
+            "dxpStyle" : { },
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"cae5c86b-7655-40ff-89cf-ccdbfce598b5\",\"columns\":[{\"UUID\":\"15a20a6b-93a3-4027-9ba8-acbeb935d3a8\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionConfig" : "{\"UUID\":\"d89422d0-4a9c-42db-a443-52efbcb91c0b\",\"columns\":[{\"UUID\":\"66aecdf0-aa5d-4bb8-82ef-4ef0390598d0\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -22,6 +23,7 @@
             "children" : [ {
               "attributes" : {
                 "clientState" : "{!MyProfile.ClientState}",
+                "dxpStyle" : { },
                 "emailLabel" : "Email Address",
                 "firstNameLabel" : "First Name",
                 "lastNameLabel" : "Last Name",
@@ -35,6 +37,7 @@
                 "children" : [ {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -45,10 +48,10 @@
                     "textDisplayInfo" : "{\"textStyle\": \"heading-large\", \"headingTag\": \"h2\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "ff06fd11-0c51-4333-b5aa-45c06cfbfe20",
+                  "id" : "18297c8d-4e3c-40ad-8e28-da4f37085b82",
                   "type" : "component"
                 } ],
-                "id" : "f6b52804-950c-4c0b-9108-7c0fb84a97da",
+                "id" : "833ebb29-377a-4b45-9326-b0f6c7a23e06",
                 "name" : "header",
                 "title" : "header",
                 "type" : "region"
@@ -56,6 +59,7 @@
                 "children" : [ {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -66,26 +70,27 @@
                     "textDisplayInfo" : "{\"textStyle\": \"heading-medium\", \"headingTag\": \"h3\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "c691a828-d4ef-433b-88a8-0f29151979b0",
+                  "id" : "b96273af-6555-4196-a061-42b2d35e1811",
                   "type" : "component"
                 } ],
-                "id" : "26c6e6fc-4ae1-4862-86a7-9162398d9671",
+                "id" : "762a35d0-db33-451a-a664-fe87174e2093",
                 "name" : "personalDetailsHeaderLabel",
                 "title" : "personalDetailsHeaderLabel",
                 "type" : "region"
               }, {
                 "children" : [ {
                   "attributes" : {
+                    "dxpStyle" : { },
                     "size" : "standard",
                     "text" : "Change Password",
                     "variant" : "secondary",
                     "width" : "standard"
                   },
                   "definition" : "commerce_builder:actionButton",
-                  "id" : "7438f667-2026-40b4-b1ff-ea5345ea0d48",
+                  "id" : "06338a21-cfe5-4b50-be45-d78c2cc20002",
                   "type" : "component"
                 } ],
-                "id" : "9c3d808f-bfbf-44a1-a9d1-c73f8a1fad93",
+                "id" : "06d5218a-76c8-4b85-a932-5f6879299473",
                 "name" : "changePasswordButton",
                 "title" : "changePasswordButton",
                 "type" : "region"
@@ -93,6 +98,7 @@
                 "children" : [ {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -103,10 +109,10 @@
                     "textDisplayInfo" : "{\"textStyle\": \"heading-medium\", \"headingTag\": \"h3\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "52d3782a-20c9-4d1f-92d9-1b3b9e4e214a",
+                  "id" : "823ff962-3711-4127-839c-9aeaead12f9d",
                   "type" : "component"
                 } ],
-                "id" : "b40a8456-f15c-4845-b57e-8a01e9413065",
+                "id" : "bcc0bbd6-39f8-489e-bbfb-39bdba0896a6",
                 "name" : "emailHeaderLabel",
                 "title" : "emailHeaderLabel",
                 "type" : "region"
@@ -114,6 +120,7 @@
                 "children" : [ {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -124,25 +131,25 @@
                     "textDisplayInfo" : "{\"textStyle\": \"heading-medium\", \"headingTag\": \"h3\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "eec4ec1c-2581-4a68-ba63-8a0fc5aaae2c",
+                  "id" : "e4840a12-cb76-4fad-bba3-28007c9fdd52",
                   "type" : "component"
                 } ],
-                "id" : "e995dd7d-ffd2-4bbb-ab09-5b8389d1f63d",
+                "id" : "51a474a0-be17-43e5-81a9-579ccfabc317",
                 "name" : "phoneHeaderLabel",
                 "title" : "phoneHeaderLabel",
                 "type" : "region"
               } ],
               "definition" : "commerce_builder:myAccountProfileContainer",
-              "id" : "f79ab762-3622-45dc-8b35-7943402d7132",
+              "id" : "6375f2df-e333-49a4-adf6-2e0b8f52d0a6",
               "type" : "component"
             } ],
-            "id" : "15a20a6b-93a3-4027-9ba8-acbeb935d3a8",
+            "id" : "66aecdf0-aa5d-4bb8-82ef-4ef0390598d0",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "cae5c86b-7655-40ff-89cf-ccdbfce598b5",
+          "id" : "d89422d0-4a9c-42db-a443-52efbcb91c0b",
           "type" : "component"
         }, {
           "attributes" : {
@@ -162,19 +169,21 @@
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"ef0f24ad-8efa-4485-a845-790f0bded114\",\"columns\":[{\"UUID\":\"e5576312-d637-458b-9766-39183a6e2b77\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionConfig" : "{\"UUID\":\"01d84661-747d-443f-8a4d-c1324f0e5701\",\"columns\":[{\"UUID\":\"4bb55861-1545-4e0c-882c-722506930bf0\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
           "children" : [ {
             "children" : [ {
               "attributes" : {
-                "consentData" : "{!Marketing.Subscriptions}"
+                "consentData" : "{!Marketing.Subscriptions}",
+                "dxpStyle" : { }
               },
               "children" : [ {
                 "children" : [ {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -185,30 +194,31 @@
                     "textDisplayInfo" : "{\"textStyle\": \"heading-large\", \"headingTag\": \"h2\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "66c35453-55ae-4cfa-8418-976691b426e7",
+                  "id" : "846ea5fd-5d05-4a3c-8cd6-9fee2d9b6715",
                   "type" : "component"
                 } ],
-                "id" : "0ae3cced-6f11-40f0-b88e-71b535402406",
+                "id" : "4cfb2262-3c57-413d-b0b3-713f9fd39d60",
                 "name" : "consentOptionsHeaderText",
                 "title" : "consentOptionsHeaderText",
                 "type" : "region"
               }, {
                 "children" : [ {
                   "attributes" : {
+                    "dxpStyle" : { },
                     "imageInfos" : "",
                     "richTextValue" : "<p>Read the <a href=\"{!Site.basePath}/privacy-policy\" rel=\"noopener noreferrer\" target=\"_blank\"><u>Privacy Policy</u></a> to learn how we handle your data.</p>"
                   },
                   "definition" : "community_builder:richTextEditor",
-                  "id" : "5cf6eec5-52f1-4fd2-b7b9-146062ba19f5",
+                  "id" : "a0f78403-6e9a-421d-881c-5b5364ac76ee",
                   "type" : "component"
                 } ],
-                "id" : "1ed087b7-110c-42cd-a8ef-83b0c29bafd3",
+                "id" : "3512d575-9083-4538-82e3-78e2dde28b0e",
                 "name" : "consentOptionsFooterText",
                 "title" : "consentOptionsFooterText",
                 "type" : "region"
               } ],
               "definition" : "commerce_builder:myAccountMarketingConsentSettings",
-              "id" : "51fd736b-236c-4263-874a-49ad7d3e4886",
+              "id" : "f47ff56a-db51-4e23-b681-992c257cb840",
               "type" : "component",
               "dataProviders" : [ {
                 "definition" : "sfdc_cms__commerceMarketingConsentDataProvider",
@@ -219,35 +229,36 @@
                 }
               } ]
             } ],
-            "id" : "e5576312-d637-458b-9766-39183a6e2b77",
+            "id" : "4bb55861-1545-4e0c-882c-722506930bf0",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "ef0f24ad-8efa-4485-a845-790f0bded114",
+          "id" : "01d84661-747d-443f-8a4d-c1324f0e5701",
           "type" : "component"
         } ],
-        "id" : "473fc2a5-36d3-452f-b45d-b1fc5e6c9ead",
+        "id" : "ad596f10-1a4e-43dc-a3ca-999bf3f6e47b",
         "name" : "content",
         "title" : "Content",
         "type" : "region"
       }, {
         "children" : [ {
           "attributes" : {
+            "dxpStyle" : { },
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
-          "id" : "04d901ca-04b0-4315-9a44-132de144c1ff",
+          "id" : "0cc57796-7192-4183-9465-65d4b44f78ec",
           "type" : "component"
         } ],
-        "id" : "634f939d-e717-47e0-b125-4c3bc2168608",
+        "id" : "115428d2-b683-4f60-a228-8263ad6d7dc4",
         "name" : "sfdcHiddenRegion",
         "title" : "sfdcHiddenRegion",
         "type" : "region"
       } ],
       "definition" : "community_layout:sldsFlexibleLayout",
-      "id" : "7f047693-c12d-4a2d-80f6-f485f17b4881",
+      "id" : "99682ff8-df06-45b1-b792-706a236ad475",
       "type" : "component"
     },
     "dataProviders" : [ {

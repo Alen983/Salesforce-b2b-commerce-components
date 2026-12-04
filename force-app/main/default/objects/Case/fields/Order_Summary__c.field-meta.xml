@@ -3,7 +3,6 @@
     <fullName>Order_Summary__c</fullName>
     <deleteConstraint>SetNull</deleteConstraint>
     <description>Order Summary linked to this cancellation request.</description>
-    <externalId>false</externalId>
     <label>Order Summary</label>
     <referenceTo>OrderSummary</referenceTo>
     <relationshipLabel>Cancellation Requests</relationshipLabel>

@@ -22,7 +22,7 @@
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"1664f53b-d2eb-4221-9ead-b2a542b734a6\",\"columns\":[{\"UUID\":\"32cf8e41-f559-4066-aabb-10d9b10dadee\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionConfig" : "{\"UUID\":\"9dc067b8-c56c-4e42-9289-3976ad692ad8\",\"columns\":[{\"UUID\":\"8ea7f9c0-caa7-41ca-8d34-c9bba28b0e8d\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -30,6 +30,7 @@
             "children" : [ {
               "attributes" : {
                 "backgroundColor" : "",
+                "dxpStyle" : { },
                 "isLinkable" : false,
                 "linkAssistiveText" : "",
                 "paddingHorizontal" : "none",
@@ -40,16 +41,16 @@
                 "textDisplayInfo" : "{\"textStyle\": \"heading-large\", \"headingTag\": \"h2\"}"
               },
               "definition" : "dxp_base:textBlock",
-              "id" : "b5cdf683-15ca-47b5-92b2-dfce7eeb76a1",
+              "id" : "557a8394-a202-4470-8ace-85aca69497ed",
               "type" : "component"
             } ],
-            "id" : "32cf8e41-f559-4066-aabb-10d9b10dadee",
+            "id" : "8ea7f9c0-caa7-41ca-8d34-c9bba28b0e8d",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "1664f53b-d2eb-4221-9ead-b2a542b734a6",
+          "id" : "9dc067b8-c56c-4e42-9289-3976ad692ad8",
           "type" : "component"
         }, {
           "attributes" : {
@@ -69,21 +70,25 @@
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"82938781-7e0e-4d98-8f55-c6b1c8fafd65\",\"columns\":[{\"UUID\":\"efe47bf1-38ef-4bbf-8d39-b2b1ef21f606\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"e4821672-5c4f-40f4-87f6-03f0ebaff1bc\",\"columns\":[{\"UUID\":\"4a4b5c77-3a11-491c-8e04-35cbb55b8cf7\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
           "children" : [ {
             "children" : [ {
-              "attributes" : { },
+              "attributes" : {
+                "dxpStyle" : { }
+              },
               "children" : [ {
                 "children" : [ {
-                  "attributes" : { },
+                  "attributes" : {
+                    "dxpStyle" : { }
+                  },
                   "definition" : "commerce_builder:quoteListDateFilter",
-                  "id" : "5c098294-6303-4354-9775-b54f6d334621",
+                  "id" : "cfbc270a-01c8-4017-bfc5-42abf3a67e24",
                   "type" : "component"
                 } ],
-                "id" : "97729970-eeb7-4696-8665-d371764b515a",
+                "id" : "ef3920e6-8e5f-4acd-a28a-bd7bf963a8b7",
                 "name" : "dateFilter",
                 "title" : "dateFilter",
                 "type" : "region"
@@ -91,6 +96,7 @@
                 "children" : [ {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -101,11 +107,12 @@
                     "textDisplayInfo" : "{\"headingTag\": \"h3\", \"textStyle\": \"heading-medium\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "b7a3f435-219d-40f3-a595-370ba1b63ba1",
+                  "id" : "1e29b07f-011b-4747-b6a8-6fd2ca22481f",
                   "type" : "component"
                 }, {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -116,11 +123,12 @@
                     "textDisplayInfo" : "{\"headingTag\": \"h3\", \"textStyle\": \"heading-medium\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "2a43b7a9-1c18-435c-a6d4-1c0cc5b5071f",
+                  "id" : "baeaf238-68f6-4dc6-9a69-77b6a07f669d",
                   "type" : "component"
                 }, {
                   "attributes" : {
                     "backgroundColor" : "",
+                    "dxpStyle" : { },
                     "isLinkable" : false,
                     "linkAssistiveText" : "",
                     "paddingHorizontal" : "none",
@@ -131,11 +139,12 @@
                     "textDisplayInfo" : "{\"headingTag\": \"h4\", \"textStyle\": \"heading-small\"}"
                   },
                   "definition" : "dxp_base:textBlock",
-                  "id" : "a3747f16-21dc-4387-94eb-cebfdaddff38",
+                  "id" : "17471cb1-7f27-4a3c-b54d-ecc4887a2de8",
                   "type" : "component"
                 }, {
                   "attributes" : {
                     "alignment" : "center",
+                    "dxpStyle" : { },
                     "size" : "standard",
                     "stretch" : "standard",
                     "text" : "Continue Shopping",
@@ -143,10 +152,10 @@
                     "url" : "/"
                   },
                   "definition" : "dxp_base:button",
-                  "id" : "d83abe65-f2e3-4fee-9a7b-2dd5cf710f87",
+                  "id" : "1f51db70-86cb-456f-add8-771c0ff4ab6d",
                   "type" : "component"
                 } ],
-                "id" : "391c681a-1f6d-4e53-827b-4a4c453d1c29",
+                "id" : "54d6cde5-dd1d-4663-a628-e75be2769e4a",
                 "name" : "emptyBody",
                 "title" : "emptyBody",
                 "type" : "region"
@@ -158,6 +167,7 @@
                     "borderColor" : "",
                     "borderRadius" : 0,
                     "borderWidth" : 0,
+                    "dxpStyle" : { },
                     "isOrderReversed" : false,
                     "itemSpacing" : "small",
                     "listType" : "unformatted",
@@ -177,6 +187,7 @@
                     "children" : [ {
                       "attributes" : {
                         "borderColor" : "#ecebea",
+                        "dxpStyle" : { },
                         "headerBgColor" : "#F7F9FA",
                         "imageAspectRatio" : "1",
                         "imageSize" : "contain",
@@ -188,6 +199,7 @@
                         "children" : [ {
                           "attributes" : {
                             "backgroundColor" : "",
+                            "dxpStyle" : { },
                             "isLinkable" : false,
                             "linkAssistiveText" : "",
                             "paddingHorizontal" : "none",
@@ -198,10 +210,10 @@
                             "textDisplayInfo" : "{\"textStyle\": \"heading-small\", \"headingTag\": \"p\", \"enableOverride\":true}"
                           },
                           "definition" : "dxp_base:textBlock",
-                          "id" : "b4349d27-87f9-4e2d-b358-0b2ed03c900c",
+                          "id" : "646e95c3-3f65-44f2-ac78-b936635dc057",
                           "type" : "component"
                         } ],
-                        "id" : "c18532da-196b-4343-a7e5-9d5c4de2486f",
+                        "id" : "b01b1b6f-5c96-4dfe-b81c-487eb0dc47d6",
                         "name" : "quoteNumberLabel",
                         "title" : "quoteNumberLabel",
                         "type" : "region"
@@ -209,6 +221,7 @@
                         "children" : [ {
                           "attributes" : {
                             "backgroundColor" : "",
+                            "dxpStyle" : { },
                             "isLinkable" : false,
                             "linkAssistiveText" : "",
                             "paddingHorizontal" : "none",
@@ -219,51 +232,54 @@
                             "textDisplayInfo" : "{\"textStyle\": \"heading-small\", \"headingTag\": \"p\", \"enableOverride\":true}"
                           },
                           "definition" : "dxp_base:textBlock",
-                          "id" : "6b233668-fbc3-4578-ad83-d9f2a69bdc5d",
+                          "id" : "6e7ac368-aaa4-48e0-8312-3d12a580fd31",
                           "type" : "component"
                         } ],
-                        "id" : "8d11a119-5e85-4890-ad68-7c7a385959a5",
+                        "id" : "5376a4ee-068f-47de-9ade-f87da741395b",
                         "name" : "quoteNumber",
                         "title" : "quoteNumber",
                         "type" : "region"
                       } ],
                       "definition" : "commerce_builder:quoteSummary",
-                      "id" : "785c124e-d067-4ea6-ac43-db4a82136628",
+                      "id" : "bbe34328-243d-4b3c-8bf7-aa35124bdbb5",
                       "type" : "component"
                     } ],
-                    "id" : "28e0b24c-e212-43c2-9f10-703d8f36f633",
+                    "id" : "e68bbdfd-ddce-46d3-a8a4-8ea65a221f35",
                     "name" : "sfdcRepeaterItem",
                     "title" : "sfdcRepeaterItem",
                     "type" : "region"
                   }, {
                     "children" : [ {
                       "attributes" : {
+                        "dxpStyle" : { },
                         "paginatorAttributes" : "{\"nested\":{\"componentName\":\"dxp_content_layout:paginatorShowMore\",\"attributes\":{\"label\":\"Show More\",\"textDecoration\":\"{}\",\"buttonStyle\":\"secondary\",\"size\":\"standard\",\"width\":\"standard\",\"verticalPadding\":\"none\",\"horizontalAlignment\":\"center\"}}}",
                         "variant" : "showmore"
                       },
                       "children" : [ {
                         "children" : [ {
-                          "attributes" : { },
+                          "attributes" : {
+                            "dxpStyle" : { }
+                          },
                           "definition" : "dxp_page_layout:placeHolder",
-                          "id" : "1d78bf05-9088-4b84-a2f7-fa558e77b5e0",
+                          "id" : "e6428b6b-636b-4781-b555-53e96ef8872f",
                           "type" : "component"
                         } ],
-                        "id" : "32657f75-0f75-4896-bce2-7209ca07d405",
+                        "id" : "ae679b4f-6d2f-4087-ad40-41a375cf0cae",
                         "name" : "placeholder",
                         "title" : "placeholder",
                         "type" : "region"
                       } ],
                       "definition" : "dxp_content_layout:paginator2",
-                      "id" : "728881b5-2af9-45e6-b737-ab4d151d9990",
+                      "id" : "a46dd0bc-0a5d-4fdb-9be5-809c93a9c611",
                       "type" : "component"
                     } ],
-                    "id" : "faa576e7-ac71-42fa-af81-1c5c09743609",
+                    "id" : "484caf2b-2366-4533-8794-b64a02682fe5",
                     "name" : "pagination",
                     "title" : "pagination",
                     "type" : "region"
                   } ],
                   "definition" : "dxp_content_layout:list",
-                  "id" : "e19365d0-8ba7-4b5e-a068-c4d3afb2a664",
+                  "id" : "1cd0633e-f3f4-43eb-b625-71c3e0185bf6",
                   "type" : "component",
                   "dataProviders" : [ {
                     "definition" : "sfdc_cms__commerceQuoteSummaryListDataProvider",
@@ -271,44 +287,45 @@
                     "attributes" : { }
                   } ]
                 } ],
-                "id" : "11513149-d459-46bd-9826-d98c09e98f5f",
+                "id" : "377597e8-30c4-4559-87f8-3cc6d38bd935",
                 "name" : "quoteListRepeater",
                 "title" : "quoteListRepeater",
                 "type" : "region"
               } ],
               "definition" : "commerce_builder:quoteList",
-              "id" : "b5b492c1-234e-48ab-8d80-88b16fbefbb6",
+              "id" : "4d299932-32ba-451e-919d-6c64fb7d845e",
               "type" : "component"
             } ],
-            "id" : "efe47bf1-38ef-4bbf-8d39-b2b1ef21f606",
+            "id" : "4a4b5c77-3a11-491c-8e04-35cbb55b8cf7",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "82938781-7e0e-4d98-8f55-c6b1c8fafd65",
+          "id" : "e4821672-5c4f-40f4-87f6-03f0ebaff1bc",
           "type" : "component"
         } ],
-        "id" : "b08636ee-b7ea-46fa-8979-d56266a99320",
+        "id" : "b7810f4b-a8c3-4d2a-a115-3d536735d4e1",
         "name" : "content",
         "title" : "Content",
         "type" : "region"
       }, {
         "children" : [ {
           "attributes" : {
+            "dxpStyle" : { },
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
-          "id" : "5a35e73f-ce44-4658-9bd5-2980b85f476f",
+          "id" : "b1d961b6-1f16-4ea2-922f-3f4329b9ba18",
           "type" : "component"
         } ],
-        "id" : "523c29fa-d98e-4981-b5b6-4a98a0f3abee",
+        "id" : "709879fb-e6cf-4e2f-9df9-2aeb32635be5",
         "name" : "sfdcHiddenRegion",
         "title" : "sfdcHiddenRegion",
         "type" : "region"
       } ],
       "definition" : "community_layout:sldsFlexibleLayout",
-      "id" : "907024ea-7a40-4e8e-8e23-1dcf34c23c9e",
+      "id" : "4a297209-72bd-4213-95ec-d04f74fbcd41",
       "type" : "component"
     },
     "dataProviders" : [ ],

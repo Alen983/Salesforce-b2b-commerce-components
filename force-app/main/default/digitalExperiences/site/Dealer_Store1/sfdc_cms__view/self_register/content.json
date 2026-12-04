@@ -9,12 +9,13 @@
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
             "componentSpacerSize" : "",
+            "dxpStyle" : { },
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"029bd065-0938-42dd-877d-fbc99531006e\",\"columns\":[{\"UUID\":\"03514d80-64da-4293-8e2f-53b4a4f4106e\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"eb381199-fc04-4228-bab0-0fee2513a7dd\",\"columns\":[{\"UUID\":\"abaca073-37d4-49d1-865d-5332637dbc2d\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -22,12 +23,13 @@
             "children" : [ {
               "attributes" : {
                 "alignment" : "left",
+                "dxpStyle" : { },
                 "imageInfo" : "",
                 "imageInfoMobile" : "",
                 "logoWidth" : 250
               },
               "definition" : "dxp_content_layout:siteLogo",
-              "id" : "7fc0617d-0a7f-4b09-8922-1b41086e3f84",
+              "id" : "8794f1a8-1b7a-453e-8318-4a9e62e53abd",
               "type" : "component"
             }, {
               "attributes" : {
@@ -35,6 +37,7 @@
                 "confirmPasswordLabel" : "Confirm Password",
                 "consentData" : "{!Marketing.Subscriptions}",
                 "createPasswordLabel" : "Create Password",
+                "dxpStyle" : { },
                 "emailLabel" : "Email",
                 "firstnameLabel" : "First Name",
                 "includePasswordField" : true,
@@ -49,20 +52,21 @@
               "children" : [ {
                 "children" : [ {
                   "attributes" : {
+                    "dxpStyle" : { },
                     "imageInfos" : "",
                     "richTextValue" : "<p><a href=\"{!Site.basePath}/privacy-policy\" rel=\"noopener noreferrer\" target=\"_blank\"><u>Privacy Policy</u> and <a href=\"{!Site.basePath}/terms-and-conditions\" rel=\"noopener noreferrer\" target=\"_blank\"><u>Terms and Conditions</u></a></p>"
                   },
                   "definition" : "community_builder:richTextEditor",
-                  "id" : "fcbbb16a-0a92-4ae4-ac26-c2bf4d3a91f7",
+                  "id" : "f748a73a-e626-4932-af95-1bed884c1d23",
                   "type" : "component"
                 } ],
-                "id" : "644361da-7949-4f73-b328-89934f87ceda",
+                "id" : "ca42b62a-2c0e-43c0-ba27-d46104fcf99d",
                 "name" : "emailConsentOptionsFooterText",
                 "title" : "emailConsentOptionsFooterText",
                 "type" : "region"
               } ],
               "definition" : "commerce_builder:selfRegisterV2",
-              "id" : "03e1b4e2-9c42-4eab-9e7a-89ed81dedc15",
+              "id" : "a7888d36-e19b-4916-a410-ea7b5d500b8a",
               "type" : "component",
               "dataProviders" : [ {
                 "definition" : "sfdc_cms__commerceMarketingConsentDataProvider",
@@ -78,16 +82,16 @@
                 }
               } ]
             } ],
-            "id" : "03514d80-64da-4293-8e2f-53b4a4f4106e",
+            "id" : "abaca073-37d4-49d1-865d-5332637dbc2d",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "029bd065-0938-42dd-877d-fbc99531006e",
+          "id" : "eb381199-fc04-4228-bab0-0fee2513a7dd",
           "type" : "component"
         } ],
-        "id" : "e01cf437-9d13-4ea1-8d36-fe037e9ca277",
+        "id" : "dae65c26-851e-48c9-ba72-28d79582cd78",
         "name" : "content",
         "title" : "Content",
         "type" : "region"
@@ -96,20 +100,21 @@
           "attributes" : {
             "customHeadTags" : "",
             "description" : "",
+            "dxpStyle" : { },
             "pageTitle" : "Register",
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
-          "id" : "0f65eae9-3c28-4140-b784-5c9568879b91",
+          "id" : "fb1e07a6-11c6-4eef-842b-12ddf33aed2f",
           "type" : "component"
         } ],
-        "id" : "1630f17d-a834-423a-9dc7-7c0d43488980",
+        "id" : "f0fa96e0-ef4e-44f2-b159-b2c50bb50bed",
         "name" : "sfdcHiddenRegion",
         "title" : "sfdcHiddenRegion",
         "type" : "region"
       } ],
       "definition" : "community_layout:sldsFlexibleLayout",
-      "id" : "cb193ba6-856d-4fdb-a1a6-94d9a5b65e81",
+      "id" : "72ec8a13-d666-4f63-808e-649b040ffe3f",
       "type" : "component"
     },
     "dataProviders" : [ ],

@@ -8,31 +8,7 @@
           "alignment" : "left",
           "logoWidth" : "100"
         },
-        "id" : "1b2ba58d-68aa-4323-9d96-b84e252ed87b"
-      }, {
-        "attributes" : {
-          "dxpStyle" : {
-            "padding" : {
-              "bottom" : "0%",
-              "left" : "8%",
-              "right" : "8%",
-              "top" : "8%"
-            }
-          }
-        },
-        "id" : "e0ba1ce9-23c5-408f-9bb4-cc98fe732f29"
-      }, {
-        "attributes" : {
-          "dxpStyle" : {
-            "padding" : {
-              "bottom" : "2rem",
-              "left" : "0rem",
-              "right" : "0rem",
-              "top" : "0rem"
-            }
-          }
-        },
-        "id" : "96c8008c-5724-4ae2-b9cb-120e58613d56"
+        "id" : "dec4ac16-6117-40be-992b-a6608fe3e830"
       }, {
         "attributes" : {
           "dxpStyle" : {
@@ -45,12 +21,12 @@
           },
           "sectionColumnGutterWidth" : "1.5rem"
         },
-        "id" : "5f329002-89b2-4753-9aed-1be0ae709f8c"
+        "id" : "5f35f933-84a7-4e5d-aeb9-8d30b10a5886"
       }, {
         "attributes" : {
           "flexAlignment" : "flex-start"
         },
-        "id" : "0ee406e8-df5a-4371-bcaf-65e8ba66e87e"
+        "id" : "c330c562-8b0f-4ec0-bc77-e8e6b1aee038"
       }, {
         "attributes" : {
           "dxpStyle" : {
@@ -63,7 +39,7 @@
           },
           "pickerButtonAlignment" : "left"
         },
-        "id" : "c04d2a3b-c844-4832-a7b5-cc45be87d952"
+        "id" : "b1088b01-4401-4163-bc98-35e427687398"
       }, {
         "attributes" : {
           "dxpStyle" : {
@@ -75,7 +51,7 @@
             }
           }
         },
-        "id" : "0302bf8c-0666-4477-9dbd-d0482b9f3f0f"
+        "id" : "8c6e3a1d-28b5-4bef-aad8-afb3226d50d7"
       }, {
         "attributes" : {
           "dxpStyle" : {
@@ -87,7 +63,13 @@
             }
           }
         },
-        "id" : "f871384a-e389-43bb-b255-26dfaa571e7e"
+        "id" : "14215876-0b95-4020-82bf-392fd0c67761"
+      }, {
+        "id" : "4c777757-d447-4def-ae20-3c645b3c0cd9",
+        "attributes" : {
+          "logoWidth" : "100",
+          "alignment" : "left"
+        }
       } ]
     }
   },

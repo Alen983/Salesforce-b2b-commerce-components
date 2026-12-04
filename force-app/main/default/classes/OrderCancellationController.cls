@@ -9,6 +9,18 @@ public with sharing class OrderCancellationController {
         'Other'
     };
 
+    // Test seams: always null/false in production, only tests set them.
+    // OrderSummary records cannot be inserted directly in tests, so tests pass in a pretend one.
+    @TestVisible
+    private static OrderSummary orderSummaryOverride;
+    @TestVisible
+    private static Boolean useOpenCaseOverride = false;
+    @TestVisible
+    private static Case openCaseOverride;
+    // Test seam for product lines (OrderItem cannot be inserted against real Order Summaries in tests).
+    @TestVisible
+    private static List<OrderItem> orderItemsOverride;
+
     public class EligibilityResult {
         @AuraEnabled
         public Boolean canRequest { get; set; }
@@ -195,9 +207,13 @@ public with sharing class OrderCancellationController {
     }
 
     private static OrderSummary loadAuthorizedOrderSummary(String orderSummaryId) {
+        if (orderSummaryOverride != null) {
+            return orderSummaryOverride;
+        }
+
         Id buyerAccountId = getBuyerAccountId();
         List<OrderSummary> summaries = [
-            SELECT Id, OrderNumber, Status, AccountId
+            SELECT Id, OrderNumber, Status, AccountId, OriginalOrderId
             FROM OrderSummary
             WHERE Id = :orderSummaryId
             WITH SECURITY_ENFORCED
@@ -217,6 +233,10 @@ public with sharing class OrderCancellationController {
     }
 
     private static Case findOpenCancellationCase(String orderSummaryId) {
+        if (useOpenCaseOverride) {
+            return openCaseOverride;
+        }
+
         List<Case> openCases = [
             SELECT Id, CaseNumber
             FROM Case
@@ -292,8 +312,45 @@ public with sharing class OrderCancellationController {
             lines.add('Comments: ' + comments);
         }
 
+        List<String> productLines = buildProductLines(orderSummary);
+        if (!productLines.isEmpty()) {
+            lines.add('Products ordered:');
+            lines.addAll(productLines);
+        }
+
         lines.add('Buyer acknowledged cancellation is subject to review.');
         return String.join(lines, '\n');
+    }
+
+    private static List<String> buildProductLines(OrderSummary orderSummary) {
+        List<String> productLines = new List<String>();
+        for (OrderItem item : loadOrderItems(orderSummary)) {
+            String productName =
+                item.Product2 != null && String.isNotBlank(item.Product2.Name)
+                    ? item.Product2.Name
+                    : 'Unknown product';
+            Decimal qty = item.Quantity == null ? 0 : item.Quantity;
+            productLines.add('- ' + productName + ' (Qty: ' + String.valueOf(qty) + ')');
+        }
+        return productLines;
+    }
+
+    private static List<OrderItem> loadOrderItems(OrderSummary orderSummary) {
+        if (orderItemsOverride != null) {
+            return orderItemsOverride;
+        }
+        if (orderSummary == null || orderSummary.OriginalOrderId == null) {
+            return new List<OrderItem>();
+        }
+
+        // SYSTEM_MODE: buyer profiles often lack OrderItem FLS; scoped by this order only.
+        return [
+            SELECT Quantity, Product2.Name
+            FROM OrderItem
+            WHERE OrderId = :orderSummary.OriginalOrderId
+            WITH SYSTEM_MODE
+            ORDER BY CreatedDate ASC
+        ];
     }
 
     private static String buildDmlErrorMessage(DmlException e) {

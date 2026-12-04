@@ -22,7 +22,7 @@
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "none",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"b4cd5ec8-7f86-4729-a810-b841de6c4be2\",\"columns\":[{\"UUID\":\"3744c02c-eeec-48f2-8a2b-56f6df2dd499\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"8e69a2e9-e4b2-479e-b47b-d85712490fb0\",\"columns\":[{\"UUID\":\"894e466e-8eac-4a37-903a-aad7e3f4fa81\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -45,12 +45,18 @@
                 "contentPadding" : "none",
                 "contentPosition" : "center left",
                 "contentWidth" : 33,
+                "dxp:dataProviders" : "",
                 "dxpStyle" : {
-                  "isVisible" : true
+                  "margin" : {
+                    "bottom" : "",
+                    "left" : "",
+                    "right" : "",
+                    "top" : ""
+                  }
                 },
                 "height" : 600,
                 "imageFit" : "cover",
-                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"assets/images/home-banner-2.jpg\",\"altText\":\"Main Pods Banner\",\"contentKey\":\"\"}}",
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MC5JYI2P2AQZG3JHWNO3HZWGN66Y?lastModifiedDate=Wed Dec 02 11:18:01 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MC5JYI2P2AQZG3JHWNO3HZWGN66Y\",\"contentType\":null}}",
                 "imagePosition" : "center center",
                 "isBannerLink" : false,
                 "overlayColor" : "rgba(0, 0, 0, 0.2)",
@@ -60,23 +66,7 @@
                 "width" : 100
               },
               "children" : [ {
-                "children" : [ {
-                  "attributes" : {
-                    "backgroundColor" : "",
-                    "isLinkable" : false,
-                    "linkAssistiveText" : "",
-                    "paddingHorizontal" : "none",
-                    "paddingVertical" : "none",
-                    "text" : "Unleash Your Inner Power: Fuel Your Day with Alpine Energy!",
-                    "textAlign" : "left",
-                    "textDecoration" : "{\"bold\": false}",
-                    "textDisplayInfo" : "{\"textStyle\": \"heading-xlarge\"}"
-                  },
-                  "definition" : "dxp_base:textBlock",
-                  "id" : "b60b8ceb-843a-4639-92ae-7dd287c341a3",
-                  "type" : "component"
-                } ],
-                "id" : "7d35080d-228d-478a-9ea8-4ef87e93970b",
+                "id" : "5ec3c818-bba5-4e1a-957b-b316c199a47a",
                 "name" : "contentRegion",
                 "title" : "Content Region",
                 "type" : "region"
@@ -84,6 +74,9 @@
                 "children" : [ {
                   "attributes" : {
                     "alignment" : "left",
+                    "dxpStyle" : {
+                      "isVisible" : false
+                    },
                     "size" : "large",
                     "stretch" : "standard",
                     "text" : "Shop Energy Drinks",
@@ -91,10 +84,10 @@
                     "url" : "javascript:void(0)"
                   },
                   "definition" : "dxp_base:button",
-                  "id" : "9b0dafe6-f050-4b54-9473-b1a185abecad",
+                  "id" : "a674bd18-3a4f-4162-a210-11f5b6774cbd",
                   "type" : "component"
                 } ],
-                "id" : "73d0967a-bdda-4a0c-8f16-5a03f52a25ce",
+                "id" : "8ada141c-bc96-4e1d-8c60-ad5f30104e2a",
                 "name" : "bannerPrimaryButton",
                 "title" : "Primary Button Region",
                 "type" : "region"
@@ -102,306 +95,143 @@
                 "children" : [ {
                   "attributes" : {
                     "alignment" : "center",
+                    "dxpStyle" : { },
                     "size" : "standard",
                     "stretch" : "standard",
                     "text" : "Contact Us",
                     "type" : "secondary"
                   },
                   "definition" : "dxp_base:button",
-                  "id" : "76f87352-5bbf-486d-961b-11b7c41bf9da",
+                  "id" : "fe10ca9e-164c-4cc5-844d-88841caf3111",
                   "type" : "component"
                 } ],
-                "id" : "027ebd1a-3cfa-424a-91d6-3a9a4a8556da",
+                "id" : "dc41a7eb-9568-41d5-a939-7fcd4372fcd2",
                 "name" : "bannerSecondaryButton",
                 "title" : "Secondary Button Region",
                 "type" : "region"
               }, {
                 "children" : [ {
-                  "attributes" : { },
+                  "attributes" : {
+                    "dxpStyle" : { }
+                  },
                   "definition" : "dxp_page_layout:placeHolder",
-                  "id" : "411e7474-5ff8-4c6b-a11d-fa96e45e1f05",
+                  "id" : "a28b4657-0454-4ba9-889f-87e6042b15ea",
                   "type" : "component"
                 } ],
-                "id" : "59ea4833-9af5-4b56-84f0-1e91b7bfb4ff",
+                "id" : "17e1462e-0a4c-4b42-9a9a-c05799d8de64",
                 "name" : "placeholder",
                 "title" : "placeholder",
                 "type" : "region"
               } ],
               "definition" : "dxp_content_layout:banner",
-              "id" : "244b2df4-6e34-409b-a607-27276addeab4",
+              "id" : "a897c37e-f976-4c51-bda2-be4be43a7412",
+              "type" : "component"
+            }, {
+              "attributes" : {
+                "backgroundColor" : "",
+                "bannerAlignment" : "center",
+                "bannerId" : "",
+                "bannerLinkAssistiveText" : "",
+                "borderColor" : "",
+                "borderRadius" : 0,
+                "borderWidth" : 0,
+                "buttonDirection" : "horizontal",
+                "buttonGroupAlignment" : "left",
+                "buttonGroupHeight" : 50,
+                "buttonGroupSpacingHorizontal" : "space-evenly",
+                "buttonGroupSpacingVertical" : "space-evenly",
+                "buttonGroupWidth" : 100,
+                "contentPadding" : "none",
+                "contentPosition" : "center left",
+                "contentWidth" : 33,
+                "dxpStyle" : { },
+                "height" : 600,
+                "imageFit" : "cover",
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"\",\"altText\":\"\",\"contentKey\":\"MCZ3XUNSWFPRH53DTM5LV6T2VWVA\",\"contentType\":null}}",
+                "imagePosition" : "center center",
+                "isBannerLink" : false,
+                "overlayColor" : "rgba(0, 0, 0, 0.05)",
+                "showButtons" : true,
+                "showSecondaryButton" : false,
+                "singleButtonAlignment" : "left",
+                "width" : 100
+              },
+              "children" : [ {
+                "id" : "fa6a5b20-1c3d-463d-920a-7c5230757d7b",
+                "name" : "contentRegion",
+                "title" : "Content Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "left",
+                    "dxpStyle" : {
+                      "isVisible" : false
+                    },
+                    "size" : "large",
+                    "stretch" : "standard",
+                    "text" : "Shop Energy Drinks",
+                    "type" : "secondary",
+                    "url" : "javascript:void(0)"
+                  },
+                  "definition" : "dxp_base:button",
+                  "id" : "c8629138-b4d3-476c-87b5-fcc482b05f5c",
+                  "type" : "component"
+                } ],
+                "id" : "97755e95-e3d1-4314-b283-6a779ff51286",
+                "name" : "bannerPrimaryButton",
+                "title" : "Primary Button Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "dxpStyle" : { },
+                    "size" : "standard",
+                    "stretch" : "standard",
+                    "text" : "Contact Us",
+                    "type" : "secondary"
+                  },
+                  "definition" : "dxp_base:button",
+                  "id" : "de8e1e3b-e927-4e26-b8aa-7663f906db43",
+                  "type" : "component"
+                } ],
+                "id" : "36c30c0d-916d-497f-83c4-b4832721cac8",
+                "name" : "bannerSecondaryButton",
+                "title" : "Secondary Button Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "dxpStyle" : { }
+                  },
+                  "definition" : "dxp_page_layout:placeHolder",
+                  "id" : "9a7136bd-56e2-438d-896d-cbf9efe7ed5d",
+                  "type" : "component"
+                } ],
+                "id" : "ffa0ebc8-b234-4124-b862-7858c0e5c862",
+                "name" : "placeholder",
+                "title" : "placeholder",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_content_layout:banner",
+              "id" : "6a860712-5573-4e87-93a4-ca5c24207a7d",
               "type" : "component",
-              "variations" : [ {
+              "dataProviders" : [ {
+                "definition" : "sfdc_cms__cmsDetailDataProvider",
+                "sfdcExpressionKey" : "Item",
                 "attributes" : {
-                  "backgroundColor" : "",
-                  "bannerAlignment" : "center",
-                  "bannerId" : "",
-                  "bannerLinkAssistiveText" : "",
-                  "borderColor" : "",
-                  "borderRadius" : 0,
-                  "borderWidth" : 0,
-                  "buttonDirection" : "horizontal",
-                  "buttonGroupAlignment" : "left",
-                  "buttonGroupHeight" : 50,
-                  "buttonGroupSpacingHorizontal" : "space-evenly",
-                  "buttonGroupSpacingVertical" : "space-evenly",
-                  "buttonGroupWidth" : 100,
-                  "contentPadding" : "none",
-                  "contentPosition" : "center left",
-                  "contentWidth" : 33,
-                  "height" : 665,
-                  "imageFit" : "cover",
-                  "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MC773OP7MFNRGYTCXLI2SKIGEWVQ?lastModifiedDate=Wed Jul 22 09:43:56 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MC773OP7MFNRGYTCXLI2SKIGEWVQ\",\"contentType\":null}}",
-                  "imagePosition" : "center center",
-                  "isBannerLink" : false,
-                  "overlayColor" : "rgba(179, 179, 179, 0.2)",
-                  "showButtons" : false,
-                  "showSecondaryButton" : false,
-                  "singleButtonAlignment" : "left",
-                  "width" : 100
-                },
-                "children" : [ {
-                  "id" : "a6576cdd-4197-4eee-88c3-1955f2392ab2",
-                  "name" : "contentRegion",
-                  "title" : "Content Region",
-                  "type" : "region"
-                }, {
-                  "children" : [ {
-                    "attributes" : {
-                      "alignment" : "left",
-                      "size" : "large",
-                      "stretch" : "standard",
-                      "text" : "Shop Energy Drinks",
-                      "type" : "secondary",
-                      "url" : "javascript:void(0)"
-                    },
-                    "definition" : "dxp_base:button",
-                    "id" : "4bb610cc-0a78-47bb-8e9c-d9870bbf14dc",
-                    "type" : "component"
-                  } ],
-                  "id" : "0db7daf3-fd61-4240-b86d-84d6bbc73aaf",
-                  "name" : "bannerPrimaryButton",
-                  "title" : "Primary Button Region",
-                  "type" : "region"
-                }, {
-                  "children" : [ {
-                    "attributes" : {
-                      "alignment" : "center",
-                      "size" : "standard",
-                      "stretch" : "standard",
-                      "text" : "Contact Us",
-                      "type" : "secondary"
-                    },
-                    "definition" : "dxp_base:button",
-                    "id" : "75b8ef4e-edda-4310-9b85-f490123c7f3c",
-                    "type" : "component"
-                  } ],
-                  "id" : "3a0ba36c-85e3-4ceb-b647-483172c9b836",
-                  "name" : "bannerSecondaryButton",
-                  "title" : "Secondary Button Region",
-                  "type" : "region"
-                }, {
-                  "children" : [ {
-                    "attributes" : { },
-                    "definition" : "dxp_page_layout:placeHolder",
-                    "id" : "6ddc0c92-ea1d-4e66-8010-30a012867af9",
-                    "type" : "component"
-                  } ],
-                  "id" : "7a42364d-c727-48af-bf77-8d29197a9049",
-                  "name" : "placeholder",
-                  "title" : "placeholder",
-                  "type" : "region"
-                } ],
-                "definition" : "dxp_content_layout:banner",
-                "id" : "957a29ab-c591-4c71-bbec-a244ffbfff48",
-                "title" : "Electronics",
-                "type" : "mutationComponent"
-              }, {
-                "attributes" : {
-                  "backgroundColor" : "",
-                  "bannerAlignment" : "center",
-                  "bannerId" : "",
-                  "bannerLinkAssistiveText" : "",
-                  "borderColor" : "",
-                  "borderRadius" : 0,
-                  "borderWidth" : 0,
-                  "buttonDirection" : "horizontal",
-                  "buttonGroupAlignment" : "left",
-                  "buttonGroupHeight" : 50,
-                  "buttonGroupSpacingHorizontal" : "space-evenly",
-                  "buttonGroupSpacingVertical" : "space-evenly",
-                  "buttonGroupWidth" : 100,
-                  "contentPadding" : "none",
-                  "contentPosition" : "center left",
-                  "contentWidth" : 33,
-                  "height" : 665,
-                  "imageFit" : "cover",
-                  "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MCK47X3U2Y5VAGBMJKNYANUILILM?lastModifiedDate=Wed Jul 22 09:47:28 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MCK47X3U2Y5VAGBMJKNYANUILILM\",\"contentType\":null}}",
-                  "imagePosition" : "center center",
-                  "isBannerLink" : false,
-                  "overlayColor" : "rgba(255, 255, 255, 0)",
-                  "showButtons" : false,
-                  "showSecondaryButton" : false,
-                  "singleButtonAlignment" : "left",
-                  "width" : 100
-                },
-                "children" : [ {
-                  "id" : "9bb0f7fb-826d-4ce8-a7de-8920ff6060f1",
-                  "name" : "contentRegion",
-                  "title" : "Content Region",
-                  "type" : "region"
-                }, {
-                  "children" : [ {
-                    "attributes" : {
-                      "alignment" : "left",
-                      "size" : "large",
-                      "stretch" : "standard",
-                      "text" : "Shop Energy Drinks",
-                      "type" : "secondary",
-                      "url" : "javascript:void(0)"
-                    },
-                    "definition" : "dxp_base:button",
-                    "id" : "73cb9722-1026-4360-b820-bf2b18fb80d5",
-                    "type" : "component"
-                  } ],
-                  "id" : "ac67b8f2-7c3a-4f87-b7fd-128e0745a4e4",
-                  "name" : "bannerPrimaryButton",
-                  "title" : "Primary Button Region",
-                  "type" : "region"
-                }, {
-                  "children" : [ {
-                    "attributes" : {
-                      "alignment" : "center",
-                      "size" : "standard",
-                      "stretch" : "standard",
-                      "text" : "Contact Us",
-                      "type" : "secondary"
-                    },
-                    "definition" : "dxp_base:button",
-                    "id" : "9527cf78-d8e1-49e8-99f1-8cce59a2d27f",
-                    "type" : "component"
-                  } ],
-                  "id" : "982e5b05-6715-4f60-b76e-7b130b21fef6",
-                  "name" : "bannerSecondaryButton",
-                  "title" : "Secondary Button Region",
-                  "type" : "region"
-                }, {
-                  "children" : [ {
-                    "attributes" : { },
-                    "definition" : "dxp_page_layout:placeHolder",
-                    "id" : "bd18265d-acb4-4d12-b6c5-dac2b0d6ca75",
-                    "type" : "component"
-                  } ],
-                  "id" : "b9ab0053-a22c-4e84-87aa-cc29945cc903",
-                  "name" : "placeholder",
-                  "title" : "placeholder",
-                  "type" : "region"
-                } ],
-                "definition" : "dxp_content_layout:banner",
-                "id" : "12ba2f15-c6fd-4366-94ed-3c4c77728dd0",
-                "title" : "Sports",
-                "type" : "mutationComponent"
-              }, {
-                "attributes" : {
-                  "backgroundColor" : "",
-                  "bannerAlignment" : "center",
-                  "bannerId" : "",
-                  "bannerLinkAssistiveText" : "",
-                  "borderColor" : "",
-                  "borderRadius" : 0,
-                  "borderWidth" : 0,
-                  "buttonDirection" : "horizontal",
-                  "buttonGroupAlignment" : "left",
-                  "buttonGroupHeight" : 50,
-                  "buttonGroupSpacingHorizontal" : "space-evenly",
-                  "buttonGroupSpacingVertical" : "space-evenly",
-                  "buttonGroupWidth" : 100,
-                  "contentPadding" : "none",
-                  "contentPosition" : "center left",
-                  "contentWidth" : 37,
-                  "height" : 674,
-                  "imageFit" : "cover",
-                  "imageInfo" : "{\"imageInfoV1\":{\"url\":\"/sfsites/c/cms/delivery/media/MCO35XOHOUARC3PFGOBGXDVFEQ5E?lastModifiedDate=Wed Jul 15 11:49:38 GMT 2026\",\"altText\":\"\",\"contentKey\":\"MCO35XOHOUARC3PFGOBGXDVFEQ5E\",\"contentType\":null}}",
-                  "imagePosition" : "center center",
-                  "isBannerLink" : false,
-                  "overlayColor" : "rgba(0, 0, 0, 0.2)",
-                  "showButtons" : false,
-                  "showSecondaryButton" : false,
-                  "singleButtonAlignment" : "left",
-                  "width" : 100
-                },
-                "children" : [ {
-                  "id" : "bb72afb0-fa49-448d-87fe-12bbc44e54b6",
-                  "name" : "contentRegion",
-                  "title" : "Content Region",
-                  "type" : "region"
-                }, {
-                  "children" : [ {
-                    "attributes" : {
-                      "alignment" : "right",
-                      "dxpStyle" : {
-                        "margin" : {
-                          "bottom" : "",
-                          "left" : "",
-                          "right" : "",
-                          "top" : "20px"
-                        }
-                      },
-                      "size" : "large",
-                      "stretch" : "standard",
-                      "text" : "Shop Now →",
-                      "type" : "primary",
-                      "url" : "{\"linkInfo\":{\"pageReference\":{\"type\":\"standard__webPage\",\"attributes\":{\"url\":\"javascript:void(0)\"}}}}"
-                    },
-                    "definition" : "dxp_base:button",
-                    "id" : "31584a1f-709b-415e-a429-d6dcb0cd062f",
-                    "type" : "component"
-                  } ],
-                  "id" : "8c3956b6-522d-4ab9-863e-312f8ad1601b",
-                  "name" : "bannerPrimaryButton",
-                  "title" : "Primary Button Region",
-                  "type" : "region"
-                }, {
-                  "children" : [ {
-                    "attributes" : {
-                      "alignment" : "center",
-                      "size" : "standard",
-                      "stretch" : "standard",
-                      "text" : "Contact Us",
-                      "type" : "secondary"
-                    },
-                    "definition" : "dxp_base:button",
-                    "id" : "e1f336d9-d773-44de-a6d2-38a62a004824",
-                    "type" : "component"
-                  } ],
-                  "id" : "bd902c6d-16a8-4053-ade7-5788796aedd2",
-                  "name" : "bannerSecondaryButton",
-                  "title" : "Secondary Button Region",
-                  "type" : "region"
-                }, {
-                  "children" : [ {
-                    "attributes" : { },
-                    "definition" : "dxp_page_layout:placeHolder",
-                    "id" : "04316389-3a48-4412-a92a-2742c2f0fe52",
-                    "type" : "component"
-                  } ],
-                  "id" : "b6815989-f520-4c8d-949b-fe231f86a4d6",
-                  "name" : "placeholder",
-                  "title" : "placeholder",
-                  "type" : "region"
-                } ],
-                "definition" : "dxp_content_layout:banner",
-                "id" : "0d77a55c-ef26-4a8f-91e8-2910793733c3",
-                "title" : "Mixed",
-                "type" : "mutationComponent"
+                  "contentKey" : "MCZ3XUNSWFPRH53DTM5LV6T2VWVA"
+                }
               } ]
             } ],
-            "id" : "3744c02c-eeec-48f2-8a2b-56f6df2dd499",
+            "id" : "894e466e-8eac-4a37-903a-aad7e3f4fa81",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "b4cd5ec8-7f86-4729-a810-b841de6c4be2",
+          "id" : "8e69a2e9-e4b2-479e-b47b-d85712490fb0",
           "scopedBrandingSetId" : "B2B_Home_Banner",
           "type" : "component"
         }, {
@@ -409,12 +239,13 @@
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
             "componentSpacerSize" : "",
+            "dxpStyle" : { },
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"f07ecaf2-0515-466c-9f16-f4684e73d12a\",\"columns\":[{\"UUID\":\"1abd257b-1e9b-4801-8e46-3bf7ea0440cd\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"f2b648f9-c4d9-4343-8a19-b91a847dd0a3\",\"columns\":[{\"UUID\":\"321aedae-ea77-4bc5-b768-4bd851f98227\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -422,23 +253,243 @@
             "children" : [ {
               "attributes" : {
                 "browseStep" : 3,
+                "dxpStyle" : { },
                 "headerText" : "Recommended For You",
                 "pageSize" : 6
               },
               "definition" : "b2c_lite_commerce:topSellers",
-              "id" : "16407b7c-03d3-4aca-885c-797dc1c84417",
+              "id" : "db2b9a5e-e182-486f-966e-49efe3a3dded",
               "type" : "component"
             } ],
-            "id" : "1abd257b-1e9b-4801-8e46-3bf7ea0440cd",
+            "id" : "321aedae-ea77-4bc5-b768-4bd851f98227",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "f07ecaf2-0515-466c-9f16-f4684e73d12a",
+          "id" : "f2b648f9-c4d9-4343-8a19-b91a847dd0a3",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : {
+              "isVisible" : false
+            },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"45350f9b-7fb8-408c-b42b-a74dbf390b03\",\"columns\":[{\"UUID\":\"955168ac-5d63-4c77-9ebc-a833805df30b\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"6\",\"seedComponents\":null},{\"UUID\":\"6a65cae4-7a11-42fd-b2b0-2584935ee1d4\",\"columnName\":\"Column 2\",\"columnKey\":\"col2\",\"columnWidth\":\"6\",\"seedComponents\":null}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "addEntryButtonText" : "+ Add Product",
+                "addToCartButtonProcessingText" : "Adding...",
+                "addToCartButtonText" : "Add To Cart",
+                "dxpStyle" : {
+                  "isVisible" : false
+                },
+                "incrementValueGuideText" : "Sold in increments of {0}",
+                "maximumValueGuideText" : "Maximum quantity is {0}",
+                "minimumValueGuideText" : "Minimum quantity is {0}",
+                "numberOfLineItemsToAddEachTime" : "3",
+                "numberOfLineItemsToStart" : "5",
+                "searchInputPlaceHolderText" : "Enter Sku",
+                "skuLabelText" : "SKU# {0}"
+              },
+              "children" : [ {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "dxpStyle" : { },
+                    "isLinkable" : false,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "none",
+                    "text" : "Quick Order",
+                    "textAlign" : "left",
+                    "textDecoration" : "{\"bold\": true}",
+                    "textDisplayInfo" : "{\"headingTag\": \"h2\", \"textStyle\": \"heading-large\"}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "63602bcc-2d99-4860-aac8-1ff614c35516",
+                  "type" : "component"
+                } ],
+                "id" : "bc2792a6-4dc5-46e6-99e9-fb6043e50010",
+                "name" : "header",
+                "title" : "header",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "dxpStyle" : { },
+                    "isLinkable" : false,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "none",
+                    "text" : "Product",
+                    "textAlign" : "left",
+                    "textDecoration" : "{\"bold\": true}",
+                    "textDisplayInfo" : "{\"headingTag\": \"p\", \"textStyle\": \"body-regular\"}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "b0f031a3-6edf-4de0-8ce6-f8b850269f7c",
+                  "type" : "component"
+                } ],
+                "id" : "495707cb-0f4b-4268-a0cd-8a906799cf70",
+                "name" : "productHeader",
+                "title" : "productHeader",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "backgroundColor" : "",
+                    "dxpStyle" : { },
+                    "isLinkable" : false,
+                    "linkAssistiveText" : "",
+                    "paddingHorizontal" : "none",
+                    "paddingVertical" : "none",
+                    "text" : "Quantity",
+                    "textAlign" : "left",
+                    "textDecoration" : "{\"bold\": true}",
+                    "textDisplayInfo" : "{\"headingTag\": \"p\", \"textStyle\": \"body-regular\"}"
+                  },
+                  "definition" : "dxp_base:textBlock",
+                  "id" : "083967fe-ac25-41d7-bad7-bfda6163f385",
+                  "type" : "component"
+                } ],
+                "id" : "14d956b8-1a66-4db9-ad7f-60363d31a280",
+                "name" : "quantityHeader",
+                "title" : "quantityHeader",
+                "type" : "region"
+              } ],
+              "definition" : "commerce_builder:quickOrder",
+              "id" : "df52fe23-29f9-443a-a3ef-cf5fb6ce4fcf",
+              "type" : "component"
+            } ],
+            "id" : "955168ac-5d63-4c77-9ebc-a833805df30b",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          }, {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "bannerAlignment" : "center",
+                "bannerId" : "",
+                "bannerLinkAssistiveText" : "",
+                "borderColor" : "",
+                "borderRadius" : 0,
+                "borderWidth" : 0,
+                "buttonDirection" : "horizontal",
+                "buttonGroupAlignment" : "left",
+                "buttonGroupHeight" : 50,
+                "buttonGroupSpacingHorizontal" : "space-evenly",
+                "buttonGroupSpacingVertical" : "space-evenly",
+                "buttonGroupWidth" : 50,
+                "contentPadding" : "none",
+                "contentPosition" : "center right",
+                "contentWidth" : 50,
+                "dxpStyle" : {
+                  "isVisible" : false
+                },
+                "height" : 450,
+                "imageFit" : "cover",
+                "imageInfo" : "{\"imageInfoV1\":{\"url\":\"\",\"altText\":\"\",\"contentKey\":\"MCMK5YKR74SRBT3FRLM3WNKYQUU4\",\"contentType\":null}}",
+                "imagePosition" : "center center",
+                "isBannerLink" : false,
+                "overlayColor" : "",
+                "showButtons" : true,
+                "showSecondaryButton" : false,
+                "singleButtonAlignment" : "left",
+                "width" : 100
+              },
+              "children" : [ {
+                "id" : "cb1a7808-be55-4cf0-b991-e354bae2fd74",
+                "name" : "contentRegion",
+                "title" : "Content Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "left",
+                    "dxpStyle" : {
+                      "isVisible" : false
+                    },
+                    "size" : "standard",
+                    "stretch" : "standard",
+                    "text" : "Shop Snack Bars",
+                    "type" : "primary",
+                    "url" : "javascript:void(0)"
+                  },
+                  "definition" : "dxp_base:button",
+                  "id" : "00212c78-d3f0-4ce1-9657-372bec7c2041",
+                  "type" : "component"
+                } ],
+                "id" : "1a602abb-0f5e-47b2-8b5b-18ea365b9e94",
+                "name" : "bannerPrimaryButton",
+                "title" : "Primary Button Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "alignment" : "center",
+                    "dxpStyle" : { },
+                    "size" : "standard",
+                    "stretch" : "standard",
+                    "text" : "Contact Us",
+                    "type" : "secondary"
+                  },
+                  "definition" : "dxp_base:button",
+                  "id" : "aca25259-0517-4329-a1b3-a30c8b97eb95",
+                  "type" : "component"
+                } ],
+                "id" : "2f451620-3c6c-472a-8b66-a8eb4bf2ba5d",
+                "name" : "bannerSecondaryButton",
+                "title" : "Secondary Button Region",
+                "type" : "region"
+              }, {
+                "children" : [ {
+                  "attributes" : {
+                    "dxpStyle" : { }
+                  },
+                  "definition" : "dxp_page_layout:placeHolder",
+                  "id" : "ebe930b5-67ed-4c3d-9614-87896f5f7ac0",
+                  "type" : "component"
+                } ],
+                "id" : "55a8f606-8159-4a1a-a8f6-38bf4072c584",
+                "name" : "placeholder",
+                "title" : "placeholder",
+                "type" : "region"
+              } ],
+              "definition" : "dxp_content_layout:banner",
+              "id" : "575dd480-d64b-4721-a967-5e5c966170dc",
+              "type" : "component",
+              "dataProviders" : [ {
+                "definition" : "sfdc_cms__cmsDetailDataProvider",
+                "sfdcExpressionKey" : "Item",
+                "attributes" : {
+                  "contentKey" : "MCMK5YKR74SRBT3FRLM3WNKYQUU4"
+                }
+              } ]
+            } ],
+            "id" : "6a65cae4-7a11-42fd-b2b0-2584935ee1d4",
+            "name" : "col2",
+            "title" : "Column 2",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "45350f9b-7fb8-408c-b42b-a74dbf390b03",
           "type" : "component"
         } ],
-        "id" : "f6f0bef2-16a2-47bb-bd07-935f8cf21a40",
+        "id" : "d8573d68-687d-477c-aeb0-80b302ab4cc1",
         "name" : "content",
         "title" : "Content",
         "type" : "region"
@@ -447,70 +498,71 @@
           "attributes" : {
             "customHeadTags" : "",
             "description" : "",
+            "dxpStyle" : { },
             "pageTitle" : "Home",
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
-          "id" : "d42cdd5b-8078-4b9f-9adf-8e3035f7acb7",
+          "id" : "e1e94215-897c-4b0c-b181-da49012c2fb8",
           "type" : "component"
         } ],
-        "id" : "d5ae4f97-3654-41de-a43d-3b4505255ad2",
+        "id" : "b447c96a-2c29-4ccf-a633-e15aa7f6e994",
         "name" : "sfdcHiddenRegion",
         "title" : "sfdcHiddenRegion",
         "type" : "region"
       } ],
       "definition" : "community_layout:sldsFlexibleLayout",
-      "id" : "d6108a7c-89fa-4162-b849-af4dde375b8b",
+      "id" : "fce1b424-140e-4f27-9586-49a0a148386b",
       "type" : "component"
+    },
+    "contentOperations" : {
+      "operations" : [ {
+        "targetId" : "a897c37e-f976-4c51-bda2-be4be43a7412",
+        "isHiddenOnOperationSuccess" : false,
+        "isActive" : true,
+        "rule" : {
+          "name" : "94d3ded4-345e-4a23-9582-22c6cdcd4129",
+          "description" : "",
+          "criteriaType" : "CustomLogicMatches",
+          "expressionCriteria" : [ {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Electronics Gold Dealers",
+            "criterionNumber" : 1
+          }, {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Electronics Silver Dealers",
+            "criterionNumber" : 2
+          } ],
+          "customFormula" : "1 OR 2"
+        }
+      }, {
+        "targetId" : "6a860712-5573-4e87-93a4-ca5c24207a7d",
+        "isHiddenOnOperationSuccess" : false,
+        "isActive" : true,
+        "rule" : {
+          "name" : "d535d9fc-064c-4ed6-a8c0-d236245592d3",
+          "description" : "",
+          "criteriaType" : "CustomLogicMatches",
+          "customFormula" : "1 OR 2",
+          "expressionCriteria" : [ {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Sports Gold Dealers",
+            "criterionNumber" : 1
+          }, {
+            "resource" : "User.Commerce.BuyerGroups",
+            "operator" : "Contains",
+            "value" : "Sports Silver Dealers",
+            "criterionNumber" : 2
+          } ]
+        }
+      } ]
     },
     "dataProviders" : [ ],
     "themeLayoutType" : "Inner",
-    "viewType" : "home",
-    "contentOperations" : {
-      "operations" : [ {
-        "targetId" : "244b2df4-6e34-409b-a607-27276addeab4",
-        "ruleToVariationList" : [ {
-          "variationId" : "957a29ab-c591-4c71-bbec-a244ffbfff48",
-          "rule" : {
-            "name" : "8d5159a8-730a-45b0-95ec-fee33cfeec69",
-            "description" : "",
-            "criteriaType" : "AllCriteriaMatch",
-            "expressionCriteria" : [ {
-              "resource" : "User.Commerce.BuyerGroups",
-              "operator" : "Contains",
-              "value" : "Electronics Buyers",
-              "criterionNumber" : 1
-            } ]
-          }
-        }, {
-          "variationId" : "12ba2f15-c6fd-4366-94ed-3c4c77728dd0",
-          "rule" : {
-            "name" : "83c9569a-ca7a-4c94-b995-cde636ad0c2b",
-            "description" : "",
-            "criteriaType" : "AllCriteriaMatch",
-            "expressionCriteria" : [ {
-              "resource" : "User.Commerce.BuyerGroups",
-              "operator" : "Contains",
-              "value" : "Sports Buyers",
-              "criterionNumber" : 1
-            } ]
-          }
-        }, {
-          "variationId" : "0d77a55c-ef26-4a8f-91e8-2910793733c3",
-          "rule" : {
-            "name" : "bcebf75b-0a6e-4e45-a0b7-1d4d7ae5e8a2",
-            "description" : "",
-            "criteriaType" : "AllCriteriaMatch",
-            "expressionCriteria" : [ {
-              "resource" : "User.Commerce.BuyerGroups",
-              "operator" : "Contains",
-              "value" : "MegaSale Buyers",
-              "criterionNumber" : 1
-            } ]
-          }
-        } ]
-      } ]
-    }
+    "viewType" : "home"
   },
   "urlName" : "home"
 }

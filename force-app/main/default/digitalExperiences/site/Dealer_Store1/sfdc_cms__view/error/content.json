@@ -9,12 +9,13 @@
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
             "componentSpacerSize" : "",
+            "dxpStyle" : { },
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"7d01e768-6fca-4313-927c-80f971e05f16\",\"columns\":[{\"UUID\":\"77ee33ac-de7c-4efe-89c4-8cdbff0b628b\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"b13890fe-5704-45cf-b199-2d5e7fc47647\",\"columns\":[{\"UUID\":\"7598012e-a252-44bd-8518-116d86f58287\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -22,6 +23,7 @@
             "children" : [ {
               "attributes" : {
                 "backgroundColor" : "",
+                "dxpStyle" : { },
                 "isLinkable" : false,
                 "linkAssistiveText" : "",
                 "paddingHorizontal" : "none",
@@ -32,19 +34,19 @@
                 "textDisplayInfo" : "{\"headingTag\":\"h3\",\"textStyle\":\"heading-medium\"}"
               },
               "definition" : "dxp_base:textBlock",
-              "id" : "d5324672-0052-4622-a737-29cc332a4895",
+              "id" : "a7dcd05c-ae48-43bb-b19d-7917b9b7c9c6",
               "type" : "component"
             } ],
-            "id" : "77ee33ac-de7c-4efe-89c4-8cdbff0b628b",
+            "id" : "7598012e-a252-44bd-8518-116d86f58287",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "7d01e768-6fca-4313-927c-80f971e05f16",
+          "id" : "b13890fe-5704-45cf-b199-2d5e7fc47647",
           "type" : "component"
         } ],
-        "id" : "dff73c09-9a11-46db-91c3-9ae0baea274b",
+        "id" : "5e20046e-586e-4973-91b5-90052cc1d910",
         "name" : "content",
         "title" : "Content",
         "type" : "region"
@@ -53,20 +55,21 @@
           "attributes" : {
             "customHeadTags" : "",
             "description" : "",
+            "dxpStyle" : { },
             "pageTitle" : "Error",
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
-          "id" : "254570c8-5fa3-4c1b-ada0-ab7d50136db2",
+          "id" : "97533937-5ad4-4e60-8278-4e518820a1fe",
           "type" : "component"
         } ],
-        "id" : "296bb6a8-997c-4e80-9114-fdf7ab47bd2e",
+        "id" : "e5cf7484-ddd2-4b90-999a-ca034032aef7",
         "name" : "sfdcHiddenRegion",
         "title" : "sfdcHiddenRegion",
         "type" : "region"
       } ],
       "definition" : "community_layout:sldsFlexibleLayout",
-      "id" : "23ce95ee-16ed-4343-863f-053428933da4",
+      "id" : "258d8e46-1f05-4096-b6ee-d49a5e320ca9",
       "type" : "component"
     },
     "dataProviders" : [ ],

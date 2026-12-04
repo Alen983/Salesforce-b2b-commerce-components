@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Sent to the admin when a buyer submits an order cancellation request.</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Cancellation Request Admin Notice</name>
+    <style>none</style>
+    <subject>Approval needed: order cancellation request {!Case.CaseNumber}</subject>
+    <type>text</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

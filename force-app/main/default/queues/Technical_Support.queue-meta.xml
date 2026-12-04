@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <name>Technical Support</name>
+    <queueMembers>
+        <users>
+            <user>g10xb2b.14bbfc646462@agentforce.com</user>
+        </users>
+    </queueMembers>
+    <queueRoutingConfig>Case_Support_Routing</queueRoutingConfig>
+    <queueSobject>
+        <sobjectType>Case</sobjectType>
+    </queueSobject>
+</Queue>

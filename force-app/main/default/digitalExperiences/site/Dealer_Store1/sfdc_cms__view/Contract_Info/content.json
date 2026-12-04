@@ -1,0 +1,99 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Contract Info",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"dee94c49-b8d7-478c-830a-59a5a1efb3f3\",\"columns\":[{\"UUID\":\"1ad00c99-1d0a-45f6-9f0b-bbee1cd31924\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"4\",\"seedComponents\":[]},{\"UUID\":\"e8d9f8b0-710c-49aa-8bf0-13a7208b376b\",\"columnName\":\"Column 2\",\"columnKey\":\"6891b\",\"columnWidth\":\"4\",\"seedComponents\":[]},{\"UUID\":\"0f23244f-0506-4b1a-aaf9-a2bf596b4416\",\"columnName\":\"Column 3\",\"columnKey\":\"ac534\",\"columnWidth\":\"4\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : { },
+              "definition" : "c:accountSummary",
+              "id" : "1e12a616-e0ef-42cb-8b5b-58a39c01b408",
+              "type" : "component"
+            }, {
+              "attributes" : { },
+              "definition" : "c:contractUsage",
+              "id" : "93cf16a5-ad9e-4819-a634-ee833379e51c",
+              "type" : "component"
+            } ],
+            "id" : "1ad00c99-1d0a-45f6-9f0b-bbee1cd31924",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          }, {
+            "children" : [ {
+              "attributes" : { },
+              "definition" : "c:contractAccess",
+              "id" : "68b2a3f0-bad2-4d7a-b553-e4e3799569f8",
+              "type" : "component"
+            } ],
+            "id" : "e8d9f8b0-710c-49aa-8bf0-13a7208b376b",
+            "name" : "6891b",
+            "title" : "Column 2",
+            "type" : "region"
+          }, {
+            "children" : [ {
+              "attributes" : { },
+              "definition" : "c:contractStatusCard",
+              "id" : "b83a1bd8-e15a-4e68-96b3-968ef034a523",
+              "type" : "component"
+            }, {
+              "attributes" : { },
+              "definition" : "c:recentOrders",
+              "id" : "3fee5eb4-5b6c-472d-afd6-7db514c05c84",
+              "type" : "component"
+            } ],
+            "id" : "0f23244f-0506-4b1a-aaf9-a2bf596b4416",
+            "name" : "ac534",
+            "title" : "Column 3",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "dee94c49-b8d7-478c-830a-59a5a1efb3f3",
+          "type" : "component"
+        } ],
+        "id" : "d917ef00-03fe-4fcf-a15b-43e198cc8d0e",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "pageTitle" : "Contract Info",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "24420aeb-2084-42cc-bf17-a19f36bc0c5f",
+          "type" : "component"
+        } ],
+        "id" : "d2c8809c-aa9f-4a53-b69d-2a5cd9a16655",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "3c4b0f2f-9815-4495-944f-5a7d3f8ed6ae",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-contract-info"
+  },
+  "urlName" : "contract-info"
+}

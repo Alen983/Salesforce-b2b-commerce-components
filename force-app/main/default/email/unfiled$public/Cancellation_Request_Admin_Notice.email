@@ -1,0 +1,12 @@
+A buyer has submitted an order cancellation request that needs your approval.
+
+Case: {!Case.CaseNumber}
+Order number: {!Case.Order_Number__c}
+Reason: {!Case.Cancellation_Reason__c}
+
+Details:
+{!Case.Description}
+
+To decide: open the case, set Cancellation Decision to Approved or Rejected (a rejection needs a Rejection Reason), then save. The case closes automatically.
+
+Open the case: {!Case.Link}

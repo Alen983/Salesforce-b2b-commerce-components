@@ -10,13 +10,44 @@
           "height" : "400",
           "singleButtonAlignment" : "center"
         },
-        "id" : "244b2df4-6e34-409b-a607-27276addeab4"
+        "id" : "a897c37e-f976-4c51-bda2-be4be43a7412"
       }, {
         "attributes" : {
-          "textAlign" : "center",
-          "textDisplayInfo" : "{\"textStyle\": \"heading-large\"}"
+          "dxpStyle" : {
+            "padding" : {
+              "bottom" : "",
+              "left" : "0rem",
+              "right" : "0rem",
+              "top" : ""
+            }
+          }
         },
-        "id" : "b60b8ceb-843a-4639-92ae-7dd287c341a3"
+        "id" : "45350f9b-7fb8-408c-b42b-a74dbf390b03"
+      }, {
+        "attributes" : {
+          "dxpStyle" : {
+            "padding" : {
+              "bottom" : "",
+              "left" : "1rem",
+              "right" : "1rem",
+              "top" : ""
+            }
+          }
+        },
+        "id" : "df52fe23-29f9-443a-a3ef-cf5fb6ce4fcf"
+      }, {
+        "attributes" : {
+          "contentWidth" : "70"
+        },
+        "id" : "575dd480-d64b-4721-a967-5e5c966170dc"
+      }, {
+        "id" : "6a860712-5573-4e87-93a4-ca5c24207a7d",
+        "attributes" : {
+          "singleButtonAlignment" : "center",
+          "contentWidth" : "100",
+          "contentPosition" : "center center",
+          "height" : "400"
+        }
       } ]
     }
   },

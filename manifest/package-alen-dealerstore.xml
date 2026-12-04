@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Dealer Store B2B — Alen Varghese feature package
+  Deploy: sf project deploy start --manifest manifest/package-alen-dealerstore.xml --target-org YOUR_SANDBOX --test-level NoTestRun
+
+  Manual sandbox setup (not in metadata):
+  - Web-to-Case: Default Response Template = Support: Case Created (Web Inquiries)
+  - Assign permission set Dealer_Store_Order_Cancellation to buyer users
+  - Publish Dealer Store site after deploy
+  - B2B Commerce promotions / tier discount rules
+-->
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <types>
+        <members>Case.Cancellation_Reason__c</members>
+        <members>Case.Order_Number__c</members>
+        <members>Case.Order_Summary__c</members>
+        <name>CustomField</name>
+    </types>
+
+    <types>
+        <members>OrderCancellationController</members>
+        <members>OrderCancellationControllerTest</members>
+        <members>ProcurementBenefitsController</members>
+        <name>ApexClass</name>
+    </types>
+
+    <types>
+        <members>dealerCardEnhancer</members>
+        <members>dealerProductCard</members>
+        <members>orderCancellationRequest</members>
+        <members>procurementBenefits</members>
+        <name>LightningComponentBundle</name>
+    </types>
+
+    <types>
+        <members>Dealer_Store_Order_Cancellation</members>
+        <name>PermissionSet</name>
+    </types>
+
+    <types>
+        <members>DealerCardEnhance</members>
+        <name>StaticResource</name>
+    </types>
+
+    <types>
+        <members>Dealer_Store1</members>
+        <name>DigitalExperienceBundle</name>
+    </types>
+
+    <types>
+        <members>cbDealer_Store</members>
+        <name>NetworkBranding</name>
+    </types>
+
+    <types>
+        <members>Case_Assignment_Router</members>
+        <name>Flow</name>
+    </types>
+
+    <version>66.0</version>
+</Package>

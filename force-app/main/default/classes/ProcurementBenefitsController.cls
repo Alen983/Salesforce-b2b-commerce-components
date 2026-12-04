@@ -4,6 +4,11 @@ public without sharing class ProcurementBenefitsController {
     private static final Decimal PREMIUM_THRESHOLD = 5000;
     private static final Decimal ELITE_THRESHOLD = 10000;
 
+    // Test seam: always null in production. Tests pass in pretend orders because
+    // OrderSummary totals are calculated fields that cannot be set on a test record.
+    @TestVisible
+    private static List<OrderSummary> ordersOverride;
+
     @AuraEnabled
     public static ProcurementBenefitsWrapper getProcurementBenefits() {
         ProcurementBenefitsWrapper response = new ProcurementBenefitsWrapper();
@@ -17,12 +22,15 @@ public without sharing class ProcurementBenefitsController {
 
         Id accountId = currentUser.Contact.AccountId;
 
-        List<OrderSummary> orders = [
-            SELECT GrandTotalAmount,
-                   TotalAdjDistAmount
-            FROM OrderSummary
-            WHERE AccountId = :accountId
-        ];
+        List<OrderSummary> orders = ordersOverride;
+        if (orders == null) {
+            orders = [
+                SELECT GrandTotalAmount,
+                       TotalAdjDistAmount
+                FROM OrderSummary
+                WHERE AccountId = :accountId
+            ];
+        }
 
         Decimal totalSpend = 0;
         Decimal highest = 0;

@@ -115,6 +115,21 @@
     margin-top: 3px;
 }
 
+.policy-link-row {
+    margin: 0;
+    font-size: 0.875rem;
+}
+
+.policy-link {
+    color: #0b5cab;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.policy-link:hover {
+    color: #084a8c;
+}
+
 .error-text {
     margin: 0;
     color: #c62828;

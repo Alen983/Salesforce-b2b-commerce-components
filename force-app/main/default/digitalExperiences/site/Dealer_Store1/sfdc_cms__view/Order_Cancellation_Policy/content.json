@@ -1,0 +1,114 @@
+{
+  "type" : "sfdc_cms__view",
+  "title" : "Order Cancellation Policy",
+  "contentBody" : {
+    "component" : {
+      "children" : [ {
+        "children" : [ {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"fceb8f6f-e894-41d0-b47e-4e8c0897274c\",\"columns\":[{\"UUID\":\"0a5f5ceb-ef74-43da-9abb-194be6902e76\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "backgroundColor" : "",
+                "dxpStyle" : { },
+                "isLinkable" : false,
+                "linkAssistiveText" : "",
+                "paddingHorizontal" : "none",
+                "paddingVertical" : "none",
+                "text" : "Order Cancellation Policy",
+                "textAlign" : "center",
+                "textDecoration" : "{\"bold\":true}",
+                "textDisplayInfo" : "{\"textStyle\":\"heading-large\",\"headingTag\":\"h1\",\"enableOverride\":false}"
+              },
+              "definition" : "dxp_base:textBlock",
+              "id" : "9325589d-acb8-4638-89c5-3f116e27fe74",
+              "type" : "component"
+            } ],
+            "id" : "0a5f5ceb-ef74-43da-9abb-194be6902e76",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "fceb8f6f-e894-41d0-b47e-4e8c0897274c",
+          "type" : "component"
+        }, {
+          "attributes" : {
+            "backgroundImageConfig" : "",
+            "backgroundImageOverlay" : "rgba(0,0,0,0)",
+            "componentSpacerSize" : "",
+            "dxpStyle" : { },
+            "layoutDirectionDesktop" : "row",
+            "layoutDirectionMobile" : "column",
+            "layoutDirectionTablet" : "column",
+            "maxContentWidth" : "",
+            "sectionColumnGutterWidth" : "",
+            "sectionConfig" : "{\"UUID\":\"1a992c33-d4da-4c07-a201-f0ced325513e\",\"columns\":[{\"UUID\":\"c79c6257-9abe-45c6-ad75-37d67143e2d2\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":[]}]}",
+            "sectionMinHeight" : "",
+            "sectionVerticalAlign" : "flex-start"
+          },
+          "children" : [ {
+            "children" : [ {
+              "attributes" : {
+                "dxpStyle" : { },
+                "imageInfos" : "",
+                "richTextValue" : "<div style=\"font-family:Poppins,Arial,sans-serif;max-width:1080px;margin:0 auto;padding:8px 24px 48px;color:#1a1a1a;line-height:1.5;\"><p style=\"text-align:center;font-size:1.0625rem;color:#555;max-width:680px;margin:0 auto 40px;line-height:1.65;\">This policy explains how you can ask Dealer Store to cancel an order, and what happens after you ask. Submitting a request does <strong>not</strong> cancel the order by itself &mdash; every request is reviewed first.</p><div style=\"margin-bottom:48px;\"><h2 style=\"font-size:1.25rem;font-weight:700;margin:0 0 20px;text-align:center;color:#1a1a1a;\">When you can request a cancellation</h2><ul style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px 24px;list-style:none;margin:0;padding:0;\"><li style=\"display:flex;align-items:flex-start;gap:10px;font-size:0.9375rem;color:#333;padding:12px 16px;background:#f8f8f8;border-radius:10px;margin:0;list-style:none;\"><span style=\"flex-shrink:0;width:22px;height:22px;background:#e8f5e9;color:#2e7d32;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;\">&#10003;</span><span>Only while the order is still being processed (status <strong>Created</strong>).</span></li><li style=\"display:flex;align-items:flex-start;gap:10px;font-size:0.9375rem;color:#333;padding:12px 16px;background:#f8f8f8;border-radius:10px;margin:0;list-style:none;\"><span style=\"flex-shrink:0;width:22px;height:22px;background:#e8f5e9;color:#2e7d32;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;\">&#10003;</span><span>Once fulfillment has begun, the order can no longer be cancelled online.</span></li><li style=\"display:flex;align-items:flex-start;gap:10px;font-size:0.9375rem;color:#333;padding:12px 16px;background:#f8f8f8;border-radius:10px;margin:0;list-style:none;\"><span style=\"flex-shrink:0;width:22px;height:22px;background:#e8f5e9;color:#2e7d32;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;\">&#10003;</span><span>You can only request cancellation for orders placed by your own account.</span></li><li style=\"display:flex;align-items:flex-start;gap:10px;font-size:0.9375rem;color:#333;padding:12px 16px;background:#f8f8f8;border-radius:10px;margin:0;list-style:none;\"><span style=\"flex-shrink:0;width:22px;height:22px;background:#e8f5e9;color:#2e7d32;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:0.75rem;font-weight:700;\">&#10003;</span><span>Only one open request is allowed per order at a time.</span></li></ul></div><div style=\"margin-bottom:48px;\"><h2 style=\"font-size:1.25rem;font-weight:700;margin:0 0 20px;text-align:center;color:#1a1a1a;\">How it works</h2><ol style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;list-style:none;margin:0;padding:0;\"><li style=\"display:flex;align-items:flex-start;gap:12px;padding:16px;background:#fafafa;border-radius:12px;border:1px solid #eee;font-size:0.875rem;color:#333;min-height:72px;margin:0;list-style:none;\"><span style=\"flex-shrink:0;width:28px;height:28px;background:#1a1a1a;color:#fff;border-radius:50%;font-size:0.8125rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">1</span><span style=\"padding-top:4px;\">Open the order in your account and choose the cancellation request option.</span></li><li style=\"display:flex;align-items:flex-start;gap:12px;padding:16px;background:#fafafa;border-radius:12px;border:1px solid #eee;font-size:0.875rem;color:#333;min-height:72px;margin:0;list-style:none;\"><span style=\"flex-shrink:0;width:28px;height:28px;background:#1a1a1a;color:#fff;border-radius:50%;font-size:0.8125rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">2</span><span style=\"padding-top:4px;\">Pick a reason, add optional comments and confirm that you understand this policy.</span></li><li style=\"display:flex;align-items:flex-start;gap:12px;padding:16px;background:#fafafa;border-radius:12px;border:1px solid #eee;font-size:0.875rem;color:#333;min-height:72px;margin:0;list-style:none;\"><span style=\"flex-shrink:0;width:28px;height:28px;background:#1a1a1a;color:#fff;border-radius:50%;font-size:0.8125rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">3</span><span style=\"padding-top:4px;\">You receive a reference number as soon as the request is submitted. Keep it for any follow-up.</span></li><li style=\"display:flex;align-items:flex-start;gap:12px;padding:16px;background:#fafafa;border-radius:12px;border:1px solid #eee;font-size:0.875rem;color:#333;min-height:72px;margin:0;list-style:none;\"><span style=\"flex-shrink:0;width:28px;height:28px;background:#1a1a1a;color:#fff;border-radius:50%;font-size:0.8125rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">4</span><span style=\"padding-top:4px;\">Our admin team is notified and reviews your request.</span></li><li style=\"display:flex;align-items:flex-start;gap:12px;padding:16px;background:#fafafa;border-radius:12px;border:1px solid #eee;font-size:0.875rem;color:#333;min-height:72px;margin:0;list-style:none;\"><span style=\"flex-shrink:0;width:28px;height:28px;background:#1a1a1a;color:#fff;border-radius:50%;font-size:0.8125rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;\">5</span><span style=\"padding-top:4px;\">The request is either <strong>approved</strong> or <strong>rejected</strong>. A rejection always has a reason recorded against it.</span></li></ol></div><div style=\"margin-bottom:48px;\"><h2 style=\"font-size:1.25rem;font-weight:700;margin:0 0 20px;text-align:center;color:#1a1a1a;\">Cancellation reasons</h2><div style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:12px;\"><span style=\"display:inline-block;padding:10px 20px;background:#1a1a1a;color:#fff;border-radius:999px;font-size:0.875rem;font-weight:500;\">Wrong quantity</span><span style=\"display:inline-block;padding:10px 20px;background:#1a1a1a;color:#fff;border-radius:999px;font-size:0.875rem;font-weight:500;\">Duplicate order</span><span style=\"display:inline-block;padding:10px 20px;background:#1a1a1a;color:#fff;border-radius:999px;font-size:0.875rem;font-weight:500;\">Customer cancelled</span><span style=\"display:inline-block;padding:10px 20px;background:#1a1a1a;color:#fff;border-radius:999px;font-size:0.875rem;font-weight:500;\">Pricing issue</span><span style=\"display:inline-block;padding:10px 20px;background:#1a1a1a;color:#fff;border-radius:999px;font-size:0.875rem;font-weight:500;\">Other</span></div></div><p style=\"text-align:center;font-size:0.9375rem;color:#555;max-width:640px;margin:0 auto;\">Questions about a request? Contact Dealer Store support and quote your reference number.</p></div>"
+              },
+              "definition" : "community_builder:htmlEditor",
+              "id" : "7de5b6f4-be79-4d6a-bfda-589f2b50d1fd",
+              "type" : "component"
+            } ],
+            "id" : "c79c6257-9abe-45c6-ad75-37d67143e2d2",
+            "name" : "col1",
+            "title" : "Column 1",
+            "type" : "region"
+          } ],
+          "definition" : "community_layout:section",
+          "id" : "1a992c33-d4da-4c07-a201-f0ced325513e",
+          "type" : "component"
+        } ],
+        "id" : "9aa0d3b3-b3ed-4e73-b33b-f34f0c5f7eb9",
+        "name" : "content",
+        "title" : "Content",
+        "type" : "region"
+      }, {
+        "children" : [ {
+          "attributes" : {
+            "customHeadTags" : "",
+            "description" : "",
+            "dxpStyle" : { },
+            "pageTitle" : "Order Cancellation Policy",
+            "recordId" : "{!recordId}"
+          },
+          "definition" : "community_builder:seoAssistant",
+          "id" : "38e82aa4-084e-4493-bb6c-2f36a4c909d5",
+          "type" : "component"
+        } ],
+        "id" : "8183915e-d0a0-4b66-83de-6509dc7a018f",
+        "name" : "sfdcHiddenRegion",
+        "title" : "sfdcHiddenRegion",
+        "type" : "region"
+      } ],
+      "definition" : "community_layout:sldsFlexibleLayout",
+      "id" : "6b4f6c64-0550-4d6d-9839-878827f1d29f",
+      "type" : "component"
+    },
+    "dataProviders" : [ ],
+    "themeLayoutType" : "Inner",
+    "viewType" : "custom-order-cancellation-policy"
+  },
+  "urlName" : "order-cancellation-policy"
+}

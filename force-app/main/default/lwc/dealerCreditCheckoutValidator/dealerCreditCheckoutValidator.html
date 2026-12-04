@@ -1,0 +1,26 @@
+<template>
+    <div class="credit-check-container slds-box slds-theme_default">
+        <p>
+            <strong>Credit Checkout Summary</strong>
+        </p>
+
+        <p>
+            Cart Total: <strong>{formattedCartTotal}</strong>
+        </p>
+
+        <p>
+            Available Credit: <strong>{formattedAvailableCredit}</strong>
+        </p>
+
+        <template if:true={isCreditExceeded}>
+            <div class="slds-box slds-theme_info slds-m-top_medium" role="alert">
+                <p style="font-size: 1rem; font-weight: bold; color: #0176d3;">
+                    📋 Purchase Order Credit Review
+                </p>
+                <p class="slds-m-top_x-small">
+                    Your cart total exceeds your current available credit line. You can complete your order, and our Finance Team will review it promptly for approval.
+                </p>
+            </div>
+        </template>
+    </div>
+</template>

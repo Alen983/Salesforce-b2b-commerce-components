@@ -1,0 +1,12 @@
+{
+  "type" : "sfdc_cms__route",
+  "title" : "My Payment Methods",
+  "contentBody" : {
+    "activeViewId" : "my_payment_methods",
+    "configurationTags" : [ ],
+    "pageAccess" : "UseParent",
+    "routeType" : "my-payment-methods",
+    "urlPrefix" : "mypaymentmethods"
+  },
+  "urlName" : "my-payment-methods"
+}

@@ -9,12 +9,13 @@
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
             "componentSpacerSize" : "",
+            "dxpStyle" : { },
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"d7e406b5-8cf6-4a64-9c75-e9d126a1998f\",\"columns\":[{\"UUID\":\"048c23e3-9702-4a2e-9099-ebbce8645f64\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"171f2b5c-3cd6-415b-a81b-057492da527d\",\"columns\":[{\"UUID\":\"943e8d8e-ad07-4bdd-9088-7f3d5fa4f6e4\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -22,33 +23,35 @@
             "children" : [ {
               "attributes" : {
                 "alignment" : "left",
+                "dxpStyle" : { },
                 "imageInfo" : "",
                 "imageInfoMobile" : "",
                 "logoWidth" : 250
               },
               "definition" : "dxp_content_layout:siteLogo",
-              "id" : "6825606f-8320-4746-af21-97f0bd80a0c0",
+              "id" : "2f640d7a-f072-4503-89d4-0561ecbfba57",
               "type" : "component"
             }, {
               "attributes" : {
                 "checkEmailMessage" : "Check the email account associated with your username for the link to reset your password. If you didn't get an email, check your Spam folder. Or contact your administrator.",
+                "dxpStyle" : { },
                 "returnButtonLabel" : "Back to login",
                 "titleLabel" : "Now check your email"
               },
               "definition" : "community_login:checkEmail",
-              "id" : "f567e54d-6102-4fb9-bd2c-5a01255cb72d",
+              "id" : "951aa227-0393-4fa3-ba83-05eb8b9b3a55",
               "type" : "component"
             } ],
-            "id" : "048c23e3-9702-4a2e-9099-ebbce8645f64",
+            "id" : "943e8d8e-ad07-4bdd-9088-7f3d5fa4f6e4",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "d7e406b5-8cf6-4a64-9c75-e9d126a1998f",
+          "id" : "171f2b5c-3cd6-415b-a81b-057492da527d",
           "type" : "component"
         } ],
-        "id" : "4b34deff-da90-4279-b000-d944cf8b7974",
+        "id" : "7181803e-2dfa-4d6c-9d3c-47f083739a16",
         "name" : "content",
         "title" : "Content",
         "type" : "region"
@@ -57,20 +60,21 @@
           "attributes" : {
             "customHeadTags" : "",
             "description" : "",
+            "dxpStyle" : { },
             "pageTitle" : "Check Password",
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
-          "id" : "8a902dbd-8046-4446-811e-f56cf1882668",
+          "id" : "36965d5e-158d-4d7e-9ac9-1c69bfe629a7",
           "type" : "component"
         } ],
-        "id" : "248750a3-eaba-4fce-8baf-983c597d2c95",
+        "id" : "37e0a30c-cc58-4db7-9abe-50f2d9b73bf0",
         "name" : "sfdcHiddenRegion",
         "title" : "sfdcHiddenRegion",
         "type" : "region"
       } ],
       "definition" : "community_layout:sldsFlexibleLayout",
-      "id" : "2f70b8d0-ed21-4937-a63c-f69d59a142d3",
+      "id" : "25b72da9-10d0-4db0-8065-fd1b636ee3a6",
       "type" : "component"
     },
     "dataProviders" : [ ],

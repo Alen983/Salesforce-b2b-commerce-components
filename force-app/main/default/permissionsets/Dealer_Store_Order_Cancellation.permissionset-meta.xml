@@ -4,6 +4,10 @@
         <apexClass>OrderCancellationController</apexClass>
         <enabled>true</enabled>
     </classAccesses>
+    <classAccesses>
+        <apexClass>ProcurementBenefitsController</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
     <description>Allows B2B buyers to submit order cancellation requests from the storefront.</description>
     <fieldPermissions>
         <editable>true</editable>
@@ -42,11 +46,6 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
-        <field>Case.Status</field>
-        <readable>true</readable>
-    </fieldPermissions>
-    <fieldPermissions>
-        <editable>true</editable>
         <field>Case.Subject</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -64,6 +63,7 @@
         <allowRead>true</allowRead>
         <modifyAllRecords>false</modifyAllRecords>
         <object>Case</object>
+        <viewAllFields>false</viewAllFields>
         <viewAllRecords>false</viewAllRecords>
     </objectPermissions>
 </PermissionSet>

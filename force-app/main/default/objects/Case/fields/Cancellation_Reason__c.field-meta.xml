@@ -2,7 +2,6 @@
 <CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
     <fullName>Cancellation_Reason__c</fullName>
     <description>Buyer-selected reason for the cancellation request.</description>
-    <externalId>false</externalId>
     <label>Cancellation Reason</label>
     <required>false</required>
     <trackFeedHistory>false</trackFeedHistory>

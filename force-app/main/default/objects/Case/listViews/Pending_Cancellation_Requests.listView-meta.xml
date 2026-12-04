@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Pending_Cancellation_Requests</fullName>
+    <columns>CASES.CASE_NUMBER</columns>
+    <columns>Order_Number__c</columns>
+    <columns>Cancellation_Reason__c</columns>
+    <columns>ACCOUNT.NAME</columns>
+    <columns>CASES.STATUS</columns>
+    <columns>Cancellation_Decision__c</columns>
+    <columns>CASES.CREATED_DATE</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>Order_Summary__c</field>
+        <operation>notEqual</operation>
+    </filters>
+    <filters>
+        <field>CASES.CLOSED</field>
+        <operation>equals</operation>
+        <value>0</value>
+    </filters>
+    <label>Pending Cancellation Requests</label>
+</ListView>

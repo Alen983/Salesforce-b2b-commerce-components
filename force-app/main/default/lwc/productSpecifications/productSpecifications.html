@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Product Specifications">
+        <template if:true={specifications}>
+            <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                <thead>
+                    <tr>
+                        <th>Specification</th>
+                        <th>Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <template for:each={specifications} for:item="spec">
+                        <tr key={spec.specificationName}>
+                            <td>{spec.specificationName}</td>
+                            <td>{spec.specificationValue}</td>
+                        </tr>
+                    </template>
+                </tbody>
+            </table>
+        </template>
+
+        <template if:false={specifications}>
+            <p class="slds-p-around_medium">
+                No specifications found.
+            </p>
+        </template>
+    </lightning-card>
+</template>

@@ -5,18 +5,18 @@
     "component" : {
       "attributes" : { },
       "children" : [ {
-        "id" : "5d4613af-ee75-4045-983a-91905bc0e3fc",
+        "id" : "bfab4a77-f8c1-44de-b270-65052bbd266d",
         "name" : "header",
         "title" : "Theme Header",
         "type" : "region"
       }, {
-        "id" : "3e56be80-7000-4568-9dcd-4d6f459b7c9f",
+        "id" : "45a09477-caf5-46d4-b4af-68f514f770d0",
         "name" : "footer",
         "title" : "Theme Footer",
         "type" : "region"
       } ],
       "definition" : "community_layout:simpleThemeLayout",
-      "id" : "d4389f76-203d-4952-a617-e7214604b2a1",
+      "id" : "dbce4d1d-2603-42d6-bd8b-45801fedbdce",
       "type" : "component"
     }
   },

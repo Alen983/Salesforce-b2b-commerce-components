@@ -1,0 +1,42 @@
+Custom Objects,Type,API Name,Label,Data Type
+Case,Fields,Order_Summary__c,Order Summary,Lookup (Order Summary)
+Case,Fields,Order_Number__c,Order Number,Text(80)
+Case,Fields,Cancellation_Reason__c,Cancellation Reason,Picklist
+,,,,
+Apex Classes,Type,API Name,Label,Data Type
+N/A,Apex Class,OrderCancellationController,Order Cancellation Controller,Apex Class
+N/A,Apex Class,OrderCancellationControllerTest,Order Cancellation Controller Test,Apex Test Class
+N/A,Apex Class,ProcurementBenefitsController,Procurement Benefits Controller,Apex Class
+,,,,
+Lightning Web Components,Type,API Name,Label,Data Type
+N/A,Lightning Web Component,dealerProductCard,Dealer Product Card,LWC
+N/A,Lightning Web Component,orderCancellationRequest,Order Cancellation Request,LWC
+N/A,Lightning Web Component,procurementBenefits,Procurement Benefits,LWC
+N/A,Lightning Web Component,dealerCardEnhancer,Dealer Card Enhancer,LWC
+,,,,
+Permission Sets,Type,API Name,Label,Data Type
+N/A,Permission Set,Dealer_Store_Order_Cancellation,Dealer Store Order Cancellation,Permission Set
+,,,,
+Static Resources,Type,API Name,Label,Data Type
+N/A,Static Resource,DealerCardEnhance,Dealer Card Enhance,Static Resource (JavaScript)
+,,,,
+Experience Cloud Site,Type,API Name,Label,Data Type
+N/A,Digital Experience Site,Dealer_Store1,Dealer Store,B2B Commerce LWR Site
+,,,,
+Experience Cloud Pages (Custom Views),Type,API Name,Label,Data Type
+Dealer_Store1,Custom View,Bulk_Procurement_Program,Bulk Procurement Program,Experience Cloud Page
+Dealer_Store1,Custom View,My_Procurement_Benefits,My Procurement Benefits,Experience Cloud Page
+Dealer_Store1,Custom View,detail_0ZG,Category Detail (Custom Product Card),Experience Cloud Page
+Dealer_Store1,Custom View,detail_1Os,Order Summary Detail (Cancellation LWC),Experience Cloud Page
+,,,,
+Experience Cloud Routes (Custom),Type,API Name,Label,Data Type
+Dealer_Store1,Custom Route,Bulk_Procurement_Program__c,bulk-procurement-program,URL: /bulk-procurement-program
+Dealer_Store1,Custom Route,My_Procurement_Benefits__c,my-procurement-benefits,URL: /my-procurement-benefits
+,,,,
+Flows,Type,API Name,Label,Data Type
+N/A,Flow,Case_Assignment_Router,Case Assignment Router,Record-Triggered Flow
+,,,,
+Org Configuration (Manual / Pre-existing),Type,API Name,Label,Data Type
+N/A,Web-to-Case Setting,Default Response Template,Support: Case Created (Web Inquiries),Email Template (Auto-Response — configure in Setup)
+N/A,Email Template,SupportCaseCreatedWebInquiries,Support: Case Created (Web Inquiries),Classic Email Template (org seed — not in repo)
+N/A,B2B Commerce,Promotions / Price Rules,Tiered bulk discounts,Commerce Setup (not in repo)

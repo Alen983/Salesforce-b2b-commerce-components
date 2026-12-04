@@ -84,6 +84,15 @@
                             not be possible after fulfillment begins.
                         </span>
                     </label>
+                    <p class="policy-link-row">
+                        <a
+                            class="policy-link"
+                            href={policyUrl}
+                            target="_blank"
+                            rel="noopener"
+                            >Read the cancellation policy</a
+                        >
+                    </p>
 
                     <template lwc:if={submitError}>
                         <p class="error-text" role="alert">{submitError}</p>

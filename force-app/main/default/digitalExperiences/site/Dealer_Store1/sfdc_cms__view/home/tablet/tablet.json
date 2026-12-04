@@ -7,12 +7,12 @@
         "attributes" : {
           "contentWidth" : "60"
         },
-        "id" : "244b2df4-6e34-409b-a607-27276addeab4"
+        "id" : "a897c37e-f976-4c51-bda2-be4be43a7412"
       }, {
+        "id" : "6a860712-5573-4e87-93a4-ca5c24207a7d",
         "attributes" : {
-          "textDisplayInfo" : "{\"textStyle\": \"heading-large\"}"
-        },
-        "id" : "b60b8ceb-843a-4639-92ae-7dd287c341a3"
+          "contentWidth" : "60"
+        }
       } ]
     }
   },

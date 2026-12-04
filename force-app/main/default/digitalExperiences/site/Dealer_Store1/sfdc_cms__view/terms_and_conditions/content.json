@@ -9,12 +9,13 @@
             "backgroundImageConfig" : "",
             "backgroundImageOverlay" : "rgba(0,0,0,0)",
             "componentSpacerSize" : "",
+            "dxpStyle" : { },
             "layoutDirectionDesktop" : "row",
             "layoutDirectionMobile" : "column",
             "layoutDirectionTablet" : "column",
             "maxContentWidth" : "",
             "sectionColumnGutterWidth" : "",
-            "sectionConfig" : "{\"UUID\":\"e8bafa1b-5328-4767-a2ea-55581122e548\",\"columns\":[{\"UUID\":\"b8f7de05-5e94-459f-aa06-ab8bf8b1ba02\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
+            "sectionConfig" : "{\"UUID\":\"01594b36-f7d5-4388-b1d6-1c3ade75deeb\",\"columns\":[{\"UUID\":\"af8cf897-3709-4b6c-9b7f-8c62c0af4c16\",\"columnName\":\"Column 1\",\"columnKey\":\"col1\",\"columnWidth\":\"12\",\"seedComponents\":null}]}",
             "sectionMinHeight" : "",
             "sectionVerticalAlign" : "flex-start"
           },
@@ -22,6 +23,7 @@
             "children" : [ {
               "attributes" : {
                 "backgroundColor" : "",
+                "dxpStyle" : { },
                 "isLinkable" : false,
                 "linkAssistiveText" : "",
                 "paddingHorizontal" : "none",
@@ -32,7 +34,7 @@
                 "textDisplayInfo" : "{\"textStyle\":\"heading-xlarge\",\"headingTag\":\"h1\",\"enableOverride\":false}"
               },
               "definition" : "dxp_base:textBlock",
-              "id" : "e5518bf9-b2a2-455f-80c6-8ad746800b20",
+              "id" : "e196944c-6015-4798-a27e-23f587b9dc67",
               "type" : "component"
             }, {
               "attributes" : {
@@ -48,27 +50,28 @@
                 "richTextValue" : "<p>Effective Date: [Policy Effective Date]</p>"
               },
               "definition" : "community_builder:richTextEditor",
-              "id" : "f6d2b77c-89fc-4b07-8ad7-a045b2658d1c",
+              "id" : "bc483c60-31ef-4be0-a39b-a8a34a13dbeb",
               "type" : "component"
             }, {
               "attributes" : {
+                "dxpStyle" : { },
                 "imageInfos" : "",
                 "richTextValue" : "<p>Disclaimer: This is an automatically generated space intended as a starting point to help you add terms and conditions for the use of your site and services. You are responsible for the accuracy and compliance of any such terms with all applicable laws and regulations.</p>"
               },
               "definition" : "community_builder:richTextEditor",
-              "id" : "cf159f16-8434-4535-a3ec-7da1e67b2f92",
+              "id" : "d91a6cd4-cddd-47ac-87b5-3991834ce67d",
               "type" : "component"
             } ],
-            "id" : "b8f7de05-5e94-459f-aa06-ab8bf8b1ba02",
+            "id" : "af8cf897-3709-4b6c-9b7f-8c62c0af4c16",
             "name" : "col1",
             "title" : "Column 1",
             "type" : "region"
           } ],
           "definition" : "community_layout:section",
-          "id" : "e8bafa1b-5328-4767-a2ea-55581122e548",
+          "id" : "01594b36-f7d5-4388-b1d6-1c3ade75deeb",
           "type" : "component"
         } ],
-        "id" : "cbc3572d-3776-446c-baa5-a7e8dbd52aa2",
+        "id" : "47c15539-70e7-4ea5-b08a-d0661e3a9bc9",
         "name" : "content",
         "title" : "Content",
         "type" : "region"
@@ -77,20 +80,21 @@
           "attributes" : {
             "customHeadTags" : "",
             "description" : "",
+            "dxpStyle" : { },
             "pageTitle" : "Terms And Conditions",
             "recordId" : "{!recordId}"
           },
           "definition" : "community_builder:seoAssistant",
-          "id" : "7e907102-740b-4a69-a2e2-9220dc625c10",
+          "id" : "399e3c8c-0cd6-45d2-9247-f596c3df80d3",
           "type" : "component"
         } ],
-        "id" : "00b03143-b412-44c0-beab-c8d45d9e8a5e",
+        "id" : "91dd1d16-c067-4109-9f12-8dcb8d88a2c9",
         "name" : "sfdcHiddenRegion",
         "title" : "sfdcHiddenRegion",
         "type" : "region"
       } ],
       "definition" : "community_layout:sldsFlexibleLayout",
-      "id" : "aef16c92-8be8-4e35-81e9-a793cc00bd61",
+      "id" : "5e854aef-8424-44bb-9a52-8cc524522d97",
       "type" : "component"
     },
     "dataProviders" : [ ],

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Cancellation_Decision_Before_Close</fullName>
+    <active>true</active>
+    <description>A cancellation request (a case linked to an order) cannot be closed without choosing Approved or Rejected. Other cases are not affected.</description>
+    <errorConditionFormula>AND(
+    NOT(ISBLANK(Order_Summary__c)),
+    ISPICKVAL(Status, &quot;Closed&quot;),
+    ISPICKVAL(Cancellation_Decision__c, &quot;&quot;)
+)</errorConditionFormula>
+    <errorDisplayField>Cancellation_Decision__c</errorDisplayField>
+    <errorMessage>Choose Approved or Rejected before closing a cancellation request.</errorMessage>
+</ValidationRule>

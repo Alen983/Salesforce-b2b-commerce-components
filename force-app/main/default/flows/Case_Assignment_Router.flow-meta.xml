@@ -90,7 +90,7 @@
         <inputParameters>
             <name>queueId</name>
             <value>
-                <elementReference>QueueID</elementReference>
+                <elementReference>QueueRecord.Id</elementReference>
             </value>
         </inputParameters>
         <inputParameters>
@@ -122,14 +122,14 @@
             </value>
         </assignmentItems>
         <assignmentItems>
-            <assignToReference>QueueID</assignToReference>
+            <assignToReference>QueueDevName</assignToReference>
             <operator>Assign</operator>
             <value>
-                <stringValue>00Gg5000004MkEn</stringValue>
+                <stringValue>Billing</stringValue>
             </value>
         </assignmentItems>
         <connector>
-            <targetReference>SLA_Based_on_Priority</targetReference>
+            <targetReference>Set_SLA_Deadline</targetReference>
         </connector>
     </assignments>
     <assignments>
@@ -151,8 +151,15 @@
                 <stringValue>Routed to General Cases Queue for standard support.</stringValue>
             </value>
         </assignmentItems>
+        <assignmentItems>
+            <assignToReference>QueueDevName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>General_Cases</stringValue>
+            </value>
+        </assignmentItems>
         <connector>
-            <targetReference>SLA_Based_on_Priority</targetReference>
+            <targetReference>Set_SLA_Deadline</targetReference>
         </connector>
     </assignments>
     <assignments>
@@ -174,8 +181,15 @@
                 <stringValue>Routed to Premium Support Queue due to high priority case.</stringValue>
             </value>
         </assignmentItems>
+        <assignmentItems>
+            <assignToReference>QueueDevName</assignToReference>
+            <operator>Assign</operator>
+            <value>
+                <stringValue>Premium_Support</stringValue>
+            </value>
+        </assignmentItems>
         <connector>
-            <targetReference>SLA_Based_on_Priority</targetReference>
+            <targetReference>Set_SLA_Deadline</targetReference>
         </connector>
     </assignments>
     <assignments>
@@ -214,26 +228,10 @@
             </value>
         </assignmentItems>
         <assignmentItems>
-            <assignToReference>QueueID</assignToReference>
+            <assignToReference>QueueDevName</assignToReference>
             <operator>Assign</operator>
             <value>
-                <stringValue>00Gg5000004Mdja</stringValue>
-            </value>
-        </assignmentItems>
-        <connector>
-            <targetReference>SLA_Based_on_Priority</targetReference>
-        </connector>
-    </assignments>
-    <assignments>
-        <name>SLA_Based_on_Priority</name>
-        <label>SLA Based on Priority</label>
-        <locationX>0</locationX>
-        <locationY>0</locationY>
-        <assignmentItems>
-            <assignToReference>$Record.Priority</assignToReference>
-            <operator>Assign</operator>
-            <value>
-                <elementReference>Formula_SLA_Hours</elementReference>
+                <stringValue>Technical_Support</stringValue>
             </value>
         </assignmentItems>
         <connector>
@@ -358,6 +356,28 @@
             <label>Premium</label>
         </rules>
     </decisions>
+    <decisions>
+        <name>Queue_Found</name>
+        <label>Queue Found?</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <defaultConnectorLabel>No Queue</defaultConnectorLabel>
+        <rules>
+            <name>Queue_Exists</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>QueueRecord.Id</leftValueReference>
+                <operator>IsNull</operator>
+                <rightValue>
+                    <booleanValue>false</booleanValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Route_to_Queue</targetReference>
+            </connector>
+            <label>Queue Exists</label>
+        </rules>
+    </decisions>
     <environments>Default</environments>
     <formulas>
         <name>Formula_Calculated_SLA_Deadline</name>
@@ -402,13 +422,42 @@
         </value>
     </processMetadataValues>
     <processType>AutoLaunchedFlow</processType>
+    <recordLookups>
+        <name>Get_Queue</name>
+        <label>Get Queue</label>
+        <locationX>0</locationX>
+        <locationY>0</locationY>
+        <assignNullValuesIfNoRecordsFound>false</assignNullValuesIfNoRecordsFound>
+        <connector>
+            <targetReference>Queue_Found</targetReference>
+        </connector>
+        <filterLogic>and</filterLogic>
+        <filters>
+            <field>DeveloperName</field>
+            <operator>EqualTo</operator>
+            <value>
+                <elementReference>QueueDevName</elementReference>
+            </value>
+        </filters>
+        <filters>
+            <field>Type</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Queue</stringValue>
+            </value>
+        </filters>
+        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <object>Group</object>
+        <outputReference>QueueRecord</outputReference>
+        <queriedFields>Id</queriedFields>
+    </recordLookups>
     <recordUpdates>
         <name>Update_Records</name>
         <label>Update Records</label>
         <locationX>0</locationX>
         <locationY>0</locationY>
         <connector>
-            <targetReference>Route_to_Queue</targetReference>
+            <targetReference>Get_Queue</targetReference>
         </connector>
         <inputReference>$Record</inputReference>
     </recordUpdates>
@@ -419,15 +468,23 @@
             <targetReference>Determine_Required_Skills</targetReference>
         </connector>
         <object>Case</object>
-        <recordTriggerType>CreateAndUpdate</recordTriggerType>
+        <recordTriggerType>Create</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
     </start>
     <status>Draft</status>
     <variables>
-        <name>QueueID</name>
+        <name>QueueDevName</name>
         <dataType>String</dataType>
         <isCollection>false</isCollection>
         <isInput>false</isInput>
         <isOutput>false</isOutput>
+    </variables>
+    <variables>
+        <name>QueueRecord</name>
+        <dataType>SObject</dataType>
+        <isCollection>false</isCollection>
+        <isInput>false</isInput>
+        <isOutput>false</isOutput>
+        <objectType>Group</objectType>
     </variables>
 </Flow>

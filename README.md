@@ -1,4 +1,4 @@
-# Salesforce B2B Procurement Ops
+# Salesforce B2B Commerce Components
 
 <p align="center">
   <img width="500" height="350" src="cover-github.gif.gif">
@@ -147,4 +147,4 @@ Procurement tiers
 Launch / Specs / Inventory assist
 ```
 
-Built for teams that want **procurement controls on a B2B site** without rebuilding the same LWCs every time — **search → drag → publish**.
+Built for teams that want **B2B Commerce controls on a dealer site** without rebuilding the same LWCs every time — **search → drag → publish**.

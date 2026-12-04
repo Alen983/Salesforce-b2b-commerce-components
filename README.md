@@ -1,5 +1,9 @@
 # Salesforce B2B Procurement Ops
 
+<p align="center">
+  <img width="500" height="350" src="cover-github.gif">
+</p>    
+
 **Drag-and-drop Lightning Web Components for B2B Commerce Experience Cloud sites** — credit controls, order cancellation, recurring orders, contract buying, and catalog UX. Drop them onto pages in **Experience Builder** (or App Builder for admin Case actions). No custom page coding required for placement.
 
 ---

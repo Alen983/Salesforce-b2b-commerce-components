@@ -2,9 +2,12 @@
 
 <p align="center">
   <img width="500" height="350" src="cover-github.gif.gif">
-</p>    
+</p>
 
-**Drag-and-drop Lightning Web Components for B2B Commerce Experience Cloud sites** — credit controls, order cancellation, recurring orders, contract buying, and catalog UX. Drop them onto pages in **Experience Builder** (or App Builder for admin Case actions). No custom page coding required for placement.
+- Drag-and-drop **Lightning Web Components** for B2B Commerce Experience Cloud sites
+- Built for **dealer purchasing**: PO credit, order cancellation, recurring orders, contract buying, and catalog UX
+- Drop onto pages in **Experience Builder** (storefront) or **App Builder** (admin Case actions)
+- **No custom page coding** required for placement
 
 ---
 
